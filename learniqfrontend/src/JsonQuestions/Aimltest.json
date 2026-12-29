@@ -1,0 +1,2762 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "Who coined the term 'Artificial Intelligence'?",
+    "options": [
+      {
+        "optionId": 11,
+        "optionText": "Geoffrey Hinton"
+      },
+      {
+        "optionId": 12,
+        "optionText": "Alan Turing"
+      },
+      {
+        "optionId": 13,
+        "optionText": "John McCarthy"
+      },
+      {
+        "optionId": 14,
+        "optionText": "Marvin Minsky"
+      }
+    ],
+    "correctOptionId": 13
+  },
+  {
+    "questionId": 2,
+    "questionText": "The Turing Test was proposed by:",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "John McCarthy"
+      },
+      {
+        "optionId": 22,
+        "optionText": "Claude Shannon"
+      },
+      {
+        "optionId": 23,
+        "optionText": "Herbert Simon"
+      },
+      {
+        "optionId": 24,
+        "optionText": "Alan Turing"
+      }
+    ],
+    "correctOptionId": 24
+  },
+  {
+    "questionId": 3,
+    "questionText": "Machine Learning is best described as:",
+    "options": [
+      {
+        "optionId": 31,
+        "optionText": "A type of database"
+      },
+      {
+        "optionId": 32,
+        "optionText": "A subset of AI where systems learn patterns from data"
+      },
+      {
+        "optionId": 33,
+        "optionText": "A programming language"
+      },
+      {
+        "optionId": 34,
+        "optionText": "A hardware component"
+      }
+    ],
+    "correctOptionId": 32
+  },
+  {
+    "questionId": 4,
+    "questionText": "Deep Learning is:",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": "A statistics-only method"
+      },
+      {
+        "optionId": 42,
+        "optionText": "A type of database"
+      },
+      {
+        "optionId": 43,
+        "optionText": "A subset of ML that uses multi-layer neural networks"
+      },
+      {
+        "optionId": 44,
+        "optionText": "A rule-based expert system"
+      }
+    ],
+    "correctOptionId": 43
+  },
+  {
+    "questionId": 5,
+    "questionText": "Which of the following is NOT a type of machine learning?",
+    "options": [
+      {
+        "optionId": 51,
+        "optionText": "Unsupervised learning"
+      },
+      {
+        "optionId": 52,
+        "optionText": "Compiled learning"
+      },
+      {
+        "optionId": 53,
+        "optionText": "Supervised learning"
+      },
+      {
+        "optionId": 54,
+        "optionText": "Reinforcement learning"
+      }
+    ],
+    "correctOptionId": 52
+  },
+  {
+    "questionId": 6,
+    "questionText": "Supervised learning uses:",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "No data"
+      },
+      {
+        "optionId": 62,
+        "optionText": "Only rewards"
+      },
+      {
+        "optionId": 63,
+        "optionText": "Labeled data"
+      },
+      {
+        "optionId": 64,
+        "optionText": "Only unlabeled data"
+      }
+    ],
+    "correctOptionId": 63
+  },
+  {
+    "questionId": 7,
+    "questionText": "Unsupervised learning uses:",
+    "options": [
+      {
+        "optionId": 71,
+        "optionText": "Labeled data"
+      },
+      {
+        "optionId": 72,
+        "optionText": "Only images"
+      },
+      {
+        "optionId": 73,
+        "optionText": "Only rewards"
+      },
+      {
+        "optionId": 74,
+        "optionText": "Unlabeled data"
+      }
+    ],
+    "correctOptionId": 74
+  },
+  {
+    "questionId": 8,
+    "questionText": "Reinforcement learning learns through:",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "Principal components"
+      },
+      {
+        "optionId": 82,
+        "optionText": "Rewards and penalties from interacting with an environment"
+      },
+      {
+        "optionId": 83,
+        "optionText": "Clustering"
+      },
+      {
+        "optionId": 84,
+        "optionText": "Labeled examples"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 9,
+    "questionText": "Semi-supervised learning uses:",
+    "options": [
+      {
+        "optionId": 91,
+        "optionText": "Only labeled data"
+      },
+      {
+        "optionId": 92,
+        "optionText": "Only unlabeled data"
+      },
+      {
+        "optionId": 93,
+        "optionText": "A small amount of labeled data with a large amount of unlabeled data"
+      },
+      {
+        "optionId": 94,
+        "optionText": "No data"
+      }
+    ],
+    "correctOptionId": 93
+  },
+  {
+    "questionId": 10,
+    "questionText": "Which Python library is widely used for classical machine learning?",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "Django"
+      },
+      {
+        "optionId": 102,
+        "optionText": "Pygame"
+      },
+      {
+        "optionId": 103,
+        "optionText": "Flask"
+      },
+      {
+        "optionId": 104,
+        "optionText": "scikit-learn"
+      }
+    ],
+    "correctOptionId": 104
+  },
+  {
+    "questionId": 11,
+    "questionText": "Which Python library is the foundation for numerical arrays?",
+    "options": [
+      {
+        "optionId": 111,
+        "optionText": "Tkinter"
+      },
+      {
+        "optionId": 112,
+        "optionText": "NumPy"
+      },
+      {
+        "optionId": 113,
+        "optionText": "Flask"
+      },
+      {
+        "optionId": 114,
+        "optionText": "Django"
+      }
+    ],
+    "correctOptionId": 112
+  },
+  {
+    "questionId": 12,
+    "questionText": "Pandas is mainly used for:",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "Game development"
+      },
+      {
+        "optionId": 122,
+        "optionText": "GUI development"
+      },
+      {
+        "optionId": 123,
+        "optionText": "Web serving"
+      },
+      {
+        "optionId": 124,
+        "optionText": "Data manipulation and analysis with DataFrames"
+      }
+    ],
+    "correctOptionId": 124
+  },
+  {
+    "questionId": 13,
+    "questionText": "Matplotlib is mainly used for:",
+    "options": [
+      {
+        "optionId": 131,
+        "optionText": "Web scraping"
+      },
+      {
+        "optionId": 132,
+        "optionText": "Networking"
+      },
+      {
+        "optionId": 133,
+        "optionText": "Plotting and visualization"
+      },
+      {
+        "optionId": 134,
+        "optionText": "Database access"
+      }
+    ],
+    "correctOptionId": 133
+  },
+  {
+    "questionId": 14,
+    "questionText": "Which of the following is a deep learning framework?",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "Flask"
+      },
+      {
+        "optionId": 142,
+        "optionText": "Seaborn"
+      },
+      {
+        "optionId": 143,
+        "optionText": "TensorFlow"
+      },
+      {
+        "optionId": 144,
+        "optionText": "Pandas"
+      }
+    ],
+    "correctOptionId": 143
+  },
+  {
+    "questionId": 15,
+    "questionText": "In ML, a 'feature' is:",
+    "options": [
+      {
+        "optionId": 151,
+        "optionText": "The output being predicted"
+      },
+      {
+        "optionId": 152,
+        "optionText": "The trained model"
+      },
+      {
+        "optionId": 153,
+        "optionText": "The loss value"
+      },
+      {
+        "optionId": 154,
+        "optionText": "An input variable used to make predictions"
+      }
+    ],
+    "correctOptionId": 154
+  },
+  {
+    "questionId": 16,
+    "questionText": "In supervised learning, the 'label' (target) is:",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": "The output the model is trying to predict"
+      },
+      {
+        "optionId": 162,
+        "optionText": "An input variable"
+      },
+      {
+        "optionId": 163,
+        "optionText": "A hyperparameter"
+      },
+      {
+        "optionId": 164,
+        "optionText": "A model weight"
+      }
+    ],
+    "correctOptionId": 161
+  },
+  {
+    "questionId": 17,
+    "questionText": "The training set is used to:",
+    "options": [
+      {
+        "optionId": 171,
+        "optionText": "Fit (train) the model"
+      },
+      {
+        "optionId": 172,
+        "optionText": "Store the raw data"
+      },
+      {
+        "optionId": 173,
+        "optionText": "Only evaluate the final model"
+      },
+      {
+        "optionId": 174,
+        "optionText": "Only tune hyperparameters"
+      }
+    ],
+    "correctOptionId": 171
+  },
+  {
+    "questionId": 18,
+    "questionText": "The test set is used to:",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": "Augment the data"
+      },
+      {
+        "optionId": 182,
+        "optionText": "Evaluate final performance on unseen data"
+      },
+      {
+        "optionId": 183,
+        "optionText": "Train the model"
+      },
+      {
+        "optionId": 184,
+        "optionText": "Tune hyperparameters"
+      }
+    ],
+    "correctOptionId": 182
+  },
+  {
+    "questionId": 19,
+    "questionText": "The validation set is used to:",
+    "options": [
+      {
+        "optionId": 191,
+        "optionText": "Delete data"
+      },
+      {
+        "optionId": 192,
+        "optionText": "Tune hyperparameters and select models"
+      },
+      {
+        "optionId": 193,
+        "optionText": "Train the weights"
+      },
+      {
+        "optionId": 194,
+        "optionText": "Report final results only"
+      }
+    ],
+    "correctOptionId": 192
+  },
+  {
+    "questionId": 20,
+    "questionText": "A hyperparameter is:",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "A prediction"
+      },
+      {
+        "optionId": 202,
+        "optionText": "A weight learned during training"
+      },
+      {
+        "optionId": 203,
+        "optionText": "A label"
+      },
+      {
+        "optionId": 204,
+        "optionText": "A value set before training, such as the learning rate"
+      }
+    ],
+    "correctOptionId": 204
+  },
+  {
+    "questionId": 21,
+    "questionText": "Linear regression is used to predict:",
+    "options": [
+      {
+        "optionId": 211,
+        "optionText": "A continuous value"
+      },
+      {
+        "optionId": 212,
+        "optionText": "A cluster"
+      },
+      {
+        "optionId": 213,
+        "optionText": "A class label"
+      },
+      {
+        "optionId": 214,
+        "optionText": "A rule"
+      }
+    ],
+    "correctOptionId": 211
+  },
+  {
+    "questionId": 22,
+    "questionText": "Logistic regression is mainly used for:",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "Regression only"
+      },
+      {
+        "optionId": 222,
+        "optionText": "Classification"
+      },
+      {
+        "optionId": 223,
+        "optionText": "Dimensionality reduction"
+      },
+      {
+        "optionId": 224,
+        "optionText": "Clustering"
+      }
+    ],
+    "correctOptionId": 222
+  },
+  {
+    "questionId": 23,
+    "questionText": "The output range of the sigmoid function is:",
+    "options": [
+      {
+        "optionId": 231,
+        "optionText": "Negative infinity to infinity"
+      },
+      {
+        "optionId": 232,
+        "optionText": "-1 to 1"
+      },
+      {
+        "optionId": 233,
+        "optionText": "0 to infinity"
+      },
+      {
+        "optionId": 234,
+        "optionText": "0 to 1"
+      }
+    ],
+    "correctOptionId": 234
+  },
+  {
+    "questionId": 24,
+    "questionText": "Which cost function is commonly used in linear regression?",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "Hinge loss"
+      },
+      {
+        "optionId": 242,
+        "optionText": "Mean Squared Error (MSE)"
+      },
+      {
+        "optionId": 243,
+        "optionText": "Gini impurity"
+      },
+      {
+        "optionId": 244,
+        "optionText": "Cross-entropy only"
+      }
+    ],
+    "correctOptionId": 242
+  },
+  {
+    "questionId": 25,
+    "questionText": "Gradient descent is:",
+    "options": [
+      {
+        "optionId": 251,
+        "optionText": "A sorting algorithm"
+      },
+      {
+        "optionId": 252,
+        "optionText": "An iterative optimization algorithm that minimizes a loss function"
+      },
+      {
+        "optionId": 253,
+        "optionText": "A clustering method"
+      },
+      {
+        "optionId": 254,
+        "optionText": "An encryption method"
+      }
+    ],
+    "correctOptionId": 252
+  },
+  {
+    "questionId": 26,
+    "questionText": "If the learning rate is too high, gradient descent may:",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "Have no effect"
+      },
+      {
+        "optionId": 262,
+        "optionText": "Always converge quickly"
+      },
+      {
+        "optionId": 263,
+        "optionText": "Converge slowly always"
+      },
+      {
+        "optionId": 264,
+        "optionText": "Overshoot and diverge"
+      }
+    ],
+    "correctOptionId": 264
+  },
+  {
+    "questionId": 27,
+    "questionText": "If the learning rate is too small, training will:",
+    "options": [
+      {
+        "optionId": 271,
+        "optionText": "Converge very slowly"
+      },
+      {
+        "optionId": 272,
+        "optionText": "Overshoot the minimum"
+      },
+      {
+        "optionId": 273,
+        "optionText": "Always overfit"
+      },
+      {
+        "optionId": 274,
+        "optionText": "Diverge"
+      }
+    ],
+    "correctOptionId": 271
+  },
+  {
+    "questionId": 28,
+    "questionText": "The k-Nearest Neighbors (KNN) algorithm predicts using:",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "The majority class (or average) of the k closest points"
+      },
+      {
+        "optionId": 282,
+        "optionText": "A decision tree"
+      },
+      {
+        "optionId": 283,
+        "optionText": "Gradient descent"
+      },
+      {
+        "optionId": 284,
+        "optionText": "Cluster centroids"
+      }
+    ],
+    "correctOptionId": 281
+  },
+  {
+    "questionId": 29,
+    "questionText": "KNN is called a 'lazy learner' because:",
+    "options": [
+      {
+        "optionId": 291,
+        "optionText": "It trains very slowly"
+      },
+      {
+        "optionId": 292,
+        "optionText": "It uses backpropagation"
+      },
+      {
+        "optionId": 293,
+        "optionText": "It builds a hyperplane"
+      },
+      {
+        "optionId": 294,
+        "optionText": "It has no explicit training phase"
+      }
+    ],
+    "correctOptionId": 294
+  },
+  {
+    "questionId": 30,
+    "questionText": "A decision tree chooses splits using criteria such as:",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "Gradient"
+      },
+      {
+        "optionId": 302,
+        "optionText": "Gini impurity or entropy"
+      },
+      {
+        "optionId": 303,
+        "optionText": "Cosine similarity"
+      },
+      {
+        "optionId": 304,
+        "optionText": "K-means distance"
+      }
+    ],
+    "correctOptionId": 302
+  },
+  {
+    "questionId": 31,
+    "questionText": "Entropy in decision trees measures:",
+    "options": [
+      {
+        "optionId": 311,
+        "optionText": "Number of features"
+      },
+      {
+        "optionId": 312,
+        "optionText": "Accuracy"
+      },
+      {
+        "optionId": 313,
+        "optionText": "Distance between points"
+      },
+      {
+        "optionId": 314,
+        "optionText": "Impurity (uncertainty) in the data"
+      }
+    ],
+    "correctOptionId": 314
+  },
+  {
+    "questionId": 32,
+    "questionText": "Information gain is:",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "The reduction in entropy after a split"
+      },
+      {
+        "optionId": 322,
+        "optionText": "The loss value"
+      },
+      {
+        "optionId": 323,
+        "optionText": "The increase in entropy"
+      },
+      {
+        "optionId": 324,
+        "optionText": "The learning rate"
+      }
+    ],
+    "correctOptionId": 321
+  },
+  {
+    "questionId": 33,
+    "questionText": "A random forest is:",
+    "options": [
+      {
+        "optionId": 331,
+        "optionText": "A clustering algorithm"
+      },
+      {
+        "optionId": 332,
+        "optionText": "A single deep tree"
+      },
+      {
+        "optionId": 333,
+        "optionText": "An ensemble of decision trees"
+      },
+      {
+        "optionId": 334,
+        "optionText": "A neural network"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 34,
+    "questionText": "Bagging works by:",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "Training models sequentially to fix errors"
+      },
+      {
+        "optionId": 342,
+        "optionText": "Reducing dimensions"
+      },
+      {
+        "optionId": 343,
+        "optionText": "Training models on bootstrap samples and aggregating their predictions"
+      },
+      {
+        "optionId": 344,
+        "optionText": "Using only one model"
+      }
+    ],
+    "correctOptionId": 343
+  },
+  {
+    "questionId": 35,
+    "questionText": "Boosting works by:",
+    "options": [
+      {
+        "optionId": 351,
+        "optionText": "Training independent models in parallel only"
+      },
+      {
+        "optionId": 352,
+        "optionText": "Using no ensemble"
+      },
+      {
+        "optionId": 353,
+        "optionText": "Training models sequentially, each correcting its predecessor's errors"
+      },
+      {
+        "optionId": 354,
+        "optionText": "Clustering the data"
+      }
+    ],
+    "correctOptionId": 353
+  },
+  {
+    "questionId": 36,
+    "questionText": "Which of the following is a boosting algorithm?",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "K-Means"
+      },
+      {
+        "optionId": 362,
+        "optionText": "Apriori"
+      },
+      {
+        "optionId": 363,
+        "optionText": "AdaBoost"
+      },
+      {
+        "optionId": 364,
+        "optionText": "PCA"
+      }
+    ],
+    "correctOptionId": 363
+  },
+  {
+    "questionId": 37,
+    "questionText": "A Support Vector Machine (SVM) tries to find:",
+    "options": [
+      {
+        "optionId": 371,
+        "optionText": "The hyperplane that maximizes the margin"
+      },
+      {
+        "optionId": 372,
+        "optionText": "Cluster centroids"
+      },
+      {
+        "optionId": 373,
+        "optionText": "The hyperplane with minimum margin"
+      },
+      {
+        "optionId": 374,
+        "optionText": "A decision tree"
+      }
+    ],
+    "correctOptionId": 371
+  },
+  {
+    "questionId": 38,
+    "questionText": "The 'kernel trick' in SVM:",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "Sorts the data"
+      },
+      {
+        "optionId": 382,
+        "optionText": "Reduces the dataset size"
+      },
+      {
+        "optionId": 383,
+        "optionText": "Normalizes the labels"
+      },
+      {
+        "optionId": 384,
+        "optionText": "Implicitly maps data into a higher-dimensional space"
+      }
+    ],
+    "correctOptionId": 384
+  },
+  {
+    "questionId": 39,
+    "questionText": "Support vectors are:",
+    "options": [
+      {
+        "optionId": 391,
+        "optionText": "The data points closest to the decision boundary"
+      },
+      {
+        "optionId": 392,
+        "optionText": "All training points"
+      },
+      {
+        "optionId": 393,
+        "optionText": "The cluster centroids"
+      },
+      {
+        "optionId": 394,
+        "optionText": "Only the outliers"
+      }
+    ],
+    "correctOptionId": 391
+  },
+  {
+    "questionId": 40,
+    "questionText": "Naive Bayes assumes that features are:",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "Conditionally independent given the class"
+      },
+      {
+        "optionId": 402,
+        "optionText": "Linearly related"
+      },
+      {
+        "optionId": 403,
+        "optionText": "Tree-structured"
+      },
+      {
+        "optionId": 404,
+        "optionText": "Always highly correlated"
+      }
+    ],
+    "correctOptionId": 401
+  },
+  {
+    "questionId": 41,
+    "questionText": "Naive Bayes is based on:",
+    "options": [
+      {
+        "optionId": 411,
+        "optionText": "Bayes' theorem"
+      },
+      {
+        "optionId": 412,
+        "optionText": "Fermat's theorem"
+      },
+      {
+        "optionId": 413,
+        "optionText": "Pythagoras' theorem"
+      },
+      {
+        "optionId": 414,
+        "optionText": "The central limit theorem only"
+      }
+    ],
+    "correctOptionId": 411
+  },
+  {
+    "questionId": 42,
+    "questionText": "Overfitting means the model:",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "Performs well only on test data"
+      },
+      {
+        "optionId": 422,
+        "optionText": "Performs well on both"
+      },
+      {
+        "optionId": 423,
+        "optionText": "Performs well on training data but poorly on unseen data"
+      },
+      {
+        "optionId": 424,
+        "optionText": "Performs poorly on both"
+      }
+    ],
+    "correctOptionId": 423
+  },
+  {
+    "questionId": 43,
+    "questionText": "Underfitting means the model:",
+    "options": [
+      {
+        "optionId": 431,
+        "optionText": "Has zero training error"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Memorizes the training data"
+      },
+      {
+        "optionId": 433,
+        "optionText": "Performs poorly on both training and test data"
+      },
+      {
+        "optionId": 434,
+        "optionText": "Performs well on training data only"
+      }
+    ],
+    "correctOptionId": 433
+  },
+  {
+    "questionId": 44,
+    "questionText": "Regularization is used to:",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "Remove all labels"
+      },
+      {
+        "optionId": 442,
+        "optionText": "Increase the learning rate"
+      },
+      {
+        "optionId": 443,
+        "optionText": "Penalize model complexity to reduce overfitting"
+      },
+      {
+        "optionId": 444,
+        "optionText": "Increase model complexity"
+      }
+    ],
+    "correctOptionId": 443
+  },
+  {
+    "questionId": 45,
+    "questionText": "L1 regularization (Lasso) tends to:",
+    "options": [
+      {
+        "optionId": 451,
+        "optionText": "Produce sparse weights (some exactly zero)"
+      },
+      {
+        "optionId": 452,
+        "optionText": "Never set weights to zero"
+      },
+      {
+        "optionId": 453,
+        "optionText": "Remove training data"
+      },
+      {
+        "optionId": 454,
+        "optionText": "Produce very large weights"
+      }
+    ],
+    "correctOptionId": 451
+  },
+  {
+    "questionId": 46,
+    "questionText": "L2 regularization (Ridge) adds a penalty equal to:",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "The number of non-zero weights"
+      },
+      {
+        "optionId": 462,
+        "optionText": "The sum of absolute weights"
+      },
+      {
+        "optionId": 463,
+        "optionText": "The maximum weight"
+      },
+      {
+        "optionId": 464,
+        "optionText": "The sum of squared weights"
+      }
+    ],
+    "correctOptionId": 464
+  },
+  {
+    "questionId": 47,
+    "questionText": "In the bias-variance tradeoff, high bias typically leads to:",
+    "options": [
+      {
+        "optionId": 471,
+        "optionText": "Underfitting"
+      },
+      {
+        "optionId": 472,
+        "optionText": "Overfitting"
+      },
+      {
+        "optionId": 473,
+        "optionText": "Perfect accuracy"
+      },
+      {
+        "optionId": 474,
+        "optionText": "High variance only"
+      }
+    ],
+    "correctOptionId": 471
+  },
+  {
+    "questionId": 48,
+    "questionText": "High variance in a model typically indicates:",
+    "options": [
+      {
+        "optionId": 481,
+        "optionText": "No error"
+      },
+      {
+        "optionId": 482,
+        "optionText": "Overfitting"
+      },
+      {
+        "optionId": 483,
+        "optionText": "Perfect fit"
+      },
+      {
+        "optionId": 484,
+        "optionText": "Underfitting"
+      }
+    ],
+    "correctOptionId": 482
+  },
+  {
+    "questionId": 49,
+    "questionText": "Multicollinearity refers to:",
+    "options": [
+      {
+        "optionId": 491,
+        "optionText": "High correlation among predictor variables"
+      },
+      {
+        "optionId": 492,
+        "optionText": "Correlation between features and target only"
+      },
+      {
+        "optionId": 493,
+        "optionText": "Missing data"
+      },
+      {
+        "optionId": 494,
+        "optionText": "Outliers"
+      }
+    ],
+    "correctOptionId": 491
+  },
+  {
+    "questionId": 50,
+    "questionText": "Cross-validation evaluates a model by:",
+    "options": [
+      {
+        "optionId": 501,
+        "optionText": "Splitting data into multiple folds for training and validation"
+      },
+      {
+        "optionId": 502,
+        "optionText": "Skipping the test set"
+      },
+      {
+        "optionId": 503,
+        "optionText": "Using a single split only"
+      },
+      {
+        "optionId": 504,
+        "optionText": "Increasing the data size"
+      }
+    ],
+    "correctOptionId": 501
+  },
+  {
+    "questionId": 51,
+    "questionText": "K-Means is an example of:",
+    "options": [
+      {
+        "optionId": 511,
+        "optionText": "Reinforcement learning"
+      },
+      {
+        "optionId": 512,
+        "optionText": "Regression"
+      },
+      {
+        "optionId": 513,
+        "optionText": "Classification"
+      },
+      {
+        "optionId": 514,
+        "optionText": "Clustering"
+      }
+    ],
+    "correctOptionId": 514
+  },
+  {
+    "questionId": 52,
+    "questionText": "K-Means requires you to specify:",
+    "options": [
+      {
+        "optionId": 521,
+        "optionText": "The class labels"
+      },
+      {
+        "optionId": 522,
+        "optionText": "The reward function"
+      },
+      {
+        "optionId": 523,
+        "optionText": "The tree depth"
+      },
+      {
+        "optionId": 524,
+        "optionText": "The number of clusters k"
+      }
+    ],
+    "correctOptionId": 524
+  },
+  {
+    "questionId": 53,
+    "questionText": "K-Means minimizes:",
+    "options": [
+      {
+        "optionId": 531,
+        "optionText": "Entropy"
+      },
+      {
+        "optionId": 532,
+        "optionText": "The within-cluster sum of squared distances"
+      },
+      {
+        "optionId": 533,
+        "optionText": "The margin"
+      },
+      {
+        "optionId": 534,
+        "optionText": "Classification accuracy"
+      }
+    ],
+    "correctOptionId": 532
+  },
+  {
+    "questionId": 54,
+    "questionText": "The elbow method is used to:",
+    "options": [
+      {
+        "optionId": 541,
+        "optionText": "Normalize data"
+      },
+      {
+        "optionId": 542,
+        "optionText": "Split data into train and test"
+      },
+      {
+        "optionId": 543,
+        "optionText": "Choose the learning rate"
+      },
+      {
+        "optionId": 544,
+        "optionText": "Choose a suitable number of clusters k"
+      }
+    ],
+    "correctOptionId": 544
+  },
+  {
+    "questionId": 55,
+    "questionText": "Hierarchical clustering produces a:",
+    "options": [
+      {
+        "optionId": 551,
+        "optionText": "ROC curve"
+      },
+      {
+        "optionId": 552,
+        "optionText": "Confusion matrix"
+      },
+      {
+        "optionId": 553,
+        "optionText": "Decision boundary"
+      },
+      {
+        "optionId": 554,
+        "optionText": "Dendrogram"
+      }
+    ],
+    "correctOptionId": 554
+  },
+  {
+    "questionId": 56,
+    "questionText": "DBSCAN is:",
+    "options": [
+      {
+        "optionId": 561,
+        "optionText": "A supervised algorithm"
+      },
+      {
+        "optionId": 562,
+        "optionText": "Limited to spherical clusters"
+      },
+      {
+        "optionId": 563,
+        "optionText": "A method requiring k clusters"
+      },
+      {
+        "optionId": 564,
+        "optionText": "A density-based clustering method that can find arbitrary shapes and noise"
+      }
+    ],
+    "correctOptionId": 564
+  },
+  {
+    "questionId": 57,
+    "questionText": "PCA is used for:",
+    "options": [
+      {
+        "optionId": 571,
+        "optionText": "Reinforcement learning"
+      },
+      {
+        "optionId": 572,
+        "optionText": "Classification"
+      },
+      {
+        "optionId": 573,
+        "optionText": "Boosting"
+      },
+      {
+        "optionId": 574,
+        "optionText": "Dimensionality reduction"
+      }
+    ],
+    "correctOptionId": 574
+  },
+  {
+    "questionId": 58,
+    "questionText": "Principal components are:",
+    "options": [
+      {
+        "optionId": 581,
+        "optionText": "Orthogonal directions of maximum variance"
+      },
+      {
+        "optionId": 582,
+        "optionText": "Class labels"
+      },
+      {
+        "optionId": 583,
+        "optionText": "Directions of minimum variance"
+      },
+      {
+        "optionId": 584,
+        "optionText": "Random directions"
+      }
+    ],
+    "correctOptionId": 581
+  },
+  {
+    "questionId": 59,
+    "questionText": "The 'curse of dimensionality' refers to:",
+    "options": [
+      {
+        "optionId": 591,
+        "optionText": "Data becoming sparse and distances less meaningful in high dimensions"
+      },
+      {
+        "optionId": 592,
+        "optionText": "Having too few features"
+      },
+      {
+        "optionId": 593,
+        "optionText": "Low variance"
+      },
+      {
+        "optionId": 594,
+        "optionText": "Faster training with more features"
+      }
+    ],
+    "correctOptionId": 591
+  },
+  {
+    "questionId": 60,
+    "questionText": "The Apriori algorithm is used for:",
+    "options": [
+      {
+        "optionId": 601,
+        "optionText": "Image classification"
+      },
+      {
+        "optionId": 602,
+        "optionText": "Reinforcement learning"
+      },
+      {
+        "optionId": 603,
+        "optionText": "Association rule mining"
+      },
+      {
+        "optionId": 604,
+        "optionText": "Speech recognition"
+      }
+    ],
+    "correctOptionId": 603
+  },
+  {
+    "questionId": 61,
+    "questionText": "Isolation Forest is mainly used for:",
+    "options": [
+      {
+        "optionId": 611,
+        "optionText": "Anomaly detection"
+      },
+      {
+        "optionId": 612,
+        "optionText": "Machine translation"
+      },
+      {
+        "optionId": 613,
+        "optionText": "Image classification"
+      },
+      {
+        "optionId": 614,
+        "optionText": "Speech synthesis"
+      }
+    ],
+    "correctOptionId": 611
+  },
+  {
+    "questionId": 62,
+    "questionText": "t-SNE is mainly used for:",
+    "options": [
+      {
+        "optionId": 621,
+        "optionText": "Boosting"
+      },
+      {
+        "optionId": 622,
+        "optionText": "Visualizing high-dimensional data"
+      },
+      {
+        "optionId": 623,
+        "optionText": "Regularization"
+      },
+      {
+        "optionId": 624,
+        "optionText": "Classification only"
+      }
+    ],
+    "correctOptionId": 622
+  },
+  {
+    "questionId": 63,
+    "questionText": "In reinforcement learning, an agent:",
+    "options": [
+      {
+        "optionId": 631,
+        "optionText": "Clusters data"
+      },
+      {
+        "optionId": 632,
+        "optionText": "Reduces dimensions"
+      },
+      {
+        "optionId": 633,
+        "optionText": "Takes actions in an environment to maximize cumulative reward"
+      },
+      {
+        "optionId": 634,
+        "optionText": "Learns from labeled data"
+      }
+    ],
+    "correctOptionId": 633
+  },
+  {
+    "questionId": 64,
+    "questionText": "Q-learning is:",
+    "options": [
+      {
+        "optionId": 641,
+        "optionText": "A deep learning architecture"
+      },
+      {
+        "optionId": 642,
+        "optionText": "A model-free reinforcement learning algorithm"
+      },
+      {
+        "optionId": 643,
+        "optionText": "A supervised algorithm"
+      },
+      {
+        "optionId": 644,
+        "optionText": "A clustering algorithm"
+      }
+    ],
+    "correctOptionId": 642
+  },
+  {
+    "questionId": 65,
+    "questionText": "A 'policy' in reinforcement learning is:",
+    "options": [
+      {
+        "optionId": 651,
+        "optionText": "A dataset"
+      },
+      {
+        "optionId": 652,
+        "optionText": "A loss function"
+      },
+      {
+        "optionId": 653,
+        "optionText": "A kernel"
+      },
+      {
+        "optionId": 654,
+        "optionText": "A mapping from states to actions"
+      }
+    ],
+    "correctOptionId": 654
+  },
+  {
+    "questionId": 66,
+    "questionText": "The exploration vs. exploitation tradeoff is about:",
+    "options": [
+      {
+        "optionId": 661,
+        "optionText": "Precision versus recall"
+      },
+      {
+        "optionId": 662,
+        "optionText": "Trying new actions versus using known good actions"
+      },
+      {
+        "optionId": 663,
+        "optionText": "Bias versus variance"
+      },
+      {
+        "optionId": 664,
+        "optionText": "Training versus testing"
+      }
+    ],
+    "correctOptionId": 662
+  },
+  {
+    "questionId": 67,
+    "questionText": "A Markov Decision Process (MDP) consists of:",
+    "options": [
+      {
+        "optionId": 671,
+        "optionText": "Only labels"
+      },
+      {
+        "optionId": 672,
+        "optionText": "States, actions, transition probabilities and rewards"
+      },
+      {
+        "optionId": 673,
+        "optionText": "Only images"
+      },
+      {
+        "optionId": 674,
+        "optionText": "Only clusters"
+      }
+    ],
+    "correctOptionId": 672
+  },
+  {
+    "questionId": 68,
+    "questionText": "The discount factor (gamma) in RL:",
+    "options": [
+      {
+        "optionId": 681,
+        "optionText": "Weights the importance of future rewards"
+      },
+      {
+        "optionId": 682,
+        "optionText": "Is the learning rate"
+      },
+      {
+        "optionId": 683,
+        "optionText": "Is the batch size"
+      },
+      {
+        "optionId": 684,
+        "optionText": "Is a regularization term"
+      }
+    ],
+    "correctOptionId": 681
+  },
+  {
+    "questionId": 69,
+    "questionText": "An autoencoder is:",
+    "options": [
+      {
+        "optionId": 691,
+        "optionText": "An SVM variant"
+      },
+      {
+        "optionId": 692,
+        "optionText": "A neural network that learns a compressed representation of data"
+      },
+      {
+        "optionId": 693,
+        "optionText": "A decision tree"
+      },
+      {
+        "optionId": 694,
+        "optionText": "A clustering algorithm"
+      }
+    ],
+    "correctOptionId": 692
+  },
+  {
+    "questionId": 70,
+    "questionText": "Self-supervised learning:",
+    "options": [
+      {
+        "optionId": 701,
+        "optionText": "Requires human labels for all data"
+      },
+      {
+        "optionId": 702,
+        "optionText": "Creates labels from the data itself"
+      },
+      {
+        "optionId": 703,
+        "optionText": "Uses only rewards"
+      },
+      {
+        "optionId": 704,
+        "optionText": "Uses no data"
+      }
+    ],
+    "correctOptionId": 702
+  },
+  {
+    "questionId": 71,
+    "questionText": "Accuracy is calculated as:",
+    "options": [
+      {
+        "optionId": 711,
+        "optionText": "TP / (TP + FN)"
+      },
+      {
+        "optionId": 712,
+        "optionText": "2PR / (P + R)"
+      },
+      {
+        "optionId": 713,
+        "optionText": "(TP + TN) / (TP + TN + FP + FN)"
+      },
+      {
+        "optionId": 714,
+        "optionText": "TP / (TP + FP)"
+      }
+    ],
+    "correctOptionId": 713
+  },
+  {
+    "questionId": 72,
+    "questionText": "Precision is calculated as:",
+    "options": [
+      {
+        "optionId": 721,
+        "optionText": "TN / (TN + FP)"
+      },
+      {
+        "optionId": 722,
+        "optionText": "(TP + TN) / Total"
+      },
+      {
+        "optionId": 723,
+        "optionText": "TP / (TP + FP)"
+      },
+      {
+        "optionId": 724,
+        "optionText": "TP / (TP + FN)"
+      }
+    ],
+    "correctOptionId": 723
+  },
+  {
+    "questionId": 73,
+    "questionText": "Recall (sensitivity) is calculated as:",
+    "options": [
+      {
+        "optionId": 731,
+        "optionText": "TP / (TP + FP)"
+      },
+      {
+        "optionId": 732,
+        "optionText": "TP / (TP + FN)"
+      },
+      {
+        "optionId": 733,
+        "optionText": "FP / (FP + TN)"
+      },
+      {
+        "optionId": 734,
+        "optionText": "TN / (TN + FP)"
+      }
+    ],
+    "correctOptionId": 732
+  },
+  {
+    "questionId": 74,
+    "questionText": "The F1 score is the:",
+    "options": [
+      {
+        "optionId": 741,
+        "optionText": "Product of precision and recall"
+      },
+      {
+        "optionId": 742,
+        "optionText": "Geometric mean of accuracy and recall"
+      },
+      {
+        "optionId": 743,
+        "optionText": "Arithmetic mean of precision and recall"
+      },
+      {
+        "optionId": 744,
+        "optionText": "Harmonic mean of precision and recall"
+      }
+    ],
+    "correctOptionId": 744
+  },
+  {
+    "questionId": 75,
+    "questionText": "A confusion matrix shows:",
+    "options": [
+      {
+        "optionId": 751,
+        "optionText": "Feature importance only"
+      },
+      {
+        "optionId": 752,
+        "optionText": "Only the loss"
+      },
+      {
+        "optionId": 753,
+        "optionText": "Counts of TP, FP, TN and FN"
+      },
+      {
+        "optionId": 754,
+        "optionText": "Model weights"
+      }
+    ],
+    "correctOptionId": 753
+  },
+  {
+    "questionId": 76,
+    "questionText": "The ROC curve plots:",
+    "options": [
+      {
+        "optionId": 761,
+        "optionText": "True Positive Rate vs. False Positive Rate"
+      },
+      {
+        "optionId": 762,
+        "optionText": "Precision vs. recall"
+      },
+      {
+        "optionId": 763,
+        "optionText": "Loss vs. epoch"
+      },
+      {
+        "optionId": 764,
+        "optionText": "Bias vs. variance"
+      }
+    ],
+    "correctOptionId": 761
+  },
+  {
+    "questionId": 77,
+    "questionText": "An AUC of 0.5 indicates:",
+    "options": [
+      {
+        "optionId": 771,
+        "optionText": "A perfect model"
+      },
+      {
+        "optionId": 772,
+        "optionText": "Overfitting"
+      },
+      {
+        "optionId": 773,
+        "optionText": "Random guessing"
+      },
+      {
+        "optionId": 774,
+        "optionText": "The worst possible model"
+      }
+    ],
+    "correctOptionId": 773
+  },
+  {
+    "questionId": 78,
+    "questionText": "A perfect classifier has an AUC of:",
+    "options": [
+      {
+        "optionId": 781,
+        "optionText": "0"
+      },
+      {
+        "optionId": 782,
+        "optionText": "0.5"
+      },
+      {
+        "optionId": 783,
+        "optionText": "2.0"
+      },
+      {
+        "optionId": 784,
+        "optionText": "1.0"
+      }
+    ],
+    "correctOptionId": 784
+  },
+  {
+    "questionId": 79,
+    "questionText": "For highly imbalanced data, which metrics are usually more informative than accuracy?",
+    "options": [
+      {
+        "optionId": 791,
+        "optionText": "MSE"
+      },
+      {
+        "optionId": 792,
+        "optionText": "Precision, recall and F1"
+      },
+      {
+        "optionId": 793,
+        "optionText": "Learning rate"
+      },
+      {
+        "optionId": 794,
+        "optionText": "Accuracy only"
+      }
+    ],
+    "correctOptionId": 792
+  },
+  {
+    "questionId": 80,
+    "questionText": "RMSE is:",
+    "options": [
+      {
+        "optionId": 801,
+        "optionText": "The square of MSE"
+      },
+      {
+        "optionId": 802,
+        "optionText": "The square root of the mean squared error"
+      },
+      {
+        "optionId": 803,
+        "optionText": "The mean absolute error"
+      },
+      {
+        "optionId": 804,
+        "optionText": "The sum of errors"
+      }
+    ],
+    "correctOptionId": 802
+  },
+  {
+    "questionId": 81,
+    "questionText": "R-squared (R²) measures:",
+    "options": [
+      {
+        "optionId": 811,
+        "optionText": "The proportion of variance explained by the model"
+      },
+      {
+        "optionId": 812,
+        "optionText": "The number of errors"
+      },
+      {
+        "optionId": 813,
+        "optionText": "The learning rate"
+      },
+      {
+        "optionId": 814,
+        "optionText": "The entropy"
+      }
+    ],
+    "correctOptionId": 811
+  },
+  {
+    "questionId": 82,
+    "questionText": "MAE stands for:",
+    "options": [
+      {
+        "optionId": 821,
+        "optionText": "Maximum Average Error"
+      },
+      {
+        "optionId": 822,
+        "optionText": "Minimum Absolute Estimate"
+      },
+      {
+        "optionId": 823,
+        "optionText": "Mean Adjusted Entropy"
+      },
+      {
+        "optionId": 824,
+        "optionText": "Mean Absolute Error"
+      }
+    ],
+    "correctOptionId": 824
+  },
+  {
+    "questionId": 83,
+    "questionText": "A common way to handle missing values is:",
+    "options": [
+      {
+        "optionId": 831,
+        "optionText": "Always ignoring them"
+      },
+      {
+        "optionId": 832,
+        "optionText": "Imputation (e.g., mean or median)"
+      },
+      {
+        "optionId": 833,
+        "optionText": "Adding random noise"
+      },
+      {
+        "optionId": 834,
+        "optionText": "Increasing k"
+      }
+    ],
+    "correctOptionId": 832
+  },
+  {
+    "questionId": 84,
+    "questionText": "Min-max normalization scales data to the range:",
+    "options": [
+      {
+        "optionId": 841,
+        "optionText": "-infinity to infinity"
+      },
+      {
+        "optionId": 842,
+        "optionText": "Mean 0 and variance 1"
+      },
+      {
+        "optionId": 843,
+        "optionText": "0 to 1"
+      },
+      {
+        "optionId": 844,
+        "optionText": "-1 to 0"
+      }
+    ],
+    "correctOptionId": 843
+  },
+  {
+    "questionId": 85,
+    "questionText": "Standardization (z-score) scales data to:",
+    "options": [
+      {
+        "optionId": 851,
+        "optionText": "Only positive values"
+      },
+      {
+        "optionId": 852,
+        "optionText": "The range 0 to 1"
+      },
+      {
+        "optionId": 853,
+        "optionText": "Mean 0 and standard deviation 1"
+      },
+      {
+        "optionId": 854,
+        "optionText": "The range 0 to 100"
+      }
+    ],
+    "correctOptionId": 853
+  },
+  {
+    "questionId": 86,
+    "questionText": "One-hot encoding converts:",
+    "options": [
+      {
+        "optionId": 861,
+        "optionText": "Text into images"
+      },
+      {
+        "optionId": 862,
+        "optionText": "Categorical variables into binary columns"
+      },
+      {
+        "optionId": 863,
+        "optionText": "Numbers into categories"
+      },
+      {
+        "optionId": 864,
+        "optionText": "Labels into clusters"
+      }
+    ],
+    "correctOptionId": 862
+  },
+  {
+    "questionId": 87,
+    "questionText": "Label encoding:",
+    "options": [
+      {
+        "optionId": 871,
+        "optionText": "Imputes missing values"
+      },
+      {
+        "optionId": 872,
+        "optionText": "Scales the data"
+      },
+      {
+        "optionId": 873,
+        "optionText": "Assigns an integer to each category"
+      },
+      {
+        "optionId": 874,
+        "optionText": "Creates binary columns"
+      }
+    ],
+    "correctOptionId": 873
+  },
+  {
+    "questionId": 88,
+    "questionText": "Feature selection means:",
+    "options": [
+      {
+        "optionId": 881,
+        "optionText": "Removing labels"
+      },
+      {
+        "optionId": 882,
+        "optionText": "Adding noise to features"
+      },
+      {
+        "optionId": 883,
+        "optionText": "Increasing dimensions"
+      },
+      {
+        "optionId": 884,
+        "optionText": "Choosing the most relevant features"
+      }
+    ],
+    "correctOptionId": 884
+  },
+  {
+    "questionId": 89,
+    "questionText": "Data leakage occurs when:",
+    "options": [
+      {
+        "optionId": 891,
+        "optionText": "Information from the test or future data influences training"
+      },
+      {
+        "optionId": 892,
+        "optionText": "The model underfits"
+      },
+      {
+        "optionId": 893,
+        "optionText": "Classes are imbalanced"
+      },
+      {
+        "optionId": 894,
+        "optionText": "Data is missing"
+      }
+    ],
+    "correctOptionId": 891
+  },
+  {
+    "questionId": 90,
+    "questionText": "SMOTE is used to:",
+    "options": [
+      {
+        "optionId": 901,
+        "optionText": "Remove the majority class"
+      },
+      {
+        "optionId": 902,
+        "optionText": "Reduce dimensions"
+      },
+      {
+        "optionId": 903,
+        "optionText": "Synthetically oversample the minority class"
+      },
+      {
+        "optionId": 904,
+        "optionText": "Scale features"
+      }
+    ],
+    "correctOptionId": 903
+  },
+  {
+    "questionId": 91,
+    "questionText": "Outliers are:",
+    "options": [
+      {
+        "optionId": 911,
+        "optionText": "Missing values"
+      },
+      {
+        "optionId": 912,
+        "optionText": "Duplicate rows"
+      },
+      {
+        "optionId": 913,
+        "optionText": "Class labels"
+      },
+      {
+        "optionId": 914,
+        "optionText": "Values that lie far from the rest of the data"
+      }
+    ],
+    "correctOptionId": 914
+  },
+  {
+    "questionId": 92,
+    "questionText": "In 5-fold cross-validation:",
+    "options": [
+      {
+        "optionId": 921,
+        "optionText": "Only one fold is ever used"
+      },
+      {
+        "optionId": 922,
+        "optionText": "Data is split into 5 parts and each part is used once for validation"
+      },
+      {
+        "optionId": 923,
+        "optionText": "Five test sets are used at once"
+      },
+      {
+        "optionId": 924,
+        "optionText": "Five different datasets are used"
+      }
+    ],
+    "correctOptionId": 922
+  },
+  {
+    "questionId": 93,
+    "questionText": "Grid search:",
+    "options": [
+      {
+        "optionId": 931,
+        "optionText": "Uses gradient steps on hyperparameters"
+      },
+      {
+        "optionId": 932,
+        "optionText": "Clusters hyperparameters"
+      },
+      {
+        "optionId": 933,
+        "optionText": "Exhaustively tries all combinations of specified hyperparameters"
+      },
+      {
+        "optionId": 934,
+        "optionText": "Randomly samples hyperparameters"
+      }
+    ],
+    "correctOptionId": 933
+  },
+  {
+    "questionId": 94,
+    "questionText": "Early stopping:",
+    "options": [
+      {
+        "optionId": 941,
+        "optionText": "Stops when training loss is zero"
+      },
+      {
+        "optionId": 942,
+        "optionText": "Stops training when validation performance stops improving"
+      },
+      {
+        "optionId": 943,
+        "optionText": "Increases the learning rate"
+      },
+      {
+        "optionId": 944,
+        "optionText": "Stops at a fixed epoch only"
+      }
+    ],
+    "correctOptionId": 942
+  },
+  {
+    "questionId": 95,
+    "questionText": "Stratified sampling preserves:",
+    "options": [
+      {
+        "optionId": 951,
+        "optionText": "Class proportions in each split"
+      },
+      {
+        "optionId": 952,
+        "optionText": "Variance of features"
+      },
+      {
+        "optionId": 953,
+        "optionText": "Feature scales"
+      },
+      {
+        "optionId": 954,
+        "optionText": "Row order"
+      }
+    ],
+    "correctOptionId": 951
+  },
+  {
+    "questionId": 96,
+    "questionText": "An artificial neuron computes:",
+    "options": [
+      {
+        "optionId": 961,
+        "optionText": "Only a label"
+      },
+      {
+        "optionId": 962,
+        "optionText": "A cluster assignment"
+      },
+      {
+        "optionId": 963,
+        "optionText": "A weighted sum of inputs followed by an activation"
+      },
+      {
+        "optionId": 964,
+        "optionText": "Only a sort"
+      }
+    ],
+    "correctOptionId": 963
+  },
+  {
+    "questionId": 97,
+    "questionText": "The ReLU activation function is:",
+    "options": [
+      {
+        "optionId": 971,
+        "optionText": "max(0, x)"
+      },
+      {
+        "optionId": 972,
+        "optionText": "1 / (1 + e^-x)"
+      },
+      {
+        "optionId": 973,
+        "optionText": "tanh(x)"
+      },
+      {
+        "optionId": 974,
+        "optionText": "x²"
+      }
+    ],
+    "correctOptionId": 971
+  },
+  {
+    "questionId": 98,
+    "questionText": "Softmax is used to:",
+    "options": [
+      {
+        "optionId": 981,
+        "optionText": "Perform regression only"
+      },
+      {
+        "optionId": 982,
+        "optionText": "Produce multi-class probabilities that sum to 1"
+      },
+      {
+        "optionId": 983,
+        "optionText": "Normalize image pixels"
+      },
+      {
+        "optionId": 984,
+        "optionText": "Cluster data"
+      }
+    ],
+    "correctOptionId": 982
+  },
+  {
+    "questionId": 99,
+    "questionText": "Backpropagation:",
+    "options": [
+      {
+        "optionId": 991,
+        "optionText": "Clusters data"
+      },
+      {
+        "optionId": 992,
+        "optionText": "Samples data"
+      },
+      {
+        "optionId": 993,
+        "optionText": "Only does the forward pass"
+      },
+      {
+        "optionId": 994,
+        "optionText": "Computes gradients using the chain rule"
+      }
+    ],
+    "correctOptionId": 994
+  },
+  {
+    "questionId": 100,
+    "questionText": "The vanishing gradient problem is when:",
+    "options": [
+      {
+        "optionId": 1001,
+        "optionText": "Gradients become huge"
+      },
+      {
+        "optionId": 1002,
+        "optionText": "There is no data"
+      },
+      {
+        "optionId": 1003,
+        "optionText": "The network has no layers"
+      },
+      {
+        "optionId": 1004,
+        "optionText": "Gradients become extremely small in early layers"
+      }
+    ],
+    "correctOptionId": 1004
+  },
+  {
+    "questionId": 101,
+    "questionText": "Dropout is a technique that:",
+    "options": [
+      {
+        "optionId": 1011,
+        "optionText": "Adds extra layers"
+      },
+      {
+        "optionId": 1012,
+        "optionText": "Randomly deactivates neurons during training to reduce overfitting"
+      },
+      {
+        "optionId": 1013,
+        "optionText": "Normalizes the labels"
+      },
+      {
+        "optionId": 1014,
+        "optionText": "Removes the dataset"
+      }
+    ],
+    "correctOptionId": 1012
+  },
+  {
+    "questionId": 102,
+    "questionText": "Batch normalization:",
+    "options": [
+      {
+        "optionId": 1021,
+        "optionText": "Drops weights"
+      },
+      {
+        "optionId": 1022,
+        "optionText": "Scales the labels"
+      },
+      {
+        "optionId": 1023,
+        "optionText": "Removes batches"
+      },
+      {
+        "optionId": 1024,
+        "optionText": "Normalizes layer inputs over each mini-batch"
+      }
+    ],
+    "correctOptionId": 1024
+  },
+  {
+    "questionId": 103,
+    "questionText": "One epoch is:",
+    "options": [
+      {
+        "optionId": 1031,
+        "optionText": "One batch"
+      },
+      {
+        "optionId": 1032,
+        "optionText": "One weight update"
+      },
+      {
+        "optionId": 1033,
+        "optionText": "One sample"
+      },
+      {
+        "optionId": 1034,
+        "optionText": "One full pass through the training dataset"
+      }
+    ],
+    "correctOptionId": 1034
+  },
+  {
+    "questionId": 104,
+    "questionText": "Batch size is:",
+    "options": [
+      {
+        "optionId": 1041,
+        "optionText": "The number of layers"
+      },
+      {
+        "optionId": 1042,
+        "optionText": "The number of features"
+      },
+      {
+        "optionId": 1043,
+        "optionText": "The number of samples processed per weight update"
+      },
+      {
+        "optionId": 1044,
+        "optionText": "The number of epochs"
+      }
+    ],
+    "correctOptionId": 1043
+  },
+  {
+    "questionId": 105,
+    "questionText": "Convolutional Neural Networks (CNNs) are best suited for:",
+    "options": [
+      {
+        "optionId": 1051,
+        "optionText": "Sorting tasks"
+      },
+      {
+        "optionId": 1052,
+        "optionText": "Only tabular data"
+      },
+      {
+        "optionId": 1053,
+        "optionText": "SQL queries"
+      },
+      {
+        "optionId": 1054,
+        "optionText": "Grid-like data such as images"
+      }
+    ],
+    "correctOptionId": 1054
+  },
+  {
+    "questionId": 106,
+    "questionText": "A convolution layer:",
+    "options": [
+      {
+        "optionId": 1061,
+        "optionText": "One-hot encodes inputs"
+      },
+      {
+        "optionId": 1062,
+        "optionText": "Sorts the inputs"
+      },
+      {
+        "optionId": 1063,
+        "optionText": "Clusters inputs"
+      },
+      {
+        "optionId": 1064,
+        "optionText": "Applies learnable filters to extract features"
+      }
+    ],
+    "correctOptionId": 1064
+  },
+  {
+    "questionId": 107,
+    "questionText": "The purpose of a pooling layer is to:",
+    "options": [
+      {
+        "optionId": 1071,
+        "optionText": "Upsample feature maps"
+      },
+      {
+        "optionId": 1072,
+        "optionText": "Downsample feature maps"
+      },
+      {
+        "optionId": 1073,
+        "optionText": "Normalize labels"
+      },
+      {
+        "optionId": 1074,
+        "optionText": "Add more features"
+      }
+    ],
+    "correctOptionId": 1072
+  },
+  {
+    "questionId": 108,
+    "questionText": "Recurrent Neural Networks (RNNs) are designed for:",
+    "options": [
+      {
+        "optionId": 1081,
+        "optionText": "Sequential data"
+      },
+      {
+        "optionId": 1082,
+        "optionText": "Only graphs"
+      },
+      {
+        "optionId": 1083,
+        "optionText": "Only static images"
+      },
+      {
+        "optionId": 1084,
+        "optionText": "Only tabular data"
+      }
+    ],
+    "correctOptionId": 1081
+  },
+  {
+    "questionId": 109,
+    "questionText": "LSTM networks were designed to address:",
+    "options": [
+      {
+        "optionId": 1091,
+        "optionText": "The vanishing gradient problem in RNNs"
+      },
+      {
+        "optionId": 1092,
+        "optionText": "Feature scaling"
+      },
+      {
+        "optionId": 1093,
+        "optionText": "Choosing k"
+      },
+      {
+        "optionId": 1094,
+        "optionText": "Clustering"
+      }
+    ],
+    "correctOptionId": 1091
+  },
+  {
+    "questionId": 110,
+    "questionText": "The Transformer architecture relies mainly on:",
+    "options": [
+      {
+        "optionId": 1101,
+        "optionText": "Convolution only"
+      },
+      {
+        "optionId": 1102,
+        "optionText": "Self-attention"
+      },
+      {
+        "optionId": 1103,
+        "optionText": "K-means"
+      },
+      {
+        "optionId": 1104,
+        "optionText": "Recurrence"
+      }
+    ],
+    "correctOptionId": 1102
+  },
+  {
+    "questionId": 111,
+    "questionText": "Which paper introduced the Transformer?",
+    "options": [
+      {
+        "optionId": 1111,
+        "optionText": "Generative Adversarial Nets"
+      },
+      {
+        "optionId": 1112,
+        "optionText": "ImageNet Classification with Deep CNNs"
+      },
+      {
+        "optionId": 1113,
+        "optionText": "Attention Is All You Need"
+      },
+      {
+        "optionId": 1114,
+        "optionText": "Playing Atari with Deep RL"
+      }
+    ],
+    "correctOptionId": 1113
+  },
+  {
+    "questionId": 112,
+    "questionText": "BERT is:",
+    "options": [
+      {
+        "optionId": 1121,
+        "optionText": "A clustering algorithm"
+      },
+      {
+        "optionId": 1122,
+        "optionText": "A Transformer-based language model"
+      },
+      {
+        "optionId": 1123,
+        "optionText": "A CNN for images"
+      },
+      {
+        "optionId": 1124,
+        "optionText": "An RL algorithm"
+      }
+    ],
+    "correctOptionId": 1122
+  },
+  {
+    "questionId": 113,
+    "questionText": "GPT stands for:",
+    "options": [
+      {
+        "optionId": 1131,
+        "optionText": "Graph Processing Tool"
+      },
+      {
+        "optionId": 1132,
+        "optionText": "Generative Pre-trained Transformer"
+      },
+      {
+        "optionId": 1133,
+        "optionText": "Gradient Pre-training Technique"
+      },
+      {
+        "optionId": 1134,
+        "optionText": "General Purpose Tensor"
+      }
+    ],
+    "correctOptionId": 1132
+  },
+  {
+    "questionId": 114,
+    "questionText": "A GAN consists of:",
+    "options": [
+      {
+        "optionId": 1141,
+        "optionText": "A generator and a discriminator"
+      },
+      {
+        "optionId": 1142,
+        "optionText": "A tree and a forest"
+      },
+      {
+        "optionId": 1143,
+        "optionText": "An agent and environment"
+      },
+      {
+        "optionId": 1144,
+        "optionText": "An encoder and decoder only"
+      }
+    ],
+    "correctOptionId": 1141
+  },
+  {
+    "questionId": 115,
+    "questionText": "Transfer learning means:",
+    "options": [
+      {
+        "optionId": 1151,
+        "optionText": "Deleting model weights"
+      },
+      {
+        "optionId": 1152,
+        "optionText": "Training from scratch always"
+      },
+      {
+        "optionId": 1153,
+        "optionText": "Clustering data"
+      },
+      {
+        "optionId": 1154,
+        "optionText": "Reusing a pre-trained model for a new task"
+      }
+    ],
+    "correctOptionId": 1154
+  },
+  {
+    "questionId": 116,
+    "questionText": "Fine-tuning means:",
+    "options": [
+      {
+        "optionId": 1161,
+        "optionText": "Deleting the dataset"
+      },
+      {
+        "optionId": 1162,
+        "optionText": "Further training a pre-trained model on task-specific data"
+      },
+      {
+        "optionId": 1163,
+        "optionText": "Randomly initializing weights"
+      },
+      {
+        "optionId": 1164,
+        "optionText": "Freezing all weights forever"
+      }
+    ],
+    "correctOptionId": 1162
+  },
+  {
+    "questionId": 117,
+    "questionText": "NLP stands for:",
+    "options": [
+      {
+        "optionId": 1171,
+        "optionText": "Neural Logic Programming"
+      },
+      {
+        "optionId": 1172,
+        "optionText": "Network Layer Protocol"
+      },
+      {
+        "optionId": 1173,
+        "optionText": "Natural Language Processing"
+      },
+      {
+        "optionId": 1174,
+        "optionText": "Numerical Linear Programming"
+      }
+    ],
+    "correctOptionId": 1173
+  },
+  {
+    "questionId": 118,
+    "questionText": "Tokenization in NLP is:",
+    "options": [
+      {
+        "optionId": 1181,
+        "optionText": "Translating text"
+      },
+      {
+        "optionId": 1182,
+        "optionText": "Splitting text into smaller units (tokens)"
+      },
+      {
+        "optionId": 1183,
+        "optionText": "Encrypting text"
+      },
+      {
+        "optionId": 1184,
+        "optionText": "Removing all stop words"
+      }
+    ],
+    "correctOptionId": 1182
+  },
+  {
+    "questionId": 119,
+    "questionText": "TF-IDF measures:",
+    "options": [
+      {
+        "optionId": 1191,
+        "optionText": "Word order"
+      },
+      {
+        "optionId": 1192,
+        "optionText": "Document length"
+      },
+      {
+        "optionId": 1193,
+        "optionText": "The importance of a word in a document relative to a corpus"
+      },
+      {
+        "optionId": 1194,
+        "optionText": "Sentiment of a sentence"
+      }
+    ],
+    "correctOptionId": 1193
+  },
+  {
+    "questionId": 120,
+    "questionText": "Word embeddings are:",
+    "options": [
+      {
+        "optionId": 1201,
+        "optionText": "Dense vector representations of words"
+      },
+      {
+        "optionId": 1202,
+        "optionText": "Images of words"
+      },
+      {
+        "optionId": 1203,
+        "optionText": "Sparse one-hot vectors only"
+      },
+      {
+        "optionId": 1204,
+        "optionText": "Class labels"
+      }
+    ],
+    "correctOptionId": 1201
+  }
+]

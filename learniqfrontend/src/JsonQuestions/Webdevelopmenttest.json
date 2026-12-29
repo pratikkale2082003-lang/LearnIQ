@@ -1,0 +1,2762 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "HTML stands for:",
+    "options": [
+      {
+        "optionId": 1,
+        "optionText": "Home Tool Markup Language"
+      },
+      {
+        "optionId": 2,
+        "optionText": "Hyper Text Markup Language"
+      },
+      {
+        "optionId": 3,
+        "optionText": "High Text Machine Language"
+      },
+      {
+        "optionId": 4,
+        "optionText": "Hyperlink Text Management Language"
+      }
+    ],
+    "correctOptionId": 2
+  },
+  {
+    "questionId": 2,
+    "questionText": "Which tag creates a hyperlink?",
+    "options": [
+      {
+        "optionId": 5,
+        "optionText": "<href>"
+      },
+      {
+        "optionId": 6,
+        "optionText": "<url>"
+      },
+      {
+        "optionId": 7,
+        "optionText": "<a>"
+      },
+      {
+        "optionId": 8,
+        "optionText": "<link>"
+      }
+    ],
+    "correctOptionId": 7
+  },
+  {
+    "questionId": 3,
+    "questionText": "Which tag creates the largest heading?",
+    "options": [
+      {
+        "optionId": 9,
+        "optionText": "<h6>"
+      },
+      {
+        "optionId": 10,
+        "optionText": "<head>"
+      },
+      {
+        "optionId": 11,
+        "optionText": "<heading>"
+      },
+      {
+        "optionId": 12,
+        "optionText": "<h1>"
+      }
+    ],
+    "correctOptionId": 12
+  },
+  {
+    "questionId": 4,
+    "questionText": "Which tag inserts an image?",
+    "options": [
+      {
+        "optionId": 13,
+        "optionText": "<img>"
+      },
+      {
+        "optionId": 14,
+        "optionText": "<image>"
+      },
+      {
+        "optionId": 15,
+        "optionText": "<pic>"
+      },
+      {
+        "optionId": 16,
+        "optionText": "<src>"
+      }
+    ],
+    "correctOptionId": 13
+  },
+  {
+    "questionId": 5,
+    "questionText": "Which attribute provides alternative text for an image?",
+    "options": [
+      {
+        "optionId": 17,
+        "optionText": "href"
+      },
+      {
+        "optionId": 18,
+        "optionText": "alt"
+      },
+      {
+        "optionId": 19,
+        "optionText": "title"
+      },
+      {
+        "optionId": 20,
+        "optionText": "src"
+      }
+    ],
+    "correctOptionId": 18
+  },
+  {
+    "questionId": 6,
+    "questionText": "Which tag creates an unordered list?",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "<li>"
+      },
+      {
+        "optionId": 22,
+        "optionText": "<list>"
+      },
+      {
+        "optionId": 23,
+        "optionText": "<ul>"
+      },
+      {
+        "optionId": 24,
+        "optionText": "<ol>"
+      }
+    ],
+    "correctOptionId": 23
+  },
+  {
+    "questionId": 7,
+    "questionText": "Which tag creates a table row?",
+    "options": [
+      {
+        "optionId": 25,
+        "optionText": "<td>"
+      },
+      {
+        "optionId": 26,
+        "optionText": "<th>"
+      },
+      {
+        "optionId": 27,
+        "optionText": "<row>"
+      },
+      {
+        "optionId": 28,
+        "optionText": "<tr>"
+      }
+    ],
+    "correctOptionId": 28
+  },
+  {
+    "questionId": 8,
+    "questionText": "Which tag defines a table header cell?",
+    "options": [
+      {
+        "optionId": 29,
+        "optionText": "<th>"
+      },
+      {
+        "optionId": 30,
+        "optionText": "<td>"
+      },
+      {
+        "optionId": 31,
+        "optionText": "<thead>"
+      },
+      {
+        "optionId": 32,
+        "optionText": "<header>"
+      }
+    ],
+    "correctOptionId": 29
+  },
+  {
+    "questionId": 9,
+    "questionText": "Which tag defines a paragraph?",
+    "options": [
+      {
+        "optionId": 33,
+        "optionText": "<pg>"
+      },
+      {
+        "optionId": 34,
+        "optionText": "<p>"
+      },
+      {
+        "optionId": 35,
+        "optionText": "<para>"
+      },
+      {
+        "optionId": 36,
+        "optionText": "<text>"
+      }
+    ],
+    "correctOptionId": 34
+  },
+  {
+    "questionId": 10,
+    "questionText": "Which tag creates a line break?",
+    "options": [
+      {
+        "optionId": 37,
+        "optionText": "<lb>"
+      },
+      {
+        "optionId": 38,
+        "optionText": "<newline>"
+      },
+      {
+        "optionId": 39,
+        "optionText": "<br>"
+      },
+      {
+        "optionId": 40,
+        "optionText": "<break>"
+      }
+    ],
+    "correctOptionId": 39
+  },
+  {
+    "questionId": 11,
+    "questionText": "Which attribute uniquely identifies an HTML element?",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": "class"
+      },
+      {
+        "optionId": 42,
+        "optionText": "name"
+      },
+      {
+        "optionId": 43,
+        "optionText": "key"
+      },
+      {
+        "optionId": 44,
+        "optionText": "id"
+      }
+    ],
+    "correctOptionId": 44
+  },
+  {
+    "questionId": 12,
+    "questionText": "Which declaration defines an HTML5 document?",
+    "options": [
+      {
+        "optionId": 45,
+        "optionText": "<!DOCTYPE html>"
+      },
+      {
+        "optionId": 46,
+        "optionText": "<!HTML5>"
+      },
+      {
+        "optionId": 47,
+        "optionText": "<DOCTYPE HTML>"
+      },
+      {
+        "optionId": 48,
+        "optionText": "<HTML5>"
+      }
+    ],
+    "correctOptionId": 45
+  },
+  {
+    "questionId": 13,
+    "questionText": "CSS stands for:",
+    "options": [
+      {
+        "optionId": 49,
+        "optionText": "Colorful Style Sheets"
+      },
+      {
+        "optionId": 50,
+        "optionText": "Cascading Style Sheets"
+      },
+      {
+        "optionId": 51,
+        "optionText": "Computer Style Syntax"
+      },
+      {
+        "optionId": 52,
+        "optionText": "Creative Style System"
+      }
+    ],
+    "correctOptionId": 50
+  },
+  {
+    "questionId": 14,
+    "questionText": "Which property changes text color?",
+    "options": [
+      {
+        "optionId": 53,
+        "optionText": "text-color"
+      },
+      {
+        "optionId": 54,
+        "optionText": "foreground"
+      },
+      {
+        "optionId": 55,
+        "optionText": "color"
+      },
+      {
+        "optionId": 56,
+        "optionText": "font-color"
+      }
+    ],
+    "correctOptionId": 55
+  },
+  {
+    "questionId": 15,
+    "questionText": "Which property changes background color?",
+    "options": [
+      {
+        "optionId": 57,
+        "optionText": "bgcolor"
+      },
+      {
+        "optionId": 58,
+        "optionText": "back-color"
+      },
+      {
+        "optionId": 59,
+        "optionText": "color-background"
+      },
+      {
+        "optionId": 60,
+        "optionText": "background-color"
+      }
+    ],
+    "correctOptionId": 60
+  },
+  {
+    "questionId": 16,
+    "questionText": "Which selector targets an element by id?",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "#"
+      },
+      {
+        "optionId": 62,
+        "optionText": "."
+      },
+      {
+        "optionId": 63,
+        "optionText": "*"
+      },
+      {
+        "optionId": 64,
+        "optionText": "@"
+      }
+    ],
+    "correctOptionId": 61
+  },
+  {
+    "questionId": 17,
+    "questionText": "Which selector targets elements by class?",
+    "options": [
+      {
+        "optionId": 65,
+        "optionText": ":"
+      },
+      {
+        "optionId": 66,
+        "optionText": "."
+      },
+      {
+        "optionId": 67,
+        "optionText": "#"
+      },
+      {
+        "optionId": 68,
+        "optionText": "@"
+      }
+    ],
+    "correctOptionId": 66
+  },
+  {
+    "questionId": 18,
+    "questionText": "Which property controls font size?",
+    "options": [
+      {
+        "optionId": 69,
+        "optionText": "size"
+      },
+      {
+        "optionId": 70,
+        "optionText": "font"
+      },
+      {
+        "optionId": 71,
+        "optionText": "font-size"
+      },
+      {
+        "optionId": 72,
+        "optionText": "text-size"
+      }
+    ],
+    "correctOptionId": 71
+  },
+  {
+    "questionId": 19,
+    "questionText": "Which property makes text bold?",
+    "options": [
+      {
+        "optionId": 73,
+        "optionText": "font-style"
+      },
+      {
+        "optionId": 74,
+        "optionText": "text-bold"
+      },
+      {
+        "optionId": 75,
+        "optionText": "bold"
+      },
+      {
+        "optionId": 76,
+        "optionText": "font-weight"
+      }
+    ],
+    "correctOptionId": 76
+  },
+  {
+    "questionId": 20,
+    "questionText": "Which property controls inner spacing?",
+    "options": [
+      {
+        "optionId": 77,
+        "optionText": "padding"
+      },
+      {
+        "optionId": 78,
+        "optionText": "margin"
+      },
+      {
+        "optionId": 79,
+        "optionText": "border"
+      },
+      {
+        "optionId": 80,
+        "optionText": "spacing"
+      }
+    ],
+    "correctOptionId": 77
+  },
+  {
+    "questionId": 21,
+    "questionText": "Which property controls outer spacing?",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "outside"
+      },
+      {
+        "optionId": 82,
+        "optionText": "margin"
+      },
+      {
+        "optionId": 83,
+        "optionText": "padding"
+      },
+      {
+        "optionId": 84,
+        "optionText": "border"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 22,
+    "questionText": "Which property rounds corners?",
+    "options": [
+      {
+        "optionId": 85,
+        "optionText": "radius"
+      },
+      {
+        "optionId": 86,
+        "optionText": "round"
+      },
+      {
+        "optionId": 87,
+        "optionText": "border-radius"
+      },
+      {
+        "optionId": 88,
+        "optionText": "corner-radius"
+      }
+    ],
+    "correctOptionId": 87
+  },
+  {
+    "questionId": 23,
+    "questionText": "Which rule is used for responsive designs?",
+    "options": [
+      {
+        "optionId": 89,
+        "optionText": "@responsive"
+      },
+      {
+        "optionId": 90,
+        "optionText": "@screen"
+      },
+      {
+        "optionId": 91,
+        "optionText": "@query"
+      },
+      {
+        "optionId": 92,
+        "optionText": "@media"
+      }
+    ],
+    "correctOptionId": 92
+  },
+  {
+    "questionId": 24,
+    "questionText": "Which property controls stacking order?",
+    "options": [
+      {
+        "optionId": 93,
+        "optionText": "z-index"
+      },
+      {
+        "optionId": 94,
+        "optionText": "stack"
+      },
+      {
+        "optionId": 95,
+        "optionText": "layer"
+      },
+      {
+        "optionId": 96,
+        "optionText": "order-index"
+      }
+    ],
+    "correctOptionId": 93
+  },
+  {
+    "questionId": 25,
+    "questionText": "JavaScript is mainly used to:",
+    "options": [
+      {
+        "optionId": 97,
+        "optionText": "Replace HTML"
+      },
+      {
+        "optionId": 98,
+        "optionText": "Add interactivity to web pages"
+      },
+      {
+        "optionId": 99,
+        "optionText": "Style HTML only"
+      },
+      {
+        "optionId": 100,
+        "optionText": "Create databases only"
+      }
+    ],
+    "correctOptionId": 98
+  },
+  {
+    "questionId": 26,
+    "questionText": "Which keyword declares a reassignable block-scoped variable?",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "var"
+      },
+      {
+        "optionId": 102,
+        "optionText": "define"
+      },
+      {
+        "optionId": 103,
+        "optionText": "let"
+      },
+      {
+        "optionId": 104,
+        "optionText": "const"
+      }
+    ],
+    "correctOptionId": 103
+  },
+  {
+    "questionId": 27,
+    "questionText": "Which keyword declares a variable that cannot be reassigned?",
+    "options": [
+      {
+        "optionId": 105,
+        "optionText": "let"
+      },
+      {
+        "optionId": 106,
+        "optionText": "var"
+      },
+      {
+        "optionId": 107,
+        "optionText": "static"
+      },
+      {
+        "optionId": 108,
+        "optionText": "const"
+      }
+    ],
+    "correctOptionId": 108
+  },
+  {
+    "questionId": 28,
+    "questionText": "Which operator checks both value and type?",
+    "options": [
+      {
+        "optionId": 109,
+        "optionText": "==="
+      },
+      {
+        "optionId": 110,
+        "optionText": "=="
+      },
+      {
+        "optionId": 111,
+        "optionText": "="
+      },
+      {
+        "optionId": 112,
+        "optionText": "!="
+      }
+    ],
+    "correctOptionId": 109
+  },
+  {
+    "questionId": 29,
+    "questionText": "Which converts JSON text to a JavaScript object?",
+    "options": [
+      {
+        "optionId": 113,
+        "optionText": "JSON.convert()"
+      },
+      {
+        "optionId": 114,
+        "optionText": "JSON.parse()"
+      },
+      {
+        "optionId": 115,
+        "optionText": "JSON.stringify()"
+      },
+      {
+        "optionId": 116,
+        "optionText": "JSON.object()"
+      }
+    ],
+    "correctOptionId": 114
+  },
+  {
+    "questionId": 30,
+    "questionText": "Which converts an object to JSON text?",
+    "options": [
+      {
+        "optionId": 117,
+        "optionText": "JSON.encode()"
+      },
+      {
+        "optionId": 118,
+        "optionText": "JSON.toText()"
+      },
+      {
+        "optionId": 119,
+        "optionText": "JSON.stringify()"
+      },
+      {
+        "optionId": 120,
+        "optionText": "JSON.parse()"
+      }
+    ],
+    "correctOptionId": 119
+  },
+  {
+    "questionId": 31,
+    "questionText": "Which method adds an item to the end of an array?",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "pop()"
+      },
+      {
+        "optionId": 122,
+        "optionText": "shift()"
+      },
+      {
+        "optionId": 123,
+        "optionText": "addEnd()"
+      },
+      {
+        "optionId": 124,
+        "optionText": "push()"
+      }
+    ],
+    "correctOptionId": 124
+  },
+  {
+    "questionId": 32,
+    "questionText": "Which method removes the last array item?",
+    "options": [
+      {
+        "optionId": 125,
+        "optionText": "pop()"
+      },
+      {
+        "optionId": 126,
+        "optionText": "push()"
+      },
+      {
+        "optionId": 127,
+        "optionText": "shift()"
+      },
+      {
+        "optionId": 128,
+        "optionText": "remove()"
+      }
+    ],
+    "correctOptionId": 125
+  },
+  {
+    "questionId": 33,
+    "questionText": "Which method removes the first array item?",
+    "options": [
+      {
+        "optionId": 129,
+        "optionText": "removeFirst()"
+      },
+      {
+        "optionId": 130,
+        "optionText": "shift()"
+      },
+      {
+        "optionId": 131,
+        "optionText": "unshift()"
+      },
+      {
+        "optionId": 132,
+        "optionText": "first()"
+      }
+    ],
+    "correctOptionId": 130
+  },
+  {
+    "questionId": 34,
+    "questionText": "Which function runs code after a delay?",
+    "options": [
+      {
+        "optionId": 133,
+        "optionText": "delay()"
+      },
+      {
+        "optionId": 134,
+        "optionText": "wait()"
+      },
+      {
+        "optionId": 135,
+        "optionText": "setTimeout()"
+      },
+      {
+        "optionId": 136,
+        "optionText": "setInterval()"
+      }
+    ],
+    "correctOptionId": 135
+  },
+  {
+    "questionId": 35,
+    "questionText": "DOM stands for:",
+    "options": [
+      {
+        "optionId": 137,
+        "optionText": "Data Object Model"
+      },
+      {
+        "optionId": 138,
+        "optionText": "Document Oriented Method"
+      },
+      {
+        "optionId": 139,
+        "optionText": "Digital Object Management"
+      },
+      {
+        "optionId": 140,
+        "optionText": "Document Object Model"
+      }
+    ],
+    "correctOptionId": 140
+  },
+  {
+    "questionId": 36,
+    "questionText": "Which method selects an element by its id?",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "getElementById()"
+      },
+      {
+        "optionId": 142,
+        "optionText": "queryById()"
+      },
+      {
+        "optionId": 143,
+        "optionText": "selectId()"
+      },
+      {
+        "optionId": 144,
+        "optionText": "getIdElement()"
+      }
+    ],
+    "correctOptionId": 141
+  },
+  {
+    "questionId": 37,
+    "questionText": "Bootstrap is primarily a:",
+    "options": [
+      {
+        "optionId": 145,
+        "optionText": "Server"
+      },
+      {
+        "optionId": 146,
+        "optionText": "CSS/JavaScript framework"
+      },
+      {
+        "optionId": 147,
+        "optionText": "Database"
+      },
+      {
+        "optionId": 148,
+        "optionText": "Programming language"
+      }
+    ],
+    "correctOptionId": 146
+  },
+  {
+    "questionId": 38,
+    "questionText": "Which class creates a Bootstrap container?",
+    "options": [
+      {
+        "optionId": 149,
+        "optionText": ".wrapper"
+      },
+      {
+        "optionId": 150,
+        "optionText": ".bootstrap-container"
+      },
+      {
+        "optionId": 151,
+        "optionText": ".container"
+      },
+      {
+        "optionId": 152,
+        "optionText": ".box"
+      }
+    ],
+    "correctOptionId": 151
+  },
+  {
+    "questionId": 39,
+    "questionText": "Which class creates a primary button?",
+    "options": [
+      {
+        "optionId": 153,
+        "optionText": ".button-primary"
+      },
+      {
+        "optionId": 154,
+        "optionText": ".primary-btn"
+      },
+      {
+        "optionId": 155,
+        "optionText": ".btn-blue"
+      },
+      {
+        "optionId": 156,
+        "optionText": ".btn-primary"
+      }
+    ],
+    "correctOptionId": 156
+  },
+  {
+    "questionId": 40,
+    "questionText": "Which class creates a row?",
+    "options": [
+      {
+        "optionId": 157,
+        "optionText": ".row"
+      },
+      {
+        "optionId": 158,
+        "optionText": ".grid-row"
+      },
+      {
+        "optionId": 159,
+        "optionText": ".flex-row"
+      },
+      {
+        "optionId": 160,
+        "optionText": ".line"
+      }
+    ],
+    "correctOptionId": 157
+  },
+  {
+    "questionId": 41,
+    "questionText": "Which class is used for Bootstrap columns?",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": ".cell"
+      },
+      {
+        "optionId": 162,
+        "optionText": ".col"
+      },
+      {
+        "optionId": 163,
+        "optionText": ".column"
+      },
+      {
+        "optionId": 164,
+        "optionText": ".grid-col"
+      }
+    ],
+    "correctOptionId": 162
+  },
+  {
+    "questionId": 42,
+    "questionText": "Bootstrap's standard grid contains how many columns?",
+    "options": [
+      {
+        "optionId": 165,
+        "optionText": "16"
+      },
+      {
+        "optionId": 166,
+        "optionText": "24"
+      },
+      {
+        "optionId": 167,
+        "optionText": "12"
+      },
+      {
+        "optionId": 168,
+        "optionText": "10"
+      }
+    ],
+    "correctOptionId": 167
+  },
+  {
+    "questionId": 43,
+    "questionText": "Which class makes an image responsive?",
+    "options": [
+      {
+        "optionId": 169,
+        "optionText": ".img-responsive"
+      },
+      {
+        "optionId": 170,
+        "optionText": ".responsive-img"
+      },
+      {
+        "optionId": 171,
+        "optionText": ".image-fluid"
+      },
+      {
+        "optionId": 172,
+        "optionText": ".img-fluid"
+      }
+    ],
+    "correctOptionId": 172
+  },
+  {
+    "questionId": 44,
+    "questionText": "Which class hides an element?",
+    "options": [
+      {
+        "optionId": 173,
+        "optionText": ".d-none"
+      },
+      {
+        "optionId": 174,
+        "optionText": ".hide"
+      },
+      {
+        "optionId": 175,
+        "optionText": ".hidden-all"
+      },
+      {
+        "optionId": 176,
+        "optionText": ".none"
+      }
+    ],
+    "correctOptionId": 173
+  },
+  {
+    "questionId": 45,
+    "questionText": "Which class creates a success button?",
+    "options": [
+      {
+        "optionId": 177,
+        "optionText": ".btn-green"
+      },
+      {
+        "optionId": 178,
+        "optionText": ".btn-success"
+      },
+      {
+        "optionId": 179,
+        "optionText": ".success-btn"
+      },
+      {
+        "optionId": 180,
+        "optionText": ".button-success"
+      }
+    ],
+    "correctOptionId": 178
+  },
+  {
+    "questionId": 46,
+    "questionText": "Which class adds padding?",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": ".padding-*"
+      },
+      {
+        "optionId": 182,
+        "optionText": ".space-*"
+      },
+      {
+        "optionId": 183,
+        "optionText": ".p-*"
+      },
+      {
+        "optionId": 184,
+        "optionText": ".pad-*"
+      }
+    ],
+    "correctOptionId": 183
+  },
+  {
+    "questionId": 47,
+    "questionText": "Which class creates a large heading-like display text?",
+    "options": [
+      {
+        "optionId": 185,
+        "optionText": ".heading-large"
+      },
+      {
+        "optionId": 186,
+        "optionText": ".large-text"
+      },
+      {
+        "optionId": 187,
+        "optionText": ".text-display"
+      },
+      {
+        "optionId": 188,
+        "optionText": ".display-1"
+      }
+    ],
+    "correctOptionId": 188
+  },
+  {
+    "questionId": 48,
+    "questionText": "Which class centers text?",
+    "options": [
+      {
+        "optionId": 189,
+        "optionText": ".text-center"
+      },
+      {
+        "optionId": 190,
+        "optionText": ".center-text"
+      },
+      {
+        "optionId": 191,
+        "optionText": ".text-middle"
+      },
+      {
+        "optionId": 192,
+        "optionText": ".align-center"
+      }
+    ],
+    "correctOptionId": 189
+  },
+  {
+    "questionId": 49,
+    "questionText": "URL stands for:",
+    "options": [
+      {
+        "optionId": 193,
+        "optionText": "User Resource Location"
+      },
+      {
+        "optionId": 194,
+        "optionText": "Uniform Resource Locator"
+      },
+      {
+        "optionId": 195,
+        "optionText": "Universal Resource Link"
+      },
+      {
+        "optionId": 196,
+        "optionText": "Unified Reference Locator"
+      }
+    ],
+    "correctOptionId": 194
+  },
+  {
+    "questionId": 50,
+    "questionText": "HTTP stands for:",
+    "options": [
+      {
+        "optionId": 197,
+        "optionText": "Hyperlink Transfer Program"
+      },
+      {
+        "optionId": 198,
+        "optionText": "HyperText Transmission Process"
+      },
+      {
+        "optionId": 199,
+        "optionText": "HyperText Transfer Protocol"
+      },
+      {
+        "optionId": 200,
+        "optionText": "High Transfer Text Process"
+      }
+    ],
+    "correctOptionId": 199
+  },
+  {
+    "questionId": 51,
+    "questionText": "Which HTTP method retrieves data?",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "POST"
+      },
+      {
+        "optionId": 202,
+        "optionText": "DELETE"
+      },
+      {
+        "optionId": 203,
+        "optionText": "PATCH"
+      },
+      {
+        "optionId": 204,
+        "optionText": "GET"
+      }
+    ],
+    "correctOptionId": 204
+  },
+  {
+    "questionId": 52,
+    "questionText": "Which HTTP method commonly creates/submits data?",
+    "options": [
+      {
+        "optionId": 205,
+        "optionText": "POST"
+      },
+      {
+        "optionId": 206,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 207,
+        "optionText": "TRACE"
+      },
+      {
+        "optionId": 208,
+        "optionText": "HEAD"
+      }
+    ],
+    "correctOptionId": 205
+  },
+  {
+    "questionId": 53,
+    "questionText": "Which status code means OK?",
+    "options": [
+      {
+        "optionId": 209,
+        "optionText": "404"
+      },
+      {
+        "optionId": 210,
+        "optionText": "200"
+      },
+      {
+        "optionId": 211,
+        "optionText": "201"
+      },
+      {
+        "optionId": 212,
+        "optionText": "301"
+      }
+    ],
+    "correctOptionId": 210
+  },
+  {
+    "questionId": 54,
+    "questionText": "Which status code means Not Found?",
+    "options": [
+      {
+        "optionId": 213,
+        "optionText": "401"
+      },
+      {
+        "optionId": 214,
+        "optionText": "403"
+      },
+      {
+        "optionId": 215,
+        "optionText": "404"
+      },
+      {
+        "optionId": 216,
+        "optionText": "400"
+      }
+    ],
+    "correctOptionId": 215
+  },
+  {
+    "questionId": 55,
+    "questionText": "Which status code means Internal Server Error?",
+    "options": [
+      {
+        "optionId": 217,
+        "optionText": "502"
+      },
+      {
+        "optionId": 218,
+        "optionText": "404"
+      },
+      {
+        "optionId": 219,
+        "optionText": "301"
+      },
+      {
+        "optionId": 220,
+        "optionText": "500"
+      }
+    ],
+    "correctOptionId": 220
+  },
+  {
+    "questionId": 56,
+    "questionText": "Which status code indicates Unauthorized?",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "401"
+      },
+      {
+        "optionId": 222,
+        "optionText": "200"
+      },
+      {
+        "optionId": 223,
+        "optionText": "201"
+      },
+      {
+        "optionId": 224,
+        "optionText": "204"
+      }
+    ],
+    "correctOptionId": 221
+  },
+  {
+    "questionId": 57,
+    "questionText": "HTTPS commonly uses which security protocol?",
+    "options": [
+      {
+        "optionId": 225,
+        "optionText": "SSH"
+      },
+      {
+        "optionId": 226,
+        "optionText": "TLS"
+      },
+      {
+        "optionId": 227,
+        "optionText": "FTP"
+      },
+      {
+        "optionId": 228,
+        "optionText": "SMTP"
+      }
+    ],
+    "correctOptionId": 226
+  },
+  {
+    "questionId": 58,
+    "questionText": "API stands for:",
+    "options": [
+      {
+        "optionId": 229,
+        "optionText": "Advanced Program Input"
+      },
+      {
+        "optionId": 230,
+        "optionText": "Applied Protocol Interface"
+      },
+      {
+        "optionId": 231,
+        "optionText": "Application Programming Interface"
+      },
+      {
+        "optionId": 232,
+        "optionText": "Application Page Internet"
+      }
+    ],
+    "correctOptionId": 231
+  },
+  {
+    "questionId": 59,
+    "questionText": "REST APIs commonly exchange data using:",
+    "options": [
+      {
+        "optionId": 233,
+        "optionText": "BMP"
+      },
+      {
+        "optionId": 234,
+        "optionText": "EXE"
+      },
+      {
+        "optionId": 235,
+        "optionText": "DLL"
+      },
+      {
+        "optionId": 236,
+        "optionText": "JSON"
+      }
+    ],
+    "correctOptionId": 236
+  },
+  {
+    "questionId": 60,
+    "questionText": "Which HTTP method is normally used to delete a resource?",
+    "options": [
+      {
+        "optionId": 237,
+        "optionText": "DELETE"
+      },
+      {
+        "optionId": 238,
+        "optionText": "REMOVE"
+      },
+      {
+        "optionId": 239,
+        "optionText": "DROP"
+      },
+      {
+        "optionId": 240,
+        "optionText": "CLEAR"
+      }
+    ],
+    "correctOptionId": 237
+  },
+  {
+    "questionId": 61,
+    "questionText": "React is a:",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "CSS compiler"
+      },
+      {
+        "optionId": 242,
+        "optionText": "JavaScript library for building UIs"
+      },
+      {
+        "optionId": 243,
+        "optionText": "Database"
+      },
+      {
+        "optionId": 244,
+        "optionText": "Java framework"
+      }
+    ],
+    "correctOptionId": 242
+  },
+  {
+    "questionId": 62,
+    "questionText": "React commonly uses which syntax extension?",
+    "options": [
+      {
+        "optionId": 245,
+        "optionText": "XMLJS"
+      },
+      {
+        "optionId": 246,
+        "optionText": "HTMLX"
+      },
+      {
+        "optionId": 247,
+        "optionText": "JSX"
+      },
+      {
+        "optionId": 248,
+        "optionText": "JAX"
+      }
+    ],
+    "correctOptionId": 247
+  },
+  {
+    "questionId": 63,
+    "questionText": "JSX stands for/means:",
+    "options": [
+      {
+        "optionId": 249,
+        "optionText": "Java Syntax Extension"
+      },
+      {
+        "optionId": 250,
+        "optionText": "JSON XML"
+      },
+      {
+        "optionId": 251,
+        "optionText": "JavaScript XHTML"
+      },
+      {
+        "optionId": 252,
+        "optionText": "JavaScript XML syntax"
+      }
+    ],
+    "correctOptionId": 252
+  },
+  {
+    "questionId": 64,
+    "questionText": "Which hook manages component state?",
+    "options": [
+      {
+        "optionId": 253,
+        "optionText": "useState"
+      },
+      {
+        "optionId": 254,
+        "optionText": "useValue"
+      },
+      {
+        "optionId": 255,
+        "optionText": "useData"
+      },
+      {
+        "optionId": 256,
+        "optionText": "useStore"
+      }
+    ],
+    "correctOptionId": 253
+  },
+  {
+    "questionId": 65,
+    "questionText": "Which hook handles side effects?",
+    "options": [
+      {
+        "optionId": 257,
+        "optionText": "useEvent"
+      },
+      {
+        "optionId": 258,
+        "optionText": "useEffect"
+      },
+      {
+        "optionId": 259,
+        "optionText": "useAction"
+      },
+      {
+        "optionId": 260,
+        "optionText": "useSide"
+      }
+    ],
+    "correctOptionId": 258
+  },
+  {
+    "questionId": 66,
+    "questionText": "Props are:",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "Database rows"
+      },
+      {
+        "optionId": 262,
+        "optionText": "HTTP methods"
+      },
+      {
+        "optionId": 263,
+        "optionText": "Data passed to components"
+      },
+      {
+        "optionId": 264,
+        "optionText": "CSS variables"
+      }
+    ],
+    "correctOptionId": 263
+  },
+  {
+    "questionId": 67,
+    "questionText": "Can a child normally modify props directly?",
+    "options": [
+      {
+        "optionId": 265,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 266,
+        "optionText": "Only in CSS"
+      },
+      {
+        "optionId": 267,
+        "optionText": "Only in class components"
+      },
+      {
+        "optionId": 268,
+        "optionText": "No"
+      }
+    ],
+    "correctOptionId": 268
+  },
+  {
+    "questionId": 68,
+    "questionText": "A React component is a:",
+    "options": [
+      {
+        "optionId": 269,
+        "optionText": "Reusable UI building block"
+      },
+      {
+        "optionId": 270,
+        "optionText": "Database table"
+      },
+      {
+        "optionId": 271,
+        "optionText": "HTTP request"
+      },
+      {
+        "optionId": 272,
+        "optionText": "CSS selector"
+      }
+    ],
+    "correctOptionId": 269
+  },
+  {
+    "questionId": 69,
+    "questionText": "Why is key used when rendering lists?",
+    "options": [
+      {
+        "optionId": 273,
+        "optionText": "To create state"
+      },
+      {
+        "optionId": 274,
+        "optionText": "To help React identify list items"
+      },
+      {
+        "optionId": 275,
+        "optionText": "To style items"
+      },
+      {
+        "optionId": 276,
+        "optionText": "To send requests"
+      }
+    ],
+    "correctOptionId": 274
+  },
+  {
+    "questionId": 70,
+    "questionText": "Which hook accesses React Context?",
+    "options": [
+      {
+        "optionId": 277,
+        "optionText": "useGlobal"
+      },
+      {
+        "optionId": 278,
+        "optionText": "useDataContext"
+      },
+      {
+        "optionId": 279,
+        "optionText": "useContext"
+      },
+      {
+        "optionId": 280,
+        "optionText": "useProvider"
+      }
+    ],
+    "correctOptionId": 279
+  },
+  {
+    "questionId": 71,
+    "questionText": "What is conditional rendering?",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "Rendering only CSS"
+      },
+      {
+        "optionId": 282,
+        "optionText": "Rendering a database"
+      },
+      {
+        "optionId": 283,
+        "optionText": "Rendering HTTP headers"
+      },
+      {
+        "optionId": 284,
+        "optionText": "Rendering UI based on a condition"
+      }
+    ],
+    "correctOptionId": 284
+  },
+  {
+    "questionId": 72,
+    "questionText": "Which library is commonly used for routing in React?",
+    "options": [
+      {
+        "optionId": 285,
+        "optionText": "React Router"
+      },
+      {
+        "optionId": 286,
+        "optionText": "React Path"
+      },
+      {
+        "optionId": 287,
+        "optionText": "RouteJS"
+      },
+      {
+        "optionId": 288,
+        "optionText": "React Navigation Web"
+      }
+    ],
+    "correctOptionId": 285
+  },
+  {
+    "questionId": 73,
+    "questionText": "Spring Boot helps developers:",
+    "options": [
+      {
+        "optionId": 289,
+        "optionText": "Manage browsers"
+      },
+      {
+        "optionId": 290,
+        "optionText": "Build Spring applications quickly"
+      },
+      {
+        "optionId": 291,
+        "optionText": "Edit images"
+      },
+      {
+        "optionId": 292,
+        "optionText": "Write CSS"
+      }
+    ],
+    "correctOptionId": 290
+  },
+  {
+    "questionId": 74,
+    "questionText": "Which annotation marks the main Spring Boot application?",
+    "options": [
+      {
+        "optionId": 293,
+        "optionText": "@BootApp"
+      },
+      {
+        "optionId": 294,
+        "optionText": "@SpringStart"
+      },
+      {
+        "optionId": 295,
+        "optionText": "@SpringBootApplication"
+      },
+      {
+        "optionId": 296,
+        "optionText": "@SpringMain"
+      }
+    ],
+    "correctOptionId": 295
+  },
+  {
+    "questionId": 75,
+    "questionText": "Which annotation is used for a REST controller?",
+    "options": [
+      {
+        "optionId": 297,
+        "optionText": "@WebAPI"
+      },
+      {
+        "optionId": 298,
+        "optionText": "@REST"
+      },
+      {
+        "optionId": 299,
+        "optionText": "@ControllerREST"
+      },
+      {
+        "optionId": 300,
+        "optionText": "@RestController"
+      }
+    ],
+    "correctOptionId": 300
+  },
+  {
+    "questionId": 76,
+    "questionText": "Which annotation maps GET requests?",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "@GetMapping"
+      },
+      {
+        "optionId": 302,
+        "optionText": "@GET"
+      },
+      {
+        "optionId": 303,
+        "optionText": "@HttpGet"
+      },
+      {
+        "optionId": 304,
+        "optionText": "@RequestGET"
+      }
+    ],
+    "correctOptionId": 301
+  },
+  {
+    "questionId": 77,
+    "questionText": "Which annotation maps POST requests?",
+    "options": [
+      {
+        "optionId": 305,
+        "optionText": "@RequestPOST"
+      },
+      {
+        "optionId": 306,
+        "optionText": "@PostMapping"
+      },
+      {
+        "optionId": 307,
+        "optionText": "@POST"
+      },
+      {
+        "optionId": 308,
+        "optionText": "@HttpPost"
+      }
+    ],
+    "correctOptionId": 306
+  },
+  {
+    "questionId": 78,
+    "questionText": "Which annotation is commonly used for dependency injection?",
+    "options": [
+      {
+        "optionId": 309,
+        "optionText": "@Dependency"
+      },
+      {
+        "optionId": 310,
+        "optionText": "@WireOnly"
+      },
+      {
+        "optionId": 311,
+        "optionText": "@Autowired"
+      },
+      {
+        "optionId": 312,
+        "optionText": "@InjectBeanOnly"
+      }
+    ],
+    "correctOptionId": 311
+  },
+  {
+    "questionId": 79,
+    "questionText": "Dependency Injection means:",
+    "options": [
+      {
+        "optionId": 313,
+        "optionText": "Deleting objects"
+      },
+      {
+        "optionId": 314,
+        "optionText": "Creating CSS"
+      },
+      {
+        "optionId": 315,
+        "optionText": "Sending emails"
+      },
+      {
+        "optionId": 316,
+        "optionText": "Providing required dependencies to an object"
+      }
+    ],
+    "correctOptionId": 316
+  },
+  {
+    "questionId": 80,
+    "questionText": "Hibernate is mainly a:",
+    "options": [
+      {
+        "optionId": 317,
+        "optionText": "ORM framework"
+      },
+      {
+        "optionId": 318,
+        "optionText": "Web browser"
+      },
+      {
+        "optionId": 319,
+        "optionText": "CSS library"
+      },
+      {
+        "optionId": 320,
+        "optionText": "Testing language"
+      }
+    ],
+    "correctOptionId": 317
+  },
+  {
+    "questionId": 81,
+    "questionText": "ORM stands for:",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "Object Runtime Management"
+      },
+      {
+        "optionId": 322,
+        "optionText": "Object-Relational Mapping"
+      },
+      {
+        "optionId": 323,
+        "optionText": "Object Request Model"
+      },
+      {
+        "optionId": 324,
+        "optionText": "Online Resource Mapping"
+      }
+    ],
+    "correctOptionId": 322
+  },
+  {
+    "questionId": 82,
+    "questionText": "Which annotation marks a JPA entity?",
+    "options": [
+      {
+        "optionId": 325,
+        "optionText": "@Model"
+      },
+      {
+        "optionId": 326,
+        "optionText": "@Database"
+      },
+      {
+        "optionId": 327,
+        "optionText": "@Entity"
+      },
+      {
+        "optionId": 328,
+        "optionText": "@TableEntity"
+      }
+    ],
+    "correctOptionId": 327
+  },
+  {
+    "questionId": 83,
+    "questionText": "Which annotation identifies a primary key?",
+    "options": [
+      {
+        "optionId": 329,
+        "optionText": "@Primary"
+      },
+      {
+        "optionId": 330,
+        "optionText": "@Key"
+      },
+      {
+        "optionId": 331,
+        "optionText": "@PK"
+      },
+      {
+        "optionId": 332,
+        "optionText": "@Id"
+      }
+    ],
+    "correctOptionId": 332
+  },
+  {
+    "questionId": 84,
+    "questionText": "Which layer usually contains business logic?",
+    "options": [
+      {
+        "optionId": 333,
+        "optionText": "Service"
+      },
+      {
+        "optionId": 334,
+        "optionText": "Controller only"
+      },
+      {
+        "optionId": 335,
+        "optionText": "Database only"
+      },
+      {
+        "optionId": 336,
+        "optionText": "HTML"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 85,
+    "questionText": "SQL stands for:",
+    "options": [
+      {
+        "optionId": 337,
+        "optionText": "Structured Question Language"
+      },
+      {
+        "optionId": 338,
+        "optionText": "Structured Query Language"
+      },
+      {
+        "optionId": 339,
+        "optionText": "Simple Query Language"
+      },
+      {
+        "optionId": 340,
+        "optionText": "System Query Logic"
+      }
+    ],
+    "correctOptionId": 338
+  },
+  {
+    "questionId": 86,
+    "questionText": "Which command retrieves data?",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "FETCHALL"
+      },
+      {
+        "optionId": 342,
+        "optionText": "READ"
+      },
+      {
+        "optionId": 343,
+        "optionText": "SELECT"
+      },
+      {
+        "optionId": 344,
+        "optionText": "GET"
+      }
+    ],
+    "correctOptionId": 343
+  },
+  {
+    "questionId": 87,
+    "questionText": "Which command adds a row?",
+    "options": [
+      {
+        "optionId": 345,
+        "optionText": "ADD"
+      },
+      {
+        "optionId": 346,
+        "optionText": "CREATE ROW"
+      },
+      {
+        "optionId": 347,
+        "optionText": "APPEND"
+      },
+      {
+        "optionId": 348,
+        "optionText": "INSERT"
+      }
+    ],
+    "correctOptionId": 348
+  },
+  {
+    "questionId": 88,
+    "questionText": "Which command modifies existing rows?",
+    "options": [
+      {
+        "optionId": 349,
+        "optionText": "UPDATE"
+      },
+      {
+        "optionId": 350,
+        "optionText": "MODIFY"
+      },
+      {
+        "optionId": 351,
+        "optionText": "CHANGE"
+      },
+      {
+        "optionId": 352,
+        "optionText": "EDIT"
+      }
+    ],
+    "correctOptionId": 349
+  },
+  {
+    "questionId": 89,
+    "questionText": "Which command removes rows?",
+    "options": [
+      {
+        "optionId": 353,
+        "optionText": "CLEAR"
+      },
+      {
+        "optionId": 354,
+        "optionText": "DELETE"
+      },
+      {
+        "optionId": 355,
+        "optionText": "REMOVE"
+      },
+      {
+        "optionId": 356,
+        "optionText": "DROP ROW"
+      }
+    ],
+    "correctOptionId": 354
+  },
+  {
+    "questionId": 90,
+    "questionText": "Which clause filters rows?",
+    "options": [
+      {
+        "optionId": 357,
+        "optionText": "HAVINGONLY"
+      },
+      {
+        "optionId": 358,
+        "optionText": "WHEN"
+      },
+      {
+        "optionId": 359,
+        "optionText": "WHERE"
+      },
+      {
+        "optionId": 360,
+        "optionText": "FILTER"
+      }
+    ],
+    "correctOptionId": 359
+  },
+  {
+    "questionId": 91,
+    "questionText": "Which clause sorts results?",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "SORT BY"
+      },
+      {
+        "optionId": 362,
+        "optionText": "GROUP BY"
+      },
+      {
+        "optionId": 363,
+        "optionText": "ARRANGE"
+      },
+      {
+        "optionId": 364,
+        "optionText": "ORDER BY"
+      }
+    ],
+    "correctOptionId": 364
+  },
+  {
+    "questionId": 92,
+    "questionText": "Which clause groups rows?",
+    "options": [
+      {
+        "optionId": 365,
+        "optionText": "GROUP BY"
+      },
+      {
+        "optionId": 366,
+        "optionText": "ORDER BY"
+      },
+      {
+        "optionId": 367,
+        "optionText": "COLLECT BY"
+      },
+      {
+        "optionId": 368,
+        "optionText": "MERGE BY"
+      }
+    ],
+    "correctOptionId": 365
+  },
+  {
+    "questionId": 93,
+    "questionText": "Which function counts rows?",
+    "options": [
+      {
+        "optionId": 369,
+        "optionText": "ROWS()"
+      },
+      {
+        "optionId": 370,
+        "optionText": "COUNT()"
+      },
+      {
+        "optionId": 371,
+        "optionText": "TOTAL()"
+      },
+      {
+        "optionId": 372,
+        "optionText": "NUMBER()"
+      }
+    ],
+    "correctOptionId": 370
+  },
+  {
+    "questionId": 94,
+    "questionText": "Which keyword removes duplicate results?",
+    "options": [
+      {
+        "optionId": 373,
+        "optionText": "NODUP"
+      },
+      {
+        "optionId": 374,
+        "optionText": "DIFFERENT"
+      },
+      {
+        "optionId": 375,
+        "optionText": "DISTINCT"
+      },
+      {
+        "optionId": 376,
+        "optionText": "UNIQUEONLY"
+      }
+    ],
+    "correctOptionId": 375
+  },
+  {
+    "questionId": 95,
+    "questionText": "A primary key:",
+    "options": [
+      {
+        "optionId": 377,
+        "optionText": "Allows duplicates only"
+      },
+      {
+        "optionId": 378,
+        "optionText": "Stores a password"
+      },
+      {
+        "optionId": 379,
+        "optionText": "Creates a view"
+      },
+      {
+        "optionId": 380,
+        "optionText": "Uniquely identifies a row"
+      }
+    ],
+    "correctOptionId": 380
+  },
+  {
+    "questionId": 96,
+    "questionText": "A foreign key:",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "References a key in another table"
+      },
+      {
+        "optionId": 382,
+        "optionText": "Is always a password"
+      },
+      {
+        "optionId": 383,
+        "optionText": "Must be a primary key"
+      },
+      {
+        "optionId": 384,
+        "optionText": "Deletes a table"
+      }
+    ],
+    "correctOptionId": 381
+  },
+  {
+    "questionId": 97,
+    "questionText": "What does CORS stand for?",
+    "options": [
+      {
+        "optionId": 385,
+        "optionText": "Cross-Origin Response Security"
+      },
+      {
+        "optionId": 386,
+        "optionText": "Cross-Origin Resource Sharing"
+      },
+      {
+        "optionId": 387,
+        "optionText": "Client-Origin Routing Service"
+      },
+      {
+        "optionId": 388,
+        "optionText": "Cross-Object Request System"
+      }
+    ],
+    "correctOptionId": 386
+  },
+  {
+    "questionId": 98,
+    "questionText": "Which browser storage keeps key-value data without automatically sending it to the server?",
+    "options": [
+      {
+        "optionId": 389,
+        "optionText": "Session header"
+      },
+      {
+        "optionId": 390,
+        "optionText": "Cache-Control"
+      },
+      {
+        "optionId": 391,
+        "optionText": "localStorage"
+      },
+      {
+        "optionId": 392,
+        "optionText": "Cookie"
+      }
+    ],
+    "correctOptionId": 391
+  },
+  {
+    "questionId": 99,
+    "questionText": "Which storage is generally cleared when the browser tab/session ends?",
+    "options": [
+      {
+        "optionId": 393,
+        "optionText": "localStorage"
+      },
+      {
+        "optionId": 394,
+        "optionText": "Database"
+      },
+      {
+        "optionId": 395,
+        "optionText": "IndexedDB only"
+      },
+      {
+        "optionId": 396,
+        "optionText": "sessionStorage"
+      }
+    ],
+    "correctOptionId": 396
+  },
+  {
+    "questionId": 100,
+    "questionText": "A cookie is:",
+    "options": [
+      {
+        "optionId": 397,
+        "optionText": "Small data stored by the browser"
+      },
+      {
+        "optionId": 398,
+        "optionText": "A server program"
+      },
+      {
+        "optionId": 399,
+        "optionText": "An image"
+      },
+      {
+        "optionId": 400,
+        "optionText": "A CSS rule"
+      }
+    ],
+    "correctOptionId": 397
+  },
+  {
+    "questionId": 101,
+    "questionText": "What is Git?",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "A CSS framework"
+      },
+      {
+        "optionId": 402,
+        "optionText": "A version control system"
+      },
+      {
+        "optionId": 403,
+        "optionText": "A database"
+      },
+      {
+        "optionId": 404,
+        "optionText": "A web browser"
+      }
+    ],
+    "correctOptionId": 402
+  },
+  {
+    "questionId": 102,
+    "questionText": "Which Git command copies a remote repository?",
+    "options": [
+      {
+        "optionId": 405,
+        "optionText": "git download"
+      },
+      {
+        "optionId": 406,
+        "optionText": "git pull-new"
+      },
+      {
+        "optionId": 407,
+        "optionText": "git clone"
+      },
+      {
+        "optionId": 408,
+        "optionText": "git copy"
+      }
+    ],
+    "correctOptionId": 407
+  },
+  {
+    "questionId": 103,
+    "questionText": "Which Git command records changes in local history?",
+    "options": [
+      {
+        "optionId": 409,
+        "optionText": "git save"
+      },
+      {
+        "optionId": 410,
+        "optionText": "git record"
+      },
+      {
+        "optionId": 411,
+        "optionText": "git history"
+      },
+      {
+        "optionId": 412,
+        "optionText": "git commit"
+      }
+    ],
+    "correctOptionId": 412
+  },
+  {
+    "questionId": 104,
+    "questionText": "Which Git command downloads and integrates remote changes?",
+    "options": [
+      {
+        "optionId": 413,
+        "optionText": "git pull"
+      },
+      {
+        "optionId": 414,
+        "optionText": "git fetch-only"
+      },
+      {
+        "optionId": 415,
+        "optionText": "git download"
+      },
+      {
+        "optionId": 416,
+        "optionText": "git merge-remote"
+      }
+    ],
+    "correctOptionId": 413
+  },
+  {
+    "questionId": 105,
+    "questionText": "What is npm?",
+    "options": [
+      {
+        "optionId": 417,
+        "optionText": "A Java compiler"
+      },
+      {
+        "optionId": 418,
+        "optionText": "A package manager for JavaScript"
+      },
+      {
+        "optionId": 419,
+        "optionText": "A database"
+      },
+      {
+        "optionId": 420,
+        "optionText": "A browser"
+      }
+    ],
+    "correctOptionId": 418
+  },
+  {
+    "questionId": 106,
+    "questionText": "What does JSON stand for?",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "JavaScript Online Notation"
+      },
+      {
+        "optionId": 422,
+        "optionText": "JSON Object Name"
+      },
+      {
+        "optionId": 423,
+        "optionText": "JavaScript Object Notation"
+      },
+      {
+        "optionId": 424,
+        "optionText": "Java Source Object Network"
+      }
+    ],
+    "correctOptionId": 423
+  },
+  {
+    "questionId": 107,
+    "questionText": "What is responsive web design?",
+    "options": [
+      {
+        "optionId": 425,
+        "optionText": "Design only for desktop"
+      },
+      {
+        "optionId": 426,
+        "optionText": "Design only for mobile"
+      },
+      {
+        "optionId": 427,
+        "optionText": "Design without CSS"
+      },
+      {
+        "optionId": 428,
+        "optionText": "Design that adapts to different screen sizes"
+      }
+    ],
+    "correctOptionId": 428
+  },
+  {
+    "questionId": 108,
+    "questionText": "Which tool is commonly used to inspect HTML/CSS in a browser?",
+    "options": [
+      {
+        "optionId": 429,
+        "optionText": "Developer Tools"
+      },
+      {
+        "optionId": 430,
+        "optionText": "Task Manager"
+      },
+      {
+        "optionId": 431,
+        "optionText": "File Explorer"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Control Panel"
+      }
+    ],
+    "correctOptionId": 429
+  },
+  {
+    "questionId": 109,
+    "questionText": "Which HTML tag creates a form?",
+    "options": [
+      {
+        "optionId": 433,
+        "optionText": "<submit>"
+      },
+      {
+        "optionId": 434,
+        "optionText": "<form>"
+      },
+      {
+        "optionId": 435,
+        "optionText": "<input>"
+      },
+      {
+        "optionId": 436,
+        "optionText": "<fieldset>"
+      }
+    ],
+    "correctOptionId": 434
+  },
+  {
+    "questionId": 110,
+    "questionText": "Which input type is used for an email address?",
+    "options": [
+      {
+        "optionId": 437,
+        "optionText": "text-email"
+      },
+      {
+        "optionId": 438,
+        "optionText": "address"
+      },
+      {
+        "optionId": 439,
+        "optionText": "email"
+      },
+      {
+        "optionId": 440,
+        "optionText": "mailbox"
+      }
+    ],
+    "correctOptionId": 439
+  },
+  {
+    "questionId": 111,
+    "questionText": "Which input type hides typed characters?",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "hidden-text"
+      },
+      {
+        "optionId": 442,
+        "optionText": "secure"
+      },
+      {
+        "optionId": 443,
+        "optionText": "private"
+      },
+      {
+        "optionId": 444,
+        "optionText": "password"
+      }
+    ],
+    "correctOptionId": 444
+  },
+  {
+    "questionId": 112,
+    "questionText": "Which attribute makes an input mandatory?",
+    "options": [
+      {
+        "optionId": 445,
+        "optionText": "required"
+      },
+      {
+        "optionId": 446,
+        "optionText": "must"
+      },
+      {
+        "optionId": 447,
+        "optionText": "validate"
+      },
+      {
+        "optionId": 448,
+        "optionText": "needed"
+      }
+    ],
+    "correctOptionId": 445
+  },
+  {
+    "questionId": 113,
+    "questionText": "Which attribute gives an input a hint?",
+    "options": [
+      {
+        "optionId": 449,
+        "optionText": "example"
+      },
+      {
+        "optionId": 450,
+        "optionText": "placeholder"
+      },
+      {
+        "optionId": 451,
+        "optionText": "hint"
+      },
+      {
+        "optionId": 452,
+        "optionText": "help"
+      }
+    ],
+    "correctOptionId": 450
+  },
+  {
+    "questionId": 114,
+    "questionText": "Which form method appends submitted data to the URL?",
+    "options": [
+      {
+        "optionId": 453,
+        "optionText": "PUT"
+      },
+      {
+        "optionId": 454,
+        "optionText": "PATCH"
+      },
+      {
+        "optionId": 455,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 456,
+        "optionText": "POST"
+      }
+    ],
+    "correctOptionId": 455
+  },
+  {
+    "questionId": 115,
+    "questionText": "Which form method sends data in the request body?",
+    "options": [
+      {
+        "optionId": 457,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 458,
+        "optionText": "HEAD"
+      },
+      {
+        "optionId": 459,
+        "optionText": "OPTIONS"
+      },
+      {
+        "optionId": 460,
+        "optionText": "POST"
+      }
+    ],
+    "correctOptionId": 460
+  },
+  {
+    "questionId": 116,
+    "questionText": "What is an API endpoint?",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "A specific URL/resource used to access an API operation"
+      },
+      {
+        "optionId": 462,
+        "optionText": "A CSS selector"
+      },
+      {
+        "optionId": 463,
+        "optionText": "A database password"
+      },
+      {
+        "optionId": 464,
+        "optionText": "A browser extension"
+      }
+    ],
+    "correctOptionId": 461
+  },
+  {
+    "questionId": 117,
+    "questionText": "What is CRUD?",
+    "options": [
+      {
+        "optionId": 465,
+        "optionText": "Connect, Read, Undo, Drop"
+      },
+      {
+        "optionId": 466,
+        "optionText": "Create, Read, Update, Delete"
+      },
+      {
+        "optionId": 467,
+        "optionText": "Copy, Run, Upload, Download"
+      },
+      {
+        "optionId": 468,
+        "optionText": "Create, Render, Use, Deploy"
+      }
+    ],
+    "correctOptionId": 466
+  },
+  {
+    "questionId": 118,
+    "questionText": "Which HTTP status commonly indicates successful resource creation?",
+    "options": [
+      {
+        "optionId": 469,
+        "optionText": "204"
+      },
+      {
+        "optionId": 470,
+        "optionText": "301"
+      },
+      {
+        "optionId": 471,
+        "optionText": "201"
+      },
+      {
+        "optionId": 472,
+        "optionText": "200"
+      }
+    ],
+    "correctOptionId": 471
+  },
+  {
+    "questionId": 119,
+    "questionText": "Which HTTP status commonly indicates a bad client request?",
+    "options": [
+      {
+        "optionId": 473,
+        "optionText": "401"
+      },
+      {
+        "optionId": 474,
+        "optionText": "404"
+      },
+      {
+        "optionId": 475,
+        "optionText": "500"
+      },
+      {
+        "optionId": 476,
+        "optionText": "400"
+      }
+    ],
+    "correctOptionId": 476
+  },
+  {
+    "questionId": 120,
+    "questionText": "Which HTTP method is commonly used for a partial update?",
+    "options": [
+      {
+        "optionId": 477,
+        "optionText": "PATCH"
+      },
+      {
+        "optionId": 478,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 479,
+        "optionText": "HEAD"
+      },
+      {
+        "optionId": 480,
+        "optionText": "TRACE"
+      }
+    ],
+    "correctOptionId": 477
+  }
+]

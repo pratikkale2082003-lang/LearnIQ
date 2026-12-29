@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function StudentNavbar() {
   const navigate = useNavigate();
@@ -13,13 +13,13 @@ function StudentNavbar() {
 
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary px-4 sticky-top">
-      <span className="navbar-brand fw-bold">
+      <Link to="/student" className="navbar-brand fw-bold">
         🎓 Student Panel
-      </span>
+      </Link>
 
       <div className="ms-auto">
         <span className="text-white">
-          {email} |{" "}
+          <Link to="/student/profile" className="text-white me-2" title="My profile">{email}</Link>|{" "}
           <span
             style={{ cursor: "pointer", textDecoration: "underline" }}
             onClick={logout}

@@ -1,5 +1,4 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import Login from "./components/Login";
 import Register from "./components/Register";
@@ -8,17 +7,19 @@ import AdminDashboard from "./components/AdminDashboard";
 import CreateTest from "./components/CreateTest";
 import ScheduleTest from "./components/ScheduleTest";
 import TestRequests from "./components/TestRequests";
+import AdminResults from "./components/AdminResults";
+import AdminStudents from "./components/AdminStudents";   // NEW
 
 import StudentDashboard from "./components/StudentDashboard";
 import TestPage from "./components/TestPage";
 import Result from "./components/Result";
+import MyResults from "./components/MyResults";
 import ProtectedRoute from "./components/ProtectedRoute";
+import Profile from "./components/Profile";
 
 function App() {
   return (
     <>
-      <Navbar />
-
       <Routes>
         {/* ===== PUBLIC ROUTES ===== */}
         <Route path="/" element={<Home />} />
@@ -43,6 +44,8 @@ function App() {
             </ProtectedRoute>
           }
         />
+        <Route path="/student/profile" element={<ProtectedRoute allowedRole="student"><Profile /></ProtectedRoute>} />
+<Route path="/admin/profile" element={<ProtectedRoute allowedRole="admin"><Profile /></ProtectedRoute>} />
 
         <Route
           path="/schedule-test"
@@ -58,6 +61,25 @@ function App() {
           element={
             <ProtectedRoute allowedRole="admin">
               <TestRequests />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/results"
+          element={
+            <ProtectedRoute allowedRole="admin">
+              <AdminResults />
+            </ProtectedRoute>
+          }
+        />
+
+        {/* NEW: admin la sarva students */}
+        <Route
+          path="/admin/students"
+          element={
+            <ProtectedRoute allowedRole="admin">
+              <AdminStudents />
             </ProtectedRoute>
           }
         />
@@ -86,6 +108,15 @@ function App() {
           element={
             <ProtectedRoute allowedRole="student">
               <Result />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/student/results"
+          element={
+            <ProtectedRoute allowedRole="student">
+              <MyResults />
             </ProtectedRoute>
           }
         />

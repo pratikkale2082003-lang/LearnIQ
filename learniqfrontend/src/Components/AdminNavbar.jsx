@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function AdminNavbar() {
   const navigate = useNavigate();
@@ -19,7 +19,8 @@ function AdminNavbar() {
 
       <div className="ms-auto">
         <span className="text-white">
-          {email} |{" "}
+          <Link to="/admin" className="text-white me-2">Dashboard</Link>|{" "}
+          <Link to="/admin/profile" className="text-white mx-2" title="My profile">{email}</Link>|{" "}
           <span
             style={{
               cursor: "pointer",

@@ -1,0 +1,2762 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "Who developed the C programming language?",
+    "options": [
+      {
+        "optionId": 11,
+        "optionText": "Ken Thompson"
+      },
+      {
+        "optionId": 12,
+        "optionText": "Bjarne Stroustrup"
+      },
+      {
+        "optionId": 13,
+        "optionText": "Dennis Ritchie"
+      },
+      {
+        "optionId": 14,
+        "optionText": "James Gosling"
+      }
+    ],
+    "correctOptionId": 13
+  },
+  {
+    "questionId": 2,
+    "questionText": "C was developed at Bell Labs around the year:",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "1960"
+      },
+      {
+        "optionId": 22,
+        "optionText": "1985"
+      },
+      {
+        "optionId": 23,
+        "optionText": "1991"
+      },
+      {
+        "optionId": 24,
+        "optionText": "1972"
+      }
+    ],
+    "correctOptionId": 24
+  },
+  {
+    "questionId": 3,
+    "questionText": "Which header file is required for printf()?",
+    "options": [
+      {
+        "optionId": 31,
+        "optionText": "<conio.h>"
+      },
+      {
+        "optionId": 32,
+        "optionText": "<stdio.h>"
+      },
+      {
+        "optionId": 33,
+        "optionText": "<string.h>"
+      },
+      {
+        "optionId": 34,
+        "optionText": "<stdlib.h>"
+      }
+    ],
+    "correctOptionId": 32
+  },
+  {
+    "questionId": 4,
+    "questionText": "C is primarily a:",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": "Markup language"
+      },
+      {
+        "optionId": 42,
+        "optionText": "Purely functional language"
+      },
+      {
+        "optionId": 43,
+        "optionText": "Procedural programming language"
+      },
+      {
+        "optionId": 44,
+        "optionText": "Object-oriented language"
+      }
+    ],
+    "correctOptionId": 43
+  },
+  {
+    "questionId": 5,
+    "questionText": "Execution of a C program begins from:",
+    "options": [
+      {
+        "optionId": 51,
+        "optionText": "printf()"
+      },
+      {
+        "optionId": 52,
+        "optionText": "main()"
+      },
+      {
+        "optionId": 53,
+        "optionText": "The first function defined"
+      },
+      {
+        "optionId": 54,
+        "optionText": "#include"
+      }
+    ],
+    "correctOptionId": 52
+  },
+  {
+    "questionId": 6,
+    "questionText": "Every statement in C ends with:",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "A period"
+      },
+      {
+        "optionId": 62,
+        "optionText": "A comma"
+      },
+      {
+        "optionId": 63,
+        "optionText": "A semicolon"
+      },
+      {
+        "optionId": 64,
+        "optionText": "A colon"
+      }
+    ],
+    "correctOptionId": 63
+  },
+  {
+    "questionId": 7,
+    "questionText": "Which format specifier is used for int?",
+    "options": [
+      {
+        "optionId": 71,
+        "optionText": "%f"
+      },
+      {
+        "optionId": 72,
+        "optionText": "%s"
+      },
+      {
+        "optionId": 73,
+        "optionText": "%c"
+      },
+      {
+        "optionId": 74,
+        "optionText": "%d"
+      }
+    ],
+    "correctOptionId": 74
+  },
+  {
+    "questionId": 8,
+    "questionText": "Which format specifier is used for float in printf?",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "%s"
+      },
+      {
+        "optionId": 82,
+        "optionText": "%f"
+      },
+      {
+        "optionId": 83,
+        "optionText": "%c"
+      },
+      {
+        "optionId": 84,
+        "optionText": "%d"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 9,
+    "questionText": "Which format specifier is used for a single character?",
+    "options": [
+      {
+        "optionId": 91,
+        "optionText": "%s"
+      },
+      {
+        "optionId": 92,
+        "optionText": "%d"
+      },
+      {
+        "optionId": 93,
+        "optionText": "%c"
+      },
+      {
+        "optionId": 94,
+        "optionText": "%l"
+      }
+    ],
+    "correctOptionId": 93
+  },
+  {
+    "questionId": 10,
+    "questionText": "Which format specifier is used for a string?",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "%c"
+      },
+      {
+        "optionId": 102,
+        "optionText": "%d"
+      },
+      {
+        "optionId": 103,
+        "optionText": "%str"
+      },
+      {
+        "optionId": 104,
+        "optionText": "%s"
+      }
+    ],
+    "correctOptionId": 104
+  },
+  {
+    "questionId": 11,
+    "questionText": "Which of the following is NOT a C keyword?",
+    "options": [
+      {
+        "optionId": 111,
+        "optionText": "char"
+      },
+      {
+        "optionId": 112,
+        "optionText": "integer"
+      },
+      {
+        "optionId": 113,
+        "optionText": "int"
+      },
+      {
+        "optionId": 114,
+        "optionText": "float"
+      }
+    ],
+    "correctOptionId": 112
+  },
+  {
+    "questionId": 12,
+    "questionText": "The size of char in C is always:",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "8 bytes"
+      },
+      {
+        "optionId": 122,
+        "optionText": "2 bytes"
+      },
+      {
+        "optionId": 123,
+        "optionText": "4 bytes"
+      },
+      {
+        "optionId": 124,
+        "optionText": "1 byte"
+      }
+    ],
+    "correctOptionId": 124
+  },
+  {
+    "questionId": 13,
+    "questionText": "Which function is commonly used to read formatted input?",
+    "options": [
+      {
+        "optionId": 131,
+        "optionText": "readline()"
+      },
+      {
+        "optionId": 132,
+        "optionText": "cin"
+      },
+      {
+        "optionId": 133,
+        "optionText": "scanf()"
+      },
+      {
+        "optionId": 134,
+        "optionText": "input()"
+      }
+    ],
+    "correctOptionId": 133
+  },
+  {
+    "questionId": 14,
+    "questionText": "Which is the correct multi-line comment in C?",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "// comment //"
+      },
+      {
+        "optionId": 142,
+        "optionText": "## comment ##"
+      },
+      {
+        "optionId": 143,
+        "optionText": "/* comment */"
+      },
+      {
+        "optionId": 144,
+        "optionText": "<!-- comment -->"
+      }
+    ],
+    "correctOptionId": 143
+  },
+  {
+    "questionId": 15,
+    "questionText": "Which is a valid identifier in C?",
+    "options": [
+      {
+        "optionId": 151,
+        "optionText": "2count"
+      },
+      {
+        "optionId": 152,
+        "optionText": "float"
+      },
+      {
+        "optionId": 153,
+        "optionText": "my-count"
+      },
+      {
+        "optionId": 154,
+        "optionText": "_count"
+      }
+    ],
+    "correctOptionId": 154
+  },
+  {
+    "questionId": 16,
+    "questionText": "The range of unsigned char is:",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": "0 to 255"
+      },
+      {
+        "optionId": 162,
+        "optionText": "-128 to 127"
+      },
+      {
+        "optionId": 163,
+        "optionText": "0 to 127"
+      },
+      {
+        "optionId": 164,
+        "optionText": "0 to 256"
+      }
+    ],
+    "correctOptionId": 161
+  },
+  {
+    "questionId": 17,
+    "questionText": "Which data type provides more precision for decimal values than float?",
+    "options": [
+      {
+        "optionId": 171,
+        "optionText": "double"
+      },
+      {
+        "optionId": 172,
+        "optionText": "short"
+      },
+      {
+        "optionId": 173,
+        "optionText": "int"
+      },
+      {
+        "optionId": 174,
+        "optionText": "char"
+      }
+    ],
+    "correctOptionId": 171
+  },
+  {
+    "questionId": 18,
+    "questionText": "What is the output of printf(\"%d\", 5/2);?",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": "2.0"
+      },
+      {
+        "optionId": 182,
+        "optionText": "2"
+      },
+      {
+        "optionId": 183,
+        "optionText": "2.5"
+      },
+      {
+        "optionId": 184,
+        "optionText": "3"
+      }
+    ],
+    "correctOptionId": 182
+  },
+  {
+    "questionId": 19,
+    "questionText": "What is the output of printf(\"%d\", 10%3);?",
+    "options": [
+      {
+        "optionId": 191,
+        "optionText": "3"
+      },
+      {
+        "optionId": 192,
+        "optionText": "1"
+      },
+      {
+        "optionId": 193,
+        "optionText": "2"
+      },
+      {
+        "optionId": 194,
+        "optionText": "0"
+      }
+    ],
+    "correctOptionId": 192
+  },
+  {
+    "questionId": 20,
+    "questionText": "Which of the following is a popular C compiler?",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "Django"
+      },
+      {
+        "optionId": 202,
+        "optionText": "JVM"
+      },
+      {
+        "optionId": 203,
+        "optionText": "Node.js"
+      },
+      {
+        "optionId": 204,
+        "optionText": "GCC"
+      }
+    ],
+    "correctOptionId": 204
+  },
+  {
+    "questionId": 21,
+    "questionText": "The operator == is used for:",
+    "options": [
+      {
+        "optionId": 211,
+        "optionText": "Comparison"
+      },
+      {
+        "optionId": 212,
+        "optionText": "Logical AND"
+      },
+      {
+        "optionId": 213,
+        "optionText": "Assignment"
+      },
+      {
+        "optionId": 214,
+        "optionText": "Bitwise OR"
+      }
+    ],
+    "correctOptionId": 211
+  },
+  {
+    "questionId": 22,
+    "questionText": "The operator && is:",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "Bitwise AND"
+      },
+      {
+        "optionId": 222,
+        "optionText": "Logical AND"
+      },
+      {
+        "optionId": 223,
+        "optionText": "Comparison"
+      },
+      {
+        "optionId": 224,
+        "optionText": "Address-of"
+      }
+    ],
+    "correctOptionId": 222
+  },
+  {
+    "questionId": 23,
+    "questionText": "What is the value of 5 & 3?",
+    "options": [
+      {
+        "optionId": 231,
+        "optionText": "7"
+      },
+      {
+        "optionId": 232,
+        "optionText": "0"
+      },
+      {
+        "optionId": 233,
+        "optionText": "2"
+      },
+      {
+        "optionId": 234,
+        "optionText": "1"
+      }
+    ],
+    "correctOptionId": 234
+  },
+  {
+    "questionId": 24,
+    "questionText": "What is the value of 5 | 3?",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "6"
+      },
+      {
+        "optionId": 242,
+        "optionText": "7"
+      },
+      {
+        "optionId": 243,
+        "optionText": "8"
+      },
+      {
+        "optionId": 244,
+        "optionText": "1"
+      }
+    ],
+    "correctOptionId": 242
+  },
+  {
+    "questionId": 25,
+    "questionText": "What is the value of 5 ^ 3?",
+    "options": [
+      {
+        "optionId": 251,
+        "optionText": "7"
+      },
+      {
+        "optionId": 252,
+        "optionText": "6"
+      },
+      {
+        "optionId": 253,
+        "optionText": "1"
+      },
+      {
+        "optionId": 254,
+        "optionText": "2"
+      }
+    ],
+    "correctOptionId": 252
+  },
+  {
+    "questionId": 26,
+    "questionText": "What is the value of 1 << 3?",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "16"
+      },
+      {
+        "optionId": 262,
+        "optionText": "3"
+      },
+      {
+        "optionId": 263,
+        "optionText": "4"
+      },
+      {
+        "optionId": 264,
+        "optionText": "8"
+      }
+    ],
+    "correctOptionId": 264
+  },
+  {
+    "questionId": 27,
+    "questionText": "What is the output of int a=5; printf(\"%d\", a++);?",
+    "options": [
+      {
+        "optionId": 271,
+        "optionText": "5"
+      },
+      {
+        "optionId": 272,
+        "optionText": "6"
+      },
+      {
+        "optionId": 273,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 274,
+        "optionText": "4"
+      }
+    ],
+    "correctOptionId": 271
+  },
+  {
+    "questionId": 28,
+    "questionText": "What is the output of int a=5; printf(\"%d\", ++a);?",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "6"
+      },
+      {
+        "optionId": 282,
+        "optionText": "5"
+      },
+      {
+        "optionId": 283,
+        "optionText": "4"
+      },
+      {
+        "optionId": 284,
+        "optionText": "Compilation error"
+      }
+    ],
+    "correctOptionId": 281
+  },
+  {
+    "questionId": 29,
+    "questionText": "Which is the correct syntax of the ternary operator?",
+    "options": [
+      {
+        "optionId": 291,
+        "optionText": "a ?: b"
+      },
+      {
+        "optionId": 292,
+        "optionText": "if a then b"
+      },
+      {
+        "optionId": 293,
+        "optionText": "condition : a ? b"
+      },
+      {
+        "optionId": 294,
+        "optionText": "condition ? a : b"
+      }
+    ],
+    "correctOptionId": 294
+  },
+  {
+    "questionId": 30,
+    "questionText": "Which loop is guaranteed to execute at least once?",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "for"
+      },
+      {
+        "optionId": 302,
+        "optionText": "do-while"
+      },
+      {
+        "optionId": 303,
+        "optionText": "while"
+      },
+      {
+        "optionId": 304,
+        "optionText": "None of these"
+      }
+    ],
+    "correctOptionId": 302
+  },
+  {
+    "questionId": 31,
+    "questionText": "The break statement:",
+    "options": [
+      {
+        "optionId": 311,
+        "optionText": "Returns from the function"
+      },
+      {
+        "optionId": 312,
+        "optionText": "Skips the current iteration"
+      },
+      {
+        "optionId": 313,
+        "optionText": "Exits the program"
+      },
+      {
+        "optionId": 314,
+        "optionText": "Exits the nearest enclosing loop or switch"
+      }
+    ],
+    "correctOptionId": 314
+  },
+  {
+    "questionId": 32,
+    "questionText": "The continue statement:",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "Skips the rest of the current iteration"
+      },
+      {
+        "optionId": 322,
+        "optionText": "Exits the program"
+      },
+      {
+        "optionId": 323,
+        "optionText": "Exits the loop"
+      },
+      {
+        "optionId": 324,
+        "optionText": "Restarts the program"
+      }
+    ],
+    "correctOptionId": 321
+  },
+  {
+    "questionId": 33,
+    "questionText": "The expression of a switch statement must be of which type?",
+    "options": [
+      {
+        "optionId": 331,
+        "optionText": "String"
+      },
+      {
+        "optionId": 332,
+        "optionText": "float"
+      },
+      {
+        "optionId": 333,
+        "optionText": "Integer type (e.g., int, char)"
+      },
+      {
+        "optionId": 334,
+        "optionText": "double"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 34,
+    "questionText": "If break is missing in a switch case, then:",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "A compile error occurs"
+      },
+      {
+        "optionId": 342,
+        "optionText": "Nothing is executed"
+      },
+      {
+        "optionId": 343,
+        "optionText": "Execution falls through to the next case"
+      },
+      {
+        "optionId": 344,
+        "optionText": "The program exits"
+      }
+    ],
+    "correctOptionId": 343
+  },
+  {
+    "questionId": 35,
+    "questionText": "The default case in a switch:",
+    "options": [
+      {
+        "optionId": 351,
+        "optionText": "Executes first always"
+      },
+      {
+        "optionId": 352,
+        "optionText": "Is mandatory"
+      },
+      {
+        "optionId": 353,
+        "optionText": "Executes when no case matches"
+      },
+      {
+        "optionId": 354,
+        "optionText": "Causes an error"
+      }
+    ],
+    "correctOptionId": 353
+  },
+  {
+    "questionId": 36,
+    "questionText": "The goto statement transfers control to a:",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "Pointer"
+      },
+      {
+        "optionId": 362,
+        "optionText": "Macro"
+      },
+      {
+        "optionId": 363,
+        "optionText": "Label"
+      },
+      {
+        "optionId": 364,
+        "optionText": "Function"
+      }
+    ],
+    "correctOptionId": 363
+  },
+  {
+    "questionId": 37,
+    "questionText": "How many times does for(i=0;i<5;i++) execute its body?",
+    "options": [
+      {
+        "optionId": 371,
+        "optionText": "5"
+      },
+      {
+        "optionId": 372,
+        "optionText": "6"
+      },
+      {
+        "optionId": 373,
+        "optionText": "4"
+      },
+      {
+        "optionId": 374,
+        "optionText": "Infinite"
+      }
+    ],
+    "correctOptionId": 371
+  },
+  {
+    "questionId": 38,
+    "questionText": "What is for(;;)?",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "A loop that runs once"
+      },
+      {
+        "optionId": 382,
+        "optionText": "A syntax error"
+      },
+      {
+        "optionId": 383,
+        "optionText": "A loop that never runs"
+      },
+      {
+        "optionId": 384,
+        "optionText": "An infinite loop"
+      }
+    ],
+    "correctOptionId": 384
+  },
+  {
+    "questionId": 39,
+    "questionText": "Which keyword is used for a function that returns no value?",
+    "options": [
+      {
+        "optionId": 391,
+        "optionText": "void"
+      },
+      {
+        "optionId": 392,
+        "optionText": "null"
+      },
+      {
+        "optionId": 393,
+        "optionText": "empty"
+      },
+      {
+        "optionId": 394,
+        "optionText": "none"
+      }
+    ],
+    "correctOptionId": 391
+  },
+  {
+    "questionId": 40,
+    "questionText": "What is the return type of main() in standard C?",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "int"
+      },
+      {
+        "optionId": 402,
+        "optionText": "float"
+      },
+      {
+        "optionId": 403,
+        "optionText": "char"
+      },
+      {
+        "optionId": 404,
+        "optionText": "void"
+      }
+    ],
+    "correctOptionId": 401
+  },
+  {
+    "questionId": 41,
+    "questionText": "By default, arguments in C are passed:",
+    "options": [
+      {
+        "optionId": 411,
+        "optionText": "By value"
+      },
+      {
+        "optionId": 412,
+        "optionText": "By name"
+      },
+      {
+        "optionId": 413,
+        "optionText": "By reference"
+      },
+      {
+        "optionId": 414,
+        "optionText": "By pointer only"
+      }
+    ],
+    "correctOptionId": 411
+  },
+  {
+    "questionId": 42,
+    "questionText": "Recursion is when a function:",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "Has no return value"
+      },
+      {
+        "optionId": 422,
+        "optionText": "Is defined inline"
+      },
+      {
+        "optionId": 423,
+        "optionText": "Calls itself"
+      },
+      {
+        "optionId": 424,
+        "optionText": "Calls main"
+      }
+    ],
+    "correctOptionId": 423
+  },
+  {
+    "questionId": 43,
+    "questionText": "A function prototype declares:",
+    "options": [
+      {
+        "optionId": 431,
+        "optionText": "Memory for the function"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Only the name"
+      },
+      {
+        "optionId": 433,
+        "optionText": "Return type, name, and parameter types"
+      },
+      {
+        "optionId": 434,
+        "optionText": "Only the function body"
+      }
+    ],
+    "correctOptionId": 433
+  },
+  {
+    "questionId": 44,
+    "questionText": "A static local variable:",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "Is a global variable"
+      },
+      {
+        "optionId": 442,
+        "optionText": "Is constant"
+      },
+      {
+        "optionId": 443,
+        "optionText": "Retains its value between function calls"
+      },
+      {
+        "optionId": 444,
+        "optionText": "Is destroyed on each return"
+      }
+    ],
+    "correctOptionId": 443
+  },
+  {
+    "questionId": 45,
+    "questionText": "The default storage class of a local variable is:",
+    "options": [
+      {
+        "optionId": 451,
+        "optionText": "auto"
+      },
+      {
+        "optionId": 452,
+        "optionText": "extern"
+      },
+      {
+        "optionId": 453,
+        "optionText": "register"
+      },
+      {
+        "optionId": 454,
+        "optionText": "static"
+      }
+    ],
+    "correctOptionId": 451
+  },
+  {
+    "questionId": 46,
+    "questionText": "In C, array indexing starts from:",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "-1"
+      },
+      {
+        "optionId": 462,
+        "optionText": "1"
+      },
+      {
+        "optionId": 463,
+        "optionText": "Depends on the compiler"
+      },
+      {
+        "optionId": 464,
+        "optionText": "0"
+      }
+    ],
+    "correctOptionId": 464
+  },
+  {
+    "questionId": 47,
+    "questionText": "For int a[5];, the valid index range is:",
+    "options": [
+      {
+        "optionId": 471,
+        "optionText": "0 to 4"
+      },
+      {
+        "optionId": 472,
+        "optionText": "1 to 5"
+      },
+      {
+        "optionId": 473,
+        "optionText": "1 to 4"
+      },
+      {
+        "optionId": 474,
+        "optionText": "0 to 5"
+      }
+    ],
+    "correctOptionId": 471
+  },
+  {
+    "questionId": 48,
+    "questionText": "If int is 4 bytes, sizeof(int[10]) is:",
+    "options": [
+      {
+        "optionId": 481,
+        "optionText": "20"
+      },
+      {
+        "optionId": 482,
+        "optionText": "40"
+      },
+      {
+        "optionId": 483,
+        "optionText": "4"
+      },
+      {
+        "optionId": 484,
+        "optionText": "10"
+      }
+    ],
+    "correctOptionId": 482
+  },
+  {
+    "questionId": 49,
+    "questionText": "Strings in C are:",
+    "options": [
+      {
+        "optionId": 491,
+        "optionText": "Null-terminated character arrays"
+      },
+      {
+        "optionId": 492,
+        "optionText": "String objects"
+      },
+      {
+        "optionId": 493,
+        "optionText": "Integer arrays"
+      },
+      {
+        "optionId": 494,
+        "optionText": "Structures"
+      }
+    ],
+    "correctOptionId": 491
+  },
+  {
+    "questionId": 50,
+    "questionText": "The string terminator character is:",
+    "options": [
+      {
+        "optionId": 501,
+        "optionText": "'\\0'"
+      },
+      {
+        "optionId": 502,
+        "optionText": "'\\t'"
+      },
+      {
+        "optionId": 503,
+        "optionText": "'\\n'"
+      },
+      {
+        "optionId": 504,
+        "optionText": "EOF"
+      }
+    ],
+    "correctOptionId": 501
+  },
+  {
+    "questionId": 51,
+    "questionText": "What does strlen(\"hello\") return?",
+    "options": [
+      {
+        "optionId": 511,
+        "optionText": "0"
+      },
+      {
+        "optionId": 512,
+        "optionText": "4"
+      },
+      {
+        "optionId": 513,
+        "optionText": "6"
+      },
+      {
+        "optionId": 514,
+        "optionText": "5"
+      }
+    ],
+    "correctOptionId": 514
+  },
+  {
+    "questionId": 52,
+    "questionText": "What is sizeof(\"hello\")?",
+    "options": [
+      {
+        "optionId": 521,
+        "optionText": "5"
+      },
+      {
+        "optionId": 522,
+        "optionText": "4"
+      },
+      {
+        "optionId": 523,
+        "optionText": "8"
+      },
+      {
+        "optionId": 524,
+        "optionText": "6"
+      }
+    ],
+    "correctOptionId": 524
+  },
+  {
+    "questionId": 53,
+    "questionText": "Which header declares strlen, strcpy and strcmp?",
+    "options": [
+      {
+        "optionId": 531,
+        "optionText": "<stdlib.h>"
+      },
+      {
+        "optionId": 532,
+        "optionText": "<string.h>"
+      },
+      {
+        "optionId": 533,
+        "optionText": "<math.h>"
+      },
+      {
+        "optionId": 534,
+        "optionText": "<stdio.h>"
+      }
+    ],
+    "correctOptionId": 532
+  },
+  {
+    "questionId": 54,
+    "questionText": "strcpy(dest, src) does what?",
+    "options": [
+      {
+        "optionId": 541,
+        "optionText": "Concatenates two strings"
+      },
+      {
+        "optionId": 542,
+        "optionText": "Finds string length"
+      },
+      {
+        "optionId": 543,
+        "optionText": "Compares two strings"
+      },
+      {
+        "optionId": 544,
+        "optionText": "Copies src into dest"
+      }
+    ],
+    "correctOptionId": 544
+  },
+  {
+    "questionId": 55,
+    "questionText": "strcmp(a, b) returns 0 when:",
+    "options": [
+      {
+        "optionId": 551,
+        "optionText": "The strings differ"
+      },
+      {
+        "optionId": 552,
+        "optionText": "a is longer"
+      },
+      {
+        "optionId": 553,
+        "optionText": "b is empty"
+      },
+      {
+        "optionId": 554,
+        "optionText": "The strings are equal"
+      }
+    ],
+    "correctOptionId": 554
+  },
+  {
+    "questionId": 56,
+    "questionText": "strcat(a, b) does what?",
+    "options": [
+      {
+        "optionId": 561,
+        "optionText": "Compares a and b"
+      },
+      {
+        "optionId": 562,
+        "optionText": "Reverses a"
+      },
+      {
+        "optionId": 563,
+        "optionText": "Copies b into a"
+      },
+      {
+        "optionId": 564,
+        "optionText": "Appends b to the end of a"
+      }
+    ],
+    "correctOptionId": 564
+  },
+  {
+    "questionId": 57,
+    "questionText": "The & operator (unary) gives:",
+    "options": [
+      {
+        "optionId": 571,
+        "optionText": "A bitwise NOT"
+      },
+      {
+        "optionId": 572,
+        "optionText": "The value at an address"
+      },
+      {
+        "optionId": 573,
+        "optionText": "The size of a variable"
+      },
+      {
+        "optionId": 574,
+        "optionText": "The address of a variable"
+      }
+    ],
+    "correctOptionId": 574
+  },
+  {
+    "questionId": 58,
+    "questionText": "The * operator on a pointer gives:",
+    "options": [
+      {
+        "optionId": 581,
+        "optionText": "The value at the address stored in the pointer"
+      },
+      {
+        "optionId": 582,
+        "optionText": "A null check"
+      },
+      {
+        "optionId": 583,
+        "optionText": "The size of the pointer"
+      },
+      {
+        "optionId": 584,
+        "optionText": "The address of the pointer"
+      }
+    ],
+    "correctOptionId": 581
+  },
+  {
+    "questionId": 59,
+    "questionText": "What is the output of int a=10,*p=&a; printf(\"%d\",*p);?",
+    "options": [
+      {
+        "optionId": 591,
+        "optionText": "10"
+      },
+      {
+        "optionId": 592,
+        "optionText": "The address of a"
+      },
+      {
+        "optionId": 593,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 594,
+        "optionText": "0"
+      }
+    ],
+    "correctOptionId": 591
+  },
+  {
+    "questionId": 60,
+    "questionText": "A NULL pointer is one that:",
+    "options": [
+      {
+        "optionId": 601,
+        "optionText": "Is uninitialized"
+      },
+      {
+        "optionId": 602,
+        "optionText": "Points to the heap"
+      },
+      {
+        "optionId": 603,
+        "optionText": "Points to nothing (no valid object)"
+      },
+      {
+        "optionId": 604,
+        "optionText": "Points to value zero"
+      }
+    ],
+    "correctOptionId": 603
+  },
+  {
+    "questionId": 61,
+    "questionText": "The size of a pointer on a typical 64-bit system is:",
+    "options": [
+      {
+        "optionId": 611,
+        "optionText": "8 bytes"
+      },
+      {
+        "optionId": 612,
+        "optionText": "4 bytes"
+      },
+      {
+        "optionId": 613,
+        "optionText": "2 bytes"
+      },
+      {
+        "optionId": 614,
+        "optionText": "16 bytes"
+      }
+    ],
+    "correctOptionId": 611
+  },
+  {
+    "questionId": 62,
+    "questionText": "If p is an int*, p++ increases the address by:",
+    "options": [
+      {
+        "optionId": 621,
+        "optionText": "2 bytes"
+      },
+      {
+        "optionId": 622,
+        "optionText": "sizeof(int) bytes"
+      },
+      {
+        "optionId": 623,
+        "optionText": "1 byte"
+      },
+      {
+        "optionId": 624,
+        "optionText": "sizeof(char) bytes"
+      }
+    ],
+    "correctOptionId": 622
+  },
+  {
+    "questionId": 63,
+    "questionText": "In most expressions, an array name decays to:",
+    "options": [
+      {
+        "optionId": 631,
+        "optionText": "A copy of the array"
+      },
+      {
+        "optionId": 632,
+        "optionText": "An integer"
+      },
+      {
+        "optionId": 633,
+        "optionText": "A pointer to its first element"
+      },
+      {
+        "optionId": 634,
+        "optionText": "A pointer to its last element"
+      }
+    ],
+    "correctOptionId": 633
+  },
+  {
+    "questionId": 64,
+    "questionText": "a[i] is equivalent to:",
+    "options": [
+      {
+        "optionId": 641,
+        "optionText": "a*i"
+      },
+      {
+        "optionId": 642,
+        "optionText": "*(a+i)"
+      },
+      {
+        "optionId": 643,
+        "optionText": "*a+i"
+      },
+      {
+        "optionId": 644,
+        "optionText": "&a+i"
+      }
+    ],
+    "correctOptionId": 642
+  },
+  {
+    "questionId": 65,
+    "questionText": "Which declares a pointer to a pointer to int?",
+    "options": [
+      {
+        "optionId": 651,
+        "optionText": "int &pp;"
+      },
+      {
+        "optionId": 652,
+        "optionText": "int *pp;"
+      },
+      {
+        "optionId": 653,
+        "optionText": "int pp**;"
+      },
+      {
+        "optionId": 654,
+        "optionText": "int **pp;"
+      }
+    ],
+    "correctOptionId": 654
+  },
+  {
+    "questionId": 66,
+    "questionText": "Which declares a pointer to a function taking int and returning int?",
+    "options": [
+      {
+        "optionId": 661,
+        "optionText": "int (fp*)(int);"
+      },
+      {
+        "optionId": 662,
+        "optionText": "int (*fp)(int);"
+      },
+      {
+        "optionId": 663,
+        "optionText": "int fp*(int);"
+      },
+      {
+        "optionId": 664,
+        "optionText": "int *fp(int);"
+      }
+    ],
+    "correctOptionId": 662
+  },
+  {
+    "questionId": 67,
+    "questionText": "A void* pointer can:",
+    "options": [
+      {
+        "optionId": 671,
+        "optionText": "Hold only void values"
+      },
+      {
+        "optionId": 672,
+        "optionText": "Hold the address of any data type"
+      },
+      {
+        "optionId": 673,
+        "optionText": "Hold only int addresses"
+      },
+      {
+        "optionId": 674,
+        "optionText": "Not be used at all"
+      }
+    ],
+    "correctOptionId": 672
+  },
+  {
+    "questionId": 68,
+    "questionText": "A dangling pointer is one that:",
+    "options": [
+      {
+        "optionId": 681,
+        "optionText": "Points to memory that has already been freed"
+      },
+      {
+        "optionId": 682,
+        "optionText": "Is set to NULL"
+      },
+      {
+        "optionId": 683,
+        "optionText": "Points to a function"
+      },
+      {
+        "optionId": 684,
+        "optionText": "Points to a global variable"
+      }
+    ],
+    "correctOptionId": 681
+  },
+  {
+    "questionId": 69,
+    "questionText": "When an array is passed to a function, what is actually passed?",
+    "options": [
+      {
+        "optionId": 691,
+        "optionText": "Only its size"
+      },
+      {
+        "optionId": 692,
+        "optionText": "The address of its first element"
+      },
+      {
+        "optionId": 693,
+        "optionText": "Only its values"
+      },
+      {
+        "optionId": 694,
+        "optionText": "A full copy of the array"
+      }
+    ],
+    "correctOptionId": 692
+  },
+  {
+    "questionId": 70,
+    "questionText": "Which is the correct declaration of a 2D array with 3 rows and 4 columns?",
+    "options": [
+      {
+        "optionId": 701,
+        "optionText": "int a[3,4];"
+      },
+      {
+        "optionId": 702,
+        "optionText": "int a[3][4];"
+      },
+      {
+        "optionId": 703,
+        "optionText": "int a[3:4];"
+      },
+      {
+        "optionId": 704,
+        "optionText": "int a(3)(4);"
+      }
+    ],
+    "correctOptionId": 702
+  },
+  {
+    "questionId": 71,
+    "questionText": "How many elements does int a[2][3]; have?",
+    "options": [
+      {
+        "optionId": 711,
+        "optionText": "2"
+      },
+      {
+        "optionId": 712,
+        "optionText": "3"
+      },
+      {
+        "optionId": 713,
+        "optionText": "6"
+      },
+      {
+        "optionId": 714,
+        "optionText": "5"
+      }
+    ],
+    "correctOptionId": 713
+  },
+  {
+    "questionId": 72,
+    "questionText": "What does int a[5] = {0}; do?",
+    "options": [
+      {
+        "optionId": 721,
+        "optionText": "Leaves garbage values"
+      },
+      {
+        "optionId": 722,
+        "optionText": "Causes an error"
+      },
+      {
+        "optionId": 723,
+        "optionText": "Initializes all elements to 0"
+      },
+      {
+        "optionId": 724,
+        "optionText": "Initializes only the first element"
+      }
+    ],
+    "correctOptionId": 723
+  },
+  {
+    "questionId": 73,
+    "questionText": "What is sizeof(s) for char s[] = \"abc\";?",
+    "options": [
+      {
+        "optionId": 731,
+        "optionText": "3"
+      },
+      {
+        "optionId": 732,
+        "optionText": "4"
+      },
+      {
+        "optionId": 733,
+        "optionText": "8"
+      },
+      {
+        "optionId": 734,
+        "optionText": "2"
+      }
+    ],
+    "correctOptionId": 732
+  },
+  {
+    "questionId": 74,
+    "questionText": "Why is gets() considered unsafe?",
+    "options": [
+      {
+        "optionId": 741,
+        "optionText": "It only reads digits"
+      },
+      {
+        "optionId": 742,
+        "optionText": "It needs a pointer"
+      },
+      {
+        "optionId": 743,
+        "optionText": "It is too slow"
+      },
+      {
+        "optionId": 744,
+        "optionText": "It performs no bounds checking, causing buffer overflow"
+      }
+    ],
+    "correctOptionId": 744
+  },
+  {
+    "questionId": 75,
+    "questionText": "Which function is the safer way to read a line of text?",
+    "options": [
+      {
+        "optionId": 751,
+        "optionText": "getch()"
+      },
+      {
+        "optionId": 752,
+        "optionText": "gets()"
+      },
+      {
+        "optionId": 753,
+        "optionText": "fgets()"
+      },
+      {
+        "optionId": 754,
+        "optionText": "scanf(\"%s\")"
+      }
+    ],
+    "correctOptionId": 753
+  },
+  {
+    "questionId": 76,
+    "questionText": "Which keyword defines a structure in C?",
+    "options": [
+      {
+        "optionId": 761,
+        "optionText": "struct"
+      },
+      {
+        "optionId": 762,
+        "optionText": "structure"
+      },
+      {
+        "optionId": 763,
+        "optionText": "class"
+      },
+      {
+        "optionId": 764,
+        "optionText": "record"
+      }
+    ],
+    "correctOptionId": 761
+  },
+  {
+    "questionId": 77,
+    "questionText": "A structure member is accessed through a variable using:",
+    "options": [
+      {
+        "optionId": 771,
+        "optionText": "The -> operator"
+      },
+      {
+        "optionId": 772,
+        "optionText": "The : operator"
+      },
+      {
+        "optionId": 773,
+        "optionText": "The . operator"
+      },
+      {
+        "optionId": 774,
+        "optionText": "The :: operator"
+      }
+    ],
+    "correctOptionId": 773
+  },
+  {
+    "questionId": 78,
+    "questionText": "A structure member is accessed through a pointer using:",
+    "options": [
+      {
+        "optionId": 781,
+        "optionText": "The :: operator"
+      },
+      {
+        "optionId": 782,
+        "optionText": "The . operator"
+      },
+      {
+        "optionId": 783,
+        "optionText": "The & operator"
+      },
+      {
+        "optionId": 784,
+        "optionText": "The -> operator"
+      }
+    ],
+    "correctOptionId": 784
+  },
+  {
+    "questionId": 79,
+    "questionText": "In a union, all members:",
+    "options": [
+      {
+        "optionId": 791,
+        "optionText": "Must be integers"
+      },
+      {
+        "optionId": 792,
+        "optionText": "Share the same memory location"
+      },
+      {
+        "optionId": 793,
+        "optionText": "Are always constant"
+      },
+      {
+        "optionId": 794,
+        "optionText": "Have separate memory"
+      }
+    ],
+    "correctOptionId": 792
+  },
+  {
+    "questionId": 80,
+    "questionText": "The size of a union is at least the size of:",
+    "options": [
+      {
+        "optionId": 801,
+        "optionText": "The sum of all members"
+      },
+      {
+        "optionId": 802,
+        "optionText": "Its largest member"
+      },
+      {
+        "optionId": 803,
+        "optionText": "Its smallest member"
+      },
+      {
+        "optionId": 804,
+        "optionText": "Always 4 bytes"
+      }
+    ],
+    "correctOptionId": 802
+  },
+  {
+    "questionId": 81,
+    "questionText": "typedef is used to:",
+    "options": [
+      {
+        "optionId": 811,
+        "optionText": "Create an alias for an existing type"
+      },
+      {
+        "optionId": 812,
+        "optionText": "Declare a variable"
+      },
+      {
+        "optionId": 813,
+        "optionText": "Define a macro"
+      },
+      {
+        "optionId": 814,
+        "optionText": "Allocate memory"
+      }
+    ],
+    "correctOptionId": 811
+  },
+  {
+    "questionId": 82,
+    "questionText": "An enum defines:",
+    "options": [
+      {
+        "optionId": 821,
+        "optionText": "A set of string constants"
+      },
+      {
+        "optionId": 822,
+        "optionText": "A structure"
+      },
+      {
+        "optionId": 823,
+        "optionText": "A floating-point type"
+      },
+      {
+        "optionId": 824,
+        "optionText": "A set of named integer constants"
+      }
+    ],
+    "correctOptionId": 824
+  },
+  {
+    "questionId": 83,
+    "questionText": "By default, the first constant in an enum has the value:",
+    "options": [
+      {
+        "optionId": 831,
+        "optionText": "1"
+      },
+      {
+        "optionId": 832,
+        "optionText": "0"
+      },
+      {
+        "optionId": 833,
+        "optionText": "-1"
+      },
+      {
+        "optionId": 834,
+        "optionText": "Undefined"
+      }
+    ],
+    "correctOptionId": 832
+  },
+  {
+    "questionId": 84,
+    "questionText": "malloc() returns:",
+    "options": [
+      {
+        "optionId": 841,
+        "optionText": "char*"
+      },
+      {
+        "optionId": 842,
+        "optionText": "int"
+      },
+      {
+        "optionId": 843,
+        "optionText": "void*"
+      },
+      {
+        "optionId": 844,
+        "optionText": "bool"
+      }
+    ],
+    "correctOptionId": 843
+  },
+  {
+    "questionId": 85,
+    "questionText": "malloc() is declared in:",
+    "options": [
+      {
+        "optionId": 851,
+        "optionText": "<alloc.h>"
+      },
+      {
+        "optionId": 852,
+        "optionText": "<stdio.h>"
+      },
+      {
+        "optionId": 853,
+        "optionText": "<stdlib.h>"
+      },
+      {
+        "optionId": 854,
+        "optionText": "<memory.h>"
+      }
+    ],
+    "correctOptionId": 853
+  },
+  {
+    "questionId": 86,
+    "questionText": "calloc() initializes the allocated memory to:",
+    "options": [
+      {
+        "optionId": 861,
+        "optionText": "One"
+      },
+      {
+        "optionId": 862,
+        "optionText": "Zero"
+      },
+      {
+        "optionId": 863,
+        "optionText": "Garbage values"
+      },
+      {
+        "optionId": 864,
+        "optionText": "Random values"
+      }
+    ],
+    "correctOptionId": 862
+  },
+  {
+    "questionId": 87,
+    "questionText": "realloc() is used to:",
+    "options": [
+      {
+        "optionId": 871,
+        "optionText": "Allocate stack memory"
+      },
+      {
+        "optionId": 872,
+        "optionText": "Copy a string"
+      },
+      {
+        "optionId": 873,
+        "optionText": "Resize a previously allocated memory block"
+      },
+      {
+        "optionId": 874,
+        "optionText": "Free memory"
+      }
+    ],
+    "correctOptionId": 873
+  },
+  {
+    "questionId": 88,
+    "questionText": "free(p) does what?",
+    "options": [
+      {
+        "optionId": 881,
+        "optionText": "Sets p to NULL automatically"
+      },
+      {
+        "optionId": 882,
+        "optionText": "Deletes the pointer variable"
+      },
+      {
+        "optionId": 883,
+        "optionText": "Closes a file"
+      },
+      {
+        "optionId": 884,
+        "optionText": "Releases dynamically allocated memory pointed to by p"
+      }
+    ],
+    "correctOptionId": 884
+  },
+  {
+    "questionId": 89,
+    "questionText": "A memory leak occurs when:",
+    "options": [
+      {
+        "optionId": 891,
+        "optionText": "Allocated memory is never freed"
+      },
+      {
+        "optionId": 892,
+        "optionText": "The stack overflows"
+      },
+      {
+        "optionId": 893,
+        "optionText": "A pointer is uninitialized"
+      },
+      {
+        "optionId": 894,
+        "optionText": "Memory is freed twice"
+      }
+    ],
+    "correctOptionId": 891
+  },
+  {
+    "questionId": 90,
+    "questionText": "Local variables are normally stored in the:",
+    "options": [
+      {
+        "optionId": 901,
+        "optionText": "Heap"
+      },
+      {
+        "optionId": 902,
+        "optionText": "ROM"
+      },
+      {
+        "optionId": 903,
+        "optionText": "Stack"
+      },
+      {
+        "optionId": 904,
+        "optionText": "Code segment"
+      }
+    ],
+    "correctOptionId": 903
+  },
+  {
+    "questionId": 91,
+    "questionText": "Memory allocated by malloc() comes from the:",
+    "options": [
+      {
+        "optionId": 911,
+        "optionText": "Stack"
+      },
+      {
+        "optionId": 912,
+        "optionText": "CPU registers"
+      },
+      {
+        "optionId": 913,
+        "optionText": "Code segment"
+      },
+      {
+        "optionId": 914,
+        "optionText": "Heap"
+      }
+    ],
+    "correctOptionId": 914
+  },
+  {
+    "questionId": 92,
+    "questionText": "fopen() returns:",
+    "options": [
+      {
+        "optionId": 921,
+        "optionText": "char*"
+      },
+      {
+        "optionId": 922,
+        "optionText": "FILE*"
+      },
+      {
+        "optionId": 923,
+        "optionText": "void"
+      },
+      {
+        "optionId": 924,
+        "optionText": "int"
+      }
+    ],
+    "correctOptionId": 922
+  },
+  {
+    "questionId": 93,
+    "questionText": "Which fopen mode opens a file for appending?",
+    "options": [
+      {
+        "optionId": 931,
+        "optionText": "\"r\""
+      },
+      {
+        "optionId": 932,
+        "optionText": "\"x\""
+      },
+      {
+        "optionId": 933,
+        "optionText": "\"a\""
+      },
+      {
+        "optionId": 934,
+        "optionText": "\"w\""
+      }
+    ],
+    "correctOptionId": 933
+  },
+  {
+    "questionId": 94,
+    "questionText": "Mode \"w\" in fopen:",
+    "options": [
+      {
+        "optionId": 941,
+        "optionText": "Appends to the end"
+      },
+      {
+        "optionId": 942,
+        "optionText": "Creates the file or truncates it for writing"
+      },
+      {
+        "optionId": 943,
+        "optionText": "Opens for read/write without truncating"
+      },
+      {
+        "optionId": 944,
+        "optionText": "Opens for reading only"
+      }
+    ],
+    "correctOptionId": 942
+  },
+  {
+    "questionId": 95,
+    "questionText": "fclose() is used to:",
+    "options": [
+      {
+        "optionId": 951,
+        "optionText": "Close an open file"
+      },
+      {
+        "optionId": 952,
+        "optionText": "Rewind a file"
+      },
+      {
+        "optionId": 953,
+        "optionText": "Delete a file"
+      },
+      {
+        "optionId": 954,
+        "optionText": "Open a file"
+      }
+    ],
+    "correctOptionId": 951
+  },
+  {
+    "questionId": 96,
+    "questionText": "EOF in C is:",
+    "options": [
+      {
+        "optionId": 961,
+        "optionText": "A variable"
+      },
+      {
+        "optionId": 962,
+        "optionText": "A keyword"
+      },
+      {
+        "optionId": 963,
+        "optionText": "A macro indicating end of file"
+      },
+      {
+        "optionId": 964,
+        "optionText": "A function"
+      }
+    ],
+    "correctOptionId": 963
+  },
+  {
+    "questionId": 97,
+    "questionText": "#define is a:",
+    "options": [
+      {
+        "optionId": 971,
+        "optionText": "Preprocessor directive"
+      },
+      {
+        "optionId": 972,
+        "optionText": "Function"
+      },
+      {
+        "optionId": 973,
+        "optionText": "Variable declaration"
+      },
+      {
+        "optionId": 974,
+        "optionText": "Loop statement"
+      }
+    ],
+    "correctOptionId": 971
+  },
+  {
+    "questionId": 98,
+    "questionText": "Which statement about #include is correct?",
+    "options": [
+      {
+        "optionId": 981,
+        "optionText": "Quotes are only for standard headers"
+      },
+      {
+        "optionId": 982,
+        "optionText": "#include \"file.h\" searches the current directory first"
+      },
+      {
+        "optionId": 983,
+        "optionText": "They are identical"
+      },
+      {
+        "optionId": 984,
+        "optionText": "#include <file.h> searches the current directory first"
+      }
+    ],
+    "correctOptionId": 982
+  },
+  {
+    "questionId": 99,
+    "questionText": "Given #define SQUARE(x) x*x, what is SQUARE(2+3)?",
+    "options": [
+      {
+        "optionId": 991,
+        "optionText": "10"
+      },
+      {
+        "optionId": 992,
+        "optionText": "5"
+      },
+      {
+        "optionId": 993,
+        "optionText": "25"
+      },
+      {
+        "optionId": 994,
+        "optionText": "11"
+      }
+    ],
+    "correctOptionId": 994
+  },
+  {
+    "questionId": 100,
+    "questionText": "A header guard is typically written using:",
+    "options": [
+      {
+        "optionId": 1001,
+        "optionText": "#if / #else / #elif"
+      },
+      {
+        "optionId": 1002,
+        "optionText": "#undef / #line / #error"
+      },
+      {
+        "optionId": 1003,
+        "optionText": "#include / #import / #using"
+      },
+      {
+        "optionId": 1004,
+        "optionText": "#ifndef / #define / #endif"
+      }
+    ],
+    "correctOptionId": 1004
+  },
+  {
+    "questionId": 101,
+    "questionText": "sizeof in C is a:",
+    "options": [
+      {
+        "optionId": 1011,
+        "optionText": "Macro"
+      },
+      {
+        "optionId": 1012,
+        "optionText": "Compile-time operator"
+      },
+      {
+        "optionId": 1013,
+        "optionText": "Header file"
+      },
+      {
+        "optionId": 1014,
+        "optionText": "Library function"
+      }
+    ],
+    "correctOptionId": 1012
+  },
+  {
+    "questionId": 102,
+    "questionText": "What is the output of printf(\"%d\", sizeof(char));?",
+    "options": [
+      {
+        "optionId": 1021,
+        "optionText": "4"
+      },
+      {
+        "optionId": 1022,
+        "optionText": "2"
+      },
+      {
+        "optionId": 1023,
+        "optionText": "0"
+      },
+      {
+        "optionId": 1024,
+        "optionText": "1"
+      }
+    ],
+    "correctOptionId": 1024
+  },
+  {
+    "questionId": 103,
+    "questionText": "What is the output of int x=5; printf(\"%d\", x>3 && x<10);?",
+    "options": [
+      {
+        "optionId": 1031,
+        "optionText": "0"
+      },
+      {
+        "optionId": 1032,
+        "optionText": "true"
+      },
+      {
+        "optionId": 1033,
+        "optionText": "5"
+      },
+      {
+        "optionId": 1034,
+        "optionText": "1"
+      }
+    ],
+    "correctOptionId": 1034
+  },
+  {
+    "questionId": 104,
+    "questionText": "printf() returns:",
+    "options": [
+      {
+        "optionId": 1041,
+        "optionText": "Always 0"
+      },
+      {
+        "optionId": 1042,
+        "optionText": "The address of the string"
+      },
+      {
+        "optionId": 1043,
+        "optionText": "The number of characters printed"
+      },
+      {
+        "optionId": 1044,
+        "optionText": "Nothing (void)"
+      }
+    ],
+    "correctOptionId": 1043
+  },
+  {
+    "questionId": 105,
+    "questionText": "In scanf, a non-array variable must be preceded by:",
+    "options": [
+      {
+        "optionId": 1051,
+        "optionText": "#"
+      },
+      {
+        "optionId": 1052,
+        "optionText": "*"
+      },
+      {
+        "optionId": 1053,
+        "optionText": "@"
+      },
+      {
+        "optionId": 1054,
+        "optionText": "&"
+      }
+    ],
+    "correctOptionId": 1054
+  },
+  {
+    "questionId": 106,
+    "questionText": "Which is the correct way to read an integer n?",
+    "options": [
+      {
+        "optionId": 1061,
+        "optionText": "scanf(&n, \"%d\");"
+      },
+      {
+        "optionId": 1062,
+        "optionText": "scanf(\"%d\", n);"
+      },
+      {
+        "optionId": 1063,
+        "optionText": "scanf(\"%n\", &d);"
+      },
+      {
+        "optionId": 1064,
+        "optionText": "scanf(\"%d\", &n);"
+      }
+    ],
+    "correctOptionId": 1064
+  },
+  {
+    "questionId": 107,
+    "questionText": "Signed integer overflow in C results in:",
+    "options": [
+      {
+        "optionId": 1071,
+        "optionText": "Always wrapping around"
+      },
+      {
+        "optionId": 1072,
+        "optionText": "Undefined behavior"
+      },
+      {
+        "optionId": 1073,
+        "optionText": "Saturation at maximum"
+      },
+      {
+        "optionId": 1074,
+        "optionText": "A compile-time error"
+      }
+    ],
+    "correctOptionId": 1072
+  },
+  {
+    "questionId": 108,
+    "questionText": "The const qualifier means a variable:",
+    "options": [
+      {
+        "optionId": 1081,
+        "optionText": "Cannot be modified after initialization"
+      },
+      {
+        "optionId": 1082,
+        "optionText": "Is static"
+      },
+      {
+        "optionId": 1083,
+        "optionText": "Is a macro"
+      },
+      {
+        "optionId": 1084,
+        "optionText": "Is global"
+      }
+    ],
+    "correctOptionId": 1081
+  },
+  {
+    "questionId": 109,
+    "questionText": "The volatile qualifier tells the compiler that a value:",
+    "options": [
+      {
+        "optionId": 1091,
+        "optionText": "May change unexpectedly, so it must not be optimized away"
+      },
+      {
+        "optionId": 1092,
+        "optionText": "Is global"
+      },
+      {
+        "optionId": 1093,
+        "optionText": "Is stored in a register"
+      },
+      {
+        "optionId": 1094,
+        "optionText": "Never changes"
+      }
+    ],
+    "correctOptionId": 1091
+  },
+  {
+    "questionId": 110,
+    "questionText": "The register keyword is:",
+    "options": [
+      {
+        "optionId": 1101,
+        "optionText": "Used for heap allocation"
+      },
+      {
+        "optionId": 1102,
+        "optionText": "A hint to store the variable in a CPU register"
+      },
+      {
+        "optionId": 1103,
+        "optionText": "Used for file handling"
+      },
+      {
+        "optionId": 1104,
+        "optionText": "Used for global variables"
+      }
+    ],
+    "correctOptionId": 1102
+  },
+  {
+    "questionId": 111,
+    "questionText": "The extern keyword:",
+    "options": [
+      {
+        "optionId": 1111,
+        "optionText": "Makes a variable constant"
+      },
+      {
+        "optionId": 1112,
+        "optionText": "Defines a new local variable"
+      },
+      {
+        "optionId": 1113,
+        "optionText": "Declares a variable defined elsewhere"
+      },
+      {
+        "optionId": 1114,
+        "optionText": "Allocates heap memory"
+      }
+    ],
+    "correctOptionId": 1113
+  },
+  {
+    "questionId": 112,
+    "questionText": "Which operator has higher precedence than +?",
+    "options": [
+      {
+        "optionId": 1121,
+        "optionText": "&&"
+      },
+      {
+        "optionId": 1122,
+        "optionText": "*"
+      },
+      {
+        "optionId": 1123,
+        "optionText": "="
+      },
+      {
+        "optionId": 1124,
+        "optionText": "||"
+      }
+    ],
+    "correctOptionId": 1122
+  },
+  {
+    "questionId": 113,
+    "questionText": "The associativity of the assignment operator = is:",
+    "options": [
+      {
+        "optionId": 1131,
+        "optionText": "None"
+      },
+      {
+        "optionId": 1132,
+        "optionText": "Right to left"
+      },
+      {
+        "optionId": 1133,
+        "optionText": "Random"
+      },
+      {
+        "optionId": 1134,
+        "optionText": "Left to right"
+      }
+    ],
+    "correctOptionId": 1132
+  },
+  {
+    "questionId": 114,
+    "questionText": "What is the output of char c='A'; printf(\"%d\", c);?",
+    "options": [
+      {
+        "optionId": 1141,
+        "optionText": "65"
+      },
+      {
+        "optionId": 1142,
+        "optionText": "0"
+      },
+      {
+        "optionId": 1143,
+        "optionText": "97"
+      },
+      {
+        "optionId": 1144,
+        "optionText": "A"
+      }
+    ],
+    "correctOptionId": 1141
+  },
+  {
+    "questionId": 115,
+    "questionText": "What is the value of 'a' - 'A' in ASCII?",
+    "options": [
+      {
+        "optionId": 1151,
+        "optionText": "26"
+      },
+      {
+        "optionId": 1152,
+        "optionText": "1"
+      },
+      {
+        "optionId": 1153,
+        "optionText": "65"
+      },
+      {
+        "optionId": 1154,
+        "optionText": "32"
+      }
+    ],
+    "correctOptionId": 1154
+  },
+  {
+    "questionId": 116,
+    "questionText": "What is the output of printf(\"%d\", 'a' + 1);?",
+    "options": [
+      {
+        "optionId": 1161,
+        "optionText": "97"
+      },
+      {
+        "optionId": 1162,
+        "optionText": "98"
+      },
+      {
+        "optionId": 1163,
+        "optionText": "99"
+      },
+      {
+        "optionId": 1164,
+        "optionText": "b"
+      }
+    ],
+    "correctOptionId": 1162
+  },
+  {
+    "questionId": 117,
+    "questionText": "Which of these is NOT a looping construct in C?",
+    "options": [
+      {
+        "optionId": 1171,
+        "optionText": "for"
+      },
+      {
+        "optionId": 1172,
+        "optionText": "while"
+      },
+      {
+        "optionId": 1173,
+        "optionText": "if"
+      },
+      {
+        "optionId": 1174,
+        "optionText": "do-while"
+      }
+    ],
+    "correctOptionId": 1173
+  },
+  {
+    "questionId": 118,
+    "questionText": "Which function converts a string to an integer?",
+    "options": [
+      {
+        "optionId": 1181,
+        "optionText": "strint()"
+      },
+      {
+        "optionId": 1182,
+        "optionText": "atoi()"
+      },
+      {
+        "optionId": 1183,
+        "optionText": "itoa()"
+      },
+      {
+        "optionId": 1184,
+        "optionText": "toint()"
+      }
+    ],
+    "correctOptionId": 1182
+  },
+  {
+    "questionId": 119,
+    "questionText": "The bitwise NOT operator is:",
+    "options": [
+      {
+        "optionId": 1191,
+        "optionText": "^"
+      },
+      {
+        "optionId": 1192,
+        "optionText": "&"
+      },
+      {
+        "optionId": 1193,
+        "optionText": "~"
+      },
+      {
+        "optionId": 1194,
+        "optionText": "!"
+      }
+    ],
+    "correctOptionId": 1193
+  },
+  {
+    "questionId": 120,
+    "questionText": "In main(int argc, char *argv[]), argc is:",
+    "options": [
+      {
+        "optionId": 1201,
+        "optionText": "The number of command-line arguments"
+      },
+      {
+        "optionId": 1202,
+        "optionText": "The program name only"
+      },
+      {
+        "optionId": 1203,
+        "optionText": "The array of arguments"
+      },
+      {
+        "optionId": 1204,
+        "optionText": "The return value"
+      }
+    ],
+    "correctOptionId": 1201
+  }
+]

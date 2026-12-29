@@ -1,0 +1,2302 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "What is React?",
+    "options": [
+      {
+        "optionId": 11,
+        "optionText": "A programming language"
+      },
+      {
+        "optionId": 12,
+        "optionText": "A backend framework"
+      },
+      {
+        "optionId": 13,
+        "optionText": "A JavaScript library for building user interfaces"
+      },
+      {
+        "optionId": 14,
+        "optionText": "A database"
+      }
+    ],
+    "correctOptionId": 13
+  },
+  {
+    "questionId": 2,
+    "questionText": "React was developed by:",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "Google"
+      },
+      {
+        "optionId": 22,
+        "optionText": "Microsoft"
+      },
+      {
+        "optionId": 23,
+        "optionText": "Twitter"
+      },
+      {
+        "optionId": 24,
+        "optionText": "Facebook (Meta)"
+      }
+    ],
+    "correctOptionId": 24
+  },
+  {
+    "questionId": 3,
+    "questionText": "JSX stands for:",
+    "options": [
+      {
+        "optionId": 31,
+        "optionText": "JavaScript Extension"
+      },
+      {
+        "optionId": 32,
+        "optionText": "JavaScript XML"
+      },
+      {
+        "optionId": 33,
+        "optionText": "JSON XML"
+      },
+      {
+        "optionId": 34,
+        "optionText": "Java Syntax Extension"
+      }
+    ],
+    "correctOptionId": 32
+  },
+  {
+    "questionId": 4,
+    "questionText": "The Virtual DOM is:",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": "A browser plugin"
+      },
+      {
+        "optionId": 42,
+        "optionText": "A server-side database"
+      },
+      {
+        "optionId": 43,
+        "optionText": "A lightweight in-memory representation of the real DOM"
+      },
+      {
+        "optionId": 44,
+        "optionText": "A copy of the CSS"
+      }
+    ],
+    "correctOptionId": 43
+  },
+  {
+    "questionId": 5,
+    "questionText": "Which tool is commonly used to scaffold a modern React app?",
+    "options": [
+      {
+        "optionId": 51,
+        "optionText": "Gradle"
+      },
+      {
+        "optionId": 52,
+        "optionText": "Vite"
+      },
+      {
+        "optionId": 53,
+        "optionText": "Maven"
+      },
+      {
+        "optionId": 54,
+        "optionText": "Composer"
+      }
+    ],
+    "correctOptionId": 52
+  },
+  {
+    "questionId": 6,
+    "questionText": "Which package renders React components in the browser?",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "react-native"
+      },
+      {
+        "optionId": 62,
+        "optionText": "react-render"
+      },
+      {
+        "optionId": 63,
+        "optionText": "react-dom"
+      },
+      {
+        "optionId": 64,
+        "optionText": "react-router"
+      }
+    ],
+    "correctOptionId": 63
+  },
+  {
+    "questionId": 7,
+    "questionText": "In React 18, the recommended way to render the root is:",
+    "options": [
+      {
+        "optionId": 71,
+        "optionText": "ReactDOM.mount(<App />)"
+      },
+      {
+        "optionId": 72,
+        "optionText": "ReactDOM.run(<App />)"
+      },
+      {
+        "optionId": 73,
+        "optionText": "React.start(<App />)"
+      },
+      {
+        "optionId": 74,
+        "optionText": "ReactDOM.createRoot(container).render(<App />)"
+      }
+    ],
+    "correctOptionId": 74
+  },
+  {
+    "questionId": 8,
+    "questionText": "A React component's JSX must return:",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "Only a function"
+      },
+      {
+        "optionId": 82,
+        "optionText": "A single parent element (or a fragment)"
+      },
+      {
+        "optionId": 83,
+        "optionText": "Only text"
+      },
+      {
+        "optionId": 84,
+        "optionText": "Two unwrapped sibling elements"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 9,
+    "questionText": "Which attribute is used for CSS classes in JSX?",
+    "options": [
+      {
+        "optionId": 91,
+        "optionText": "class"
+      },
+      {
+        "optionId": 92,
+        "optionText": "cssClass"
+      },
+      {
+        "optionId": 93,
+        "optionText": "className"
+      },
+      {
+        "optionId": 94,
+        "optionText": "styleClass"
+      }
+    ],
+    "correctOptionId": 93
+  },
+  {
+    "questionId": 10,
+    "questionText": "What is the shorthand syntax for a Fragment?",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "<fragment />"
+      },
+      {
+        "optionId": 102,
+        "optionText": "<React />"
+      },
+      {
+        "optionId": 103,
+        "optionText": "<// >"
+      },
+      {
+        "optionId": 104,
+        "optionText": "<> </>"
+      }
+    ],
+    "correctOptionId": 104
+  },
+  {
+    "questionId": 11,
+    "questionText": "How do you embed a JavaScript expression in JSX?",
+    "options": [
+      {
+        "optionId": 111,
+        "optionText": "Using square brackets []"
+      },
+      {
+        "optionId": 112,
+        "optionText": "Using curly braces {}"
+      },
+      {
+        "optionId": 113,
+        "optionText": "Using double quotes"
+      },
+      {
+        "optionId": 114,
+        "optionText": "Using parentheses ()"
+      }
+    ],
+    "correctOptionId": 112
+  },
+  {
+    "questionId": 12,
+    "questionText": "React component names must start with:",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "A digit"
+      },
+      {
+        "optionId": 122,
+        "optionText": "A lowercase letter"
+      },
+      {
+        "optionId": 123,
+        "optionText": "An underscore"
+      },
+      {
+        "optionId": 124,
+        "optionText": "An uppercase letter"
+      }
+    ],
+    "correctOptionId": 124
+  },
+  {
+    "questionId": 13,
+    "questionText": "The two main types of React components are:",
+    "options": [
+      {
+        "optionId": 131,
+        "optionText": "Static and dynamic components"
+      },
+      {
+        "optionId": 132,
+        "optionText": "Hook and event components"
+      },
+      {
+        "optionId": 133,
+        "optionText": "Function components and class components"
+      },
+      {
+        "optionId": 134,
+        "optionText": "Stateful and static components"
+      }
+    ],
+    "correctOptionId": 133
+  },
+  {
+    "questionId": 14,
+    "questionText": "Props in React are:",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "Mutable internal state"
+      },
+      {
+        "optionId": 142,
+        "optionText": "Only event handlers"
+      },
+      {
+        "optionId": 143,
+        "optionText": "Read-only inputs passed to a component"
+      },
+      {
+        "optionId": 144,
+        "optionText": "Global variables"
+      }
+    ],
+    "correctOptionId": 143
+  },
+  {
+    "questionId": 15,
+    "questionText": "How is data passed from a parent component to a child?",
+    "options": [
+      {
+        "optionId": 151,
+        "optionText": "Through the child's state"
+      },
+      {
+        "optionId": 152,
+        "optionText": "Through refs only"
+      },
+      {
+        "optionId": 153,
+        "optionText": "Through cookies"
+      },
+      {
+        "optionId": 154,
+        "optionText": "Through props"
+      }
+    ],
+    "correctOptionId": 154
+  },
+  {
+    "questionId": 16,
+    "questionText": "The style attribute in JSX accepts:",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": "A JavaScript object"
+      },
+      {
+        "optionId": 162,
+        "optionText": "A CSS string"
+      },
+      {
+        "optionId": 163,
+        "optionText": "An array"
+      },
+      {
+        "optionId": 164,
+        "optionText": "A number"
+      }
+    ],
+    "correctOptionId": 161
+  },
+  {
+    "questionId": 17,
+    "questionText": "Which is the correct inline style in JSX?",
+    "options": [
+      {
+        "optionId": 171,
+        "optionText": "style={{ color: 'red' }}"
+      },
+      {
+        "optionId": 172,
+        "optionText": "style=(color: red)"
+      },
+      {
+        "optionId": 173,
+        "optionText": "style='color: red'"
+      },
+      {
+        "optionId": 174,
+        "optionText": "style={color: 'red'}"
+      }
+    ],
+    "correctOptionId": 171
+  },
+  {
+    "questionId": 18,
+    "questionText": "What is the purpose of the key prop in lists?",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": "Encrypts the list data"
+      },
+      {
+        "optionId": 182,
+        "optionText": "Helps React identify which items changed, were added, or removed"
+      },
+      {
+        "optionId": 183,
+        "optionText": "Passes data to child components"
+      },
+      {
+        "optionId": 184,
+        "optionText": "Applies a CSS class"
+      }
+    ],
+    "correctOptionId": 182
+  },
+  {
+    "questionId": 19,
+    "questionText": "Which of the following is NOT a React feature by default?",
+    "options": [
+      {
+        "optionId": 191,
+        "optionText": "Unidirectional data flow"
+      },
+      {
+        "optionId": 192,
+        "optionText": "Two-way data binding"
+      },
+      {
+        "optionId": 193,
+        "optionText": "Component-based architecture"
+      },
+      {
+        "optionId": 194,
+        "optionText": "Virtual DOM"
+      }
+    ],
+    "correctOptionId": 192
+  },
+  {
+    "questionId": 20,
+    "questionText": "Data flow in React is:",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "Random"
+      },
+      {
+        "optionId": 202,
+        "optionText": "Bidirectional by default"
+      },
+      {
+        "optionId": 203,
+        "optionText": "Child to parent only"
+      },
+      {
+        "optionId": 204,
+        "optionText": "Unidirectional (parent to child)"
+      }
+    ],
+    "correctOptionId": 204
+  },
+  {
+    "questionId": 21,
+    "questionText": "State in React is:",
+    "options": [
+      {
+        "optionId": 211,
+        "optionText": "Data managed inside a component that triggers a re-render when changed"
+      },
+      {
+        "optionId": 212,
+        "optionText": "The same as props"
+      },
+      {
+        "optionId": 213,
+        "optionText": "A constant value"
+      },
+      {
+        "optionId": 214,
+        "optionText": "A CSS property"
+      }
+    ],
+    "correctOptionId": 211
+  },
+  {
+    "questionId": 22,
+    "questionText": "How do you update state in a function component?",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "this.state = value"
+      },
+      {
+        "optionId": 222,
+        "optionText": "Using the setter returned by useState"
+      },
+      {
+        "optionId": 223,
+        "optionText": "forceUpdate() only"
+      },
+      {
+        "optionId": 224,
+        "optionText": "Direct variable assignment"
+      }
+    ],
+    "correctOptionId": 222
+  },
+  {
+    "questionId": 23,
+    "questionText": "How do you update state in a class component?",
+    "options": [
+      {
+        "optionId": 231,
+        "optionText": "updateState()"
+      },
+      {
+        "optionId": 232,
+        "optionText": "this.state = value"
+      },
+      {
+        "optionId": 233,
+        "optionText": "setState.global()"
+      },
+      {
+        "optionId": 234,
+        "optionText": "this.setState()"
+      }
+    ],
+    "correctOptionId": 234
+  },
+  {
+    "questionId": 24,
+    "questionText": "Which method is mandatory in a class component?",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "componentDidMount()"
+      },
+      {
+        "optionId": 242,
+        "optionText": "render()"
+      },
+      {
+        "optionId": 243,
+        "optionText": "init()"
+      },
+      {
+        "optionId": 244,
+        "optionText": "constructor()"
+      }
+    ],
+    "correctOptionId": 242
+  },
+  {
+    "questionId": 25,
+    "questionText": "Which feature supplies fallback values for missing props?",
+    "options": [
+      {
+        "optionId": 251,
+        "optionText": "fallbackProps"
+      },
+      {
+        "optionId": 252,
+        "optionText": "defaultProps (or default parameter values)"
+      },
+      {
+        "optionId": 253,
+        "optionText": "initialProps"
+      },
+      {
+        "optionId": 254,
+        "optionText": "propsDefault()"
+      }
+    ],
+    "correctOptionId": 252
+  },
+  {
+    "questionId": 26,
+    "questionText": "The prop-types package is used to:",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "Render components"
+      },
+      {
+        "optionId": 262,
+        "optionText": "Manage state"
+      },
+      {
+        "optionId": 263,
+        "optionText": "Define routes"
+      },
+      {
+        "optionId": 264,
+        "optionText": "Validate the types of props"
+      }
+    ],
+    "correctOptionId": 264
+  },
+  {
+    "questionId": 27,
+    "questionText": "props.children contains:",
+    "options": [
+      {
+        "optionId": 271,
+        "optionText": "The content placed between a component's opening and closing tags"
+      },
+      {
+        "optionId": 272,
+        "optionText": "The child component's state"
+      },
+      {
+        "optionId": 273,
+        "optionText": "The DOM nodes of the page"
+      },
+      {
+        "optionId": 274,
+        "optionText": "The child's props"
+      }
+    ],
+    "correctOptionId": 271
+  },
+  {
+    "questionId": 28,
+    "questionText": "'Lifting state up' means:",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "Moving state to the closest common ancestor of components that need it"
+      },
+      {
+        "optionId": 282,
+        "optionText": "Copying state into every child"
+      },
+      {
+        "optionId": 283,
+        "optionText": "Using Redux for everything"
+      },
+      {
+        "optionId": 284,
+        "optionText": "Storing state in refs"
+      }
+    ],
+    "correctOptionId": 281
+  },
+  {
+    "questionId": 29,
+    "questionText": "A controlled component is one whose form value is:",
+    "options": [
+      {
+        "optionId": 291,
+        "optionText": "Not stored anywhere"
+      },
+      {
+        "optionId": 292,
+        "optionText": "Controlled by the DOM only"
+      },
+      {
+        "optionId": 293,
+        "optionText": "Stored only in cookies"
+      },
+      {
+        "optionId": 294,
+        "optionText": "Controlled by React state"
+      }
+    ],
+    "correctOptionId": 294
+  },
+  {
+    "questionId": 30,
+    "questionText": "An uncontrolled component typically uses:",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "Redux"
+      },
+      {
+        "optionId": 302,
+        "optionText": "A ref to read the DOM value"
+      },
+      {
+        "optionId": 303,
+        "optionText": "Props only"
+      },
+      {
+        "optionId": 304,
+        "optionText": "Context only"
+      }
+    ],
+    "correctOptionId": 302
+  },
+  {
+    "questionId": 31,
+    "questionText": "Which class lifecycle method runs after a component is mounted?",
+    "options": [
+      {
+        "optionId": 311,
+        "optionText": "componentWillUnmount"
+      },
+      {
+        "optionId": 312,
+        "optionText": "constructor"
+      },
+      {
+        "optionId": 313,
+        "optionText": "render"
+      },
+      {
+        "optionId": 314,
+        "optionText": "componentDidMount"
+      }
+    ],
+    "correctOptionId": 314
+  },
+  {
+    "questionId": 32,
+    "questionText": "Which class lifecycle method is used for cleanup before removal?",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "componentWillUnmount"
+      },
+      {
+        "optionId": 322,
+        "optionText": "render"
+      },
+      {
+        "optionId": 323,
+        "optionText": "componentDidMount"
+      },
+      {
+        "optionId": 324,
+        "optionText": "constructor"
+      }
+    ],
+    "correctOptionId": 321
+  },
+  {
+    "questionId": 33,
+    "questionText": "Which class lifecycle method runs after an update?",
+    "options": [
+      {
+        "optionId": 331,
+        "optionText": "constructor"
+      },
+      {
+        "optionId": 332,
+        "optionText": "componentDidMount"
+      },
+      {
+        "optionId": 333,
+        "optionText": "componentDidUpdate"
+      },
+      {
+        "optionId": 334,
+        "optionText": "componentWillUnmount"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 34,
+    "questionText": "shouldComponentUpdate returns:",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "The new state"
+      },
+      {
+        "optionId": 342,
+        "optionText": "A promise"
+      },
+      {
+        "optionId": 343,
+        "optionText": "A boolean deciding whether to re-render"
+      },
+      {
+        "optionId": 344,
+        "optionText": "JSX"
+      }
+    ],
+    "correctOptionId": 343
+  },
+  {
+    "questionId": 35,
+    "questionText": "React.PureComponent implements:",
+    "options": [
+      {
+        "optionId": 351,
+        "optionText": "A deep comparison"
+      },
+      {
+        "optionId": 352,
+        "optionText": "No comparison; always re-renders"
+      },
+      {
+        "optionId": 353,
+        "optionText": "A shallow comparison of props and state"
+      },
+      {
+        "optionId": 354,
+        "optionText": "A server-side check"
+      }
+    ],
+    "correctOptionId": 353
+  },
+  {
+    "questionId": 36,
+    "questionText": "A Higher-Order Component (HOC) is:",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "A component using hooks"
+      },
+      {
+        "optionId": 362,
+        "optionText": "A class with children"
+      },
+      {
+        "optionId": 363,
+        "optionText": "A function that takes a component and returns a new component"
+      },
+      {
+        "optionId": 364,
+        "optionText": "A built-in hook"
+      }
+    ],
+    "correctOptionId": 363
+  },
+  {
+    "questionId": 37,
+    "questionText": "'Prop drilling' refers to:",
+    "options": [
+      {
+        "optionId": 371,
+        "optionText": "Passing props through many intermediate components"
+      },
+      {
+        "optionId": 372,
+        "optionText": "Validating props"
+      },
+      {
+        "optionId": 373,
+        "optionText": "Mutating props"
+      },
+      {
+        "optionId": 374,
+        "optionText": "Using Context"
+      }
+    ],
+    "correctOptionId": 371
+  },
+  {
+    "questionId": 38,
+    "questionText": "Can a child component modify the props it receives?",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "Only in function components"
+      },
+      {
+        "optionId": 382,
+        "optionText": "Yes, always"
+      },
+      {
+        "optionId": 383,
+        "optionText": "Only in class components"
+      },
+      {
+        "optionId": 384,
+        "optionText": "No, props are immutable"
+      }
+    ],
+    "correctOptionId": 384
+  },
+  {
+    "questionId": 39,
+    "questionText": "State updates via setState are:",
+    "options": [
+      {
+        "optionId": 391,
+        "optionText": "Batched / asynchronous"
+      },
+      {
+        "optionId": 392,
+        "optionText": "Always synchronous"
+      },
+      {
+        "optionId": 393,
+        "optionText": "Executed at compile time"
+      },
+      {
+        "optionId": 394,
+        "optionText": "Blocking the browser"
+      }
+    ],
+    "correctOptionId": 391
+  },
+  {
+    "questionId": 40,
+    "questionText": "React elements are:",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "Immutable plain objects that describe the UI"
+      },
+      {
+        "optionId": 402,
+        "optionText": "Strings"
+      },
+      {
+        "optionId": 403,
+        "optionText": "Classes"
+      },
+      {
+        "optionId": 404,
+        "optionText": "Real DOM nodes"
+      }
+    ],
+    "correctOptionId": 401
+  },
+  {
+    "questionId": 41,
+    "questionText": "Hooks were introduced in React version:",
+    "options": [
+      {
+        "optionId": 411,
+        "optionText": "16.8"
+      },
+      {
+        "optionId": 412,
+        "optionText": "17.0"
+      },
+      {
+        "optionId": 413,
+        "optionText": "15.0"
+      },
+      {
+        "optionId": 414,
+        "optionText": "18.0"
+      }
+    ],
+    "correctOptionId": 411
+  },
+  {
+    "questionId": 42,
+    "questionText": "Hooks can be called inside:",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "Loops and conditions"
+      },
+      {
+        "optionId": 422,
+        "optionText": "Any JavaScript function"
+      },
+      {
+        "optionId": 423,
+        "optionText": "Function components and custom hooks"
+      },
+      {
+        "optionId": 424,
+        "optionText": "Class components"
+      }
+    ],
+    "correctOptionId": 423
+  },
+  {
+    "questionId": 43,
+    "questionText": "Which is a Rule of Hooks?",
+    "options": [
+      {
+        "optionId": 431,
+        "optionText": "Call hooks inside nested functions"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Call hooks inside conditions"
+      },
+      {
+        "optionId": 433,
+        "optionText": "Call hooks only at the top level of a component"
+      },
+      {
+        "optionId": 434,
+        "optionText": "Call hooks inside loops"
+      }
+    ],
+    "correctOptionId": 433
+  },
+  {
+    "questionId": 44,
+    "questionText": "useState returns:",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "A single value"
+      },
+      {
+        "optionId": 442,
+        "optionText": "Only a function"
+      },
+      {
+        "optionId": 443,
+        "optionText": "An array: [state, setter]"
+      },
+      {
+        "optionId": 444,
+        "optionText": "An object"
+      }
+    ],
+    "correctOptionId": 443
+  },
+  {
+    "questionId": 45,
+    "questionText": "What is the initial state value in useState(0)?",
+    "options": [
+      {
+        "optionId": 451,
+        "optionText": "0"
+      },
+      {
+        "optionId": 452,
+        "optionText": "null"
+      },
+      {
+        "optionId": 453,
+        "optionText": "false"
+      },
+      {
+        "optionId": 454,
+        "optionText": "undefined"
+      }
+    ],
+    "correctOptionId": 451
+  },
+  {
+    "questionId": 46,
+    "questionText": "useEffect is used for:",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "Styling components"
+      },
+      {
+        "optionId": 462,
+        "optionText": "Declaring state"
+      },
+      {
+        "optionId": 463,
+        "optionText": "Defining routes"
+      },
+      {
+        "optionId": 464,
+        "optionText": "Side effects such as data fetching and subscriptions"
+      }
+    ],
+    "correctOptionId": 464
+  },
+  {
+    "questionId": 47,
+    "questionText": "useEffect(fn, []) runs:",
+    "options": [
+      {
+        "optionId": 471,
+        "optionText": "Once after the initial render"
+      },
+      {
+        "optionId": 472,
+        "optionText": "After every render"
+      },
+      {
+        "optionId": 473,
+        "optionText": "On every state change"
+      },
+      {
+        "optionId": 474,
+        "optionText": "Never"
+      }
+    ],
+    "correctOptionId": 471
+  },
+  {
+    "questionId": 48,
+    "questionText": "useEffect(fn) without a dependency array runs:",
+    "options": [
+      {
+        "optionId": 481,
+        "optionText": "Only on unmount"
+      },
+      {
+        "optionId": 482,
+        "optionText": "After every render"
+      },
+      {
+        "optionId": 483,
+        "optionText": "Never"
+      },
+      {
+        "optionId": 484,
+        "optionText": "Only once"
+      }
+    ],
+    "correctOptionId": 482
+  },
+  {
+    "questionId": 49,
+    "questionText": "How do you clean up inside useEffect?",
+    "options": [
+      {
+        "optionId": 491,
+        "optionText": "Return a cleanup function from the effect"
+      },
+      {
+        "optionId": 492,
+        "optionText": "Pass it as the second argument"
+      },
+      {
+        "optionId": 493,
+        "optionText": "Call setCleanup()"
+      },
+      {
+        "optionId": 494,
+        "optionText": "Use a separate useCleanup hook"
+      }
+    ],
+    "correctOptionId": 491
+  },
+  {
+    "questionId": 50,
+    "questionText": "useContext is used to:",
+    "options": [
+      {
+        "optionId": 501,
+        "optionText": "Read the value of a context"
+      },
+      {
+        "optionId": 502,
+        "optionText": "Create a Redux store"
+      },
+      {
+        "optionId": 503,
+        "optionText": "Create a context"
+      },
+      {
+        "optionId": 504,
+        "optionText": "Define routes"
+      }
+    ],
+    "correctOptionId": 501
+  },
+  {
+    "questionId": 51,
+    "questionText": "useRef returns:",
+    "options": [
+      {
+        "optionId": 511,
+        "optionText": "A function"
+      },
+      {
+        "optionId": 512,
+        "optionText": "A copy of props"
+      },
+      {
+        "optionId": 513,
+        "optionText": "A state value"
+      },
+      {
+        "optionId": 514,
+        "optionText": "A mutable object with .current that does not trigger re-renders"
+      }
+    ],
+    "correctOptionId": 514
+  },
+  {
+    "questionId": 52,
+    "questionText": "useMemo is used to:",
+    "options": [
+      {
+        "optionId": 521,
+        "optionText": "Memoize a function reference"
+      },
+      {
+        "optionId": 522,
+        "optionText": "Store state"
+      },
+      {
+        "optionId": 523,
+        "optionText": "Run effects"
+      },
+      {
+        "optionId": 524,
+        "optionText": "Memoize a computed value"
+      }
+    ],
+    "correctOptionId": 524
+  },
+  {
+    "questionId": 53,
+    "questionText": "useCallback is used to:",
+    "options": [
+      {
+        "optionId": 531,
+        "optionText": "Run effects"
+      },
+      {
+        "optionId": 532,
+        "optionText": "Memoize a function between renders"
+      },
+      {
+        "optionId": 533,
+        "optionText": "Create refs"
+      },
+      {
+        "optionId": 534,
+        "optionText": "Memoize a computed value"
+      }
+    ],
+    "correctOptionId": 532
+  },
+  {
+    "questionId": 54,
+    "questionText": "useReducer is best described as:",
+    "options": [
+      {
+        "optionId": 541,
+        "optionText": "A hook for styling"
+      },
+      {
+        "optionId": 542,
+        "optionText": "A hook for refs"
+      },
+      {
+        "optionId": 543,
+        "optionText": "A hook for routing"
+      },
+      {
+        "optionId": 544,
+        "optionText": "State management using a reducer (state, action)"
+      }
+    ],
+    "correctOptionId": 544
+  },
+  {
+    "questionId": 55,
+    "questionText": "useLayoutEffect fires:",
+    "options": [
+      {
+        "optionId": 551,
+        "optionText": "Before the render"
+      },
+      {
+        "optionId": 552,
+        "optionText": "Asynchronously after paint"
+      },
+      {
+        "optionId": 553,
+        "optionText": "Only on the server"
+      },
+      {
+        "optionId": 554,
+        "optionText": "Synchronously after DOM mutations, before the browser paints"
+      }
+    ],
+    "correctOptionId": 554
+  },
+  {
+    "questionId": 56,
+    "questionText": "A custom hook's name must start with:",
+    "options": [
+      {
+        "optionId": 561,
+        "optionText": "custom"
+      },
+      {
+        "optionId": 562,
+        "optionText": "with"
+      },
+      {
+        "optionId": 563,
+        "optionText": "hook"
+      },
+      {
+        "optionId": 564,
+        "optionText": "use"
+      }
+    ],
+    "correctOptionId": 564
+  },
+  {
+    "questionId": 57,
+    "questionText": "useId (React 18) is used to:",
+    "options": [
+      {
+        "optionId": 571,
+        "optionText": "Create list keys"
+      },
+      {
+        "optionId": 572,
+        "optionText": "Generate random numbers"
+      },
+      {
+        "optionId": 573,
+        "optionText": "Store state"
+      },
+      {
+        "optionId": 574,
+        "optionText": "Generate unique IDs stable across server and client"
+      }
+    ],
+    "correctOptionId": 574
+  },
+  {
+    "questionId": 58,
+    "questionText": "useTransition (React 18) lets you:",
+    "options": [
+      {
+        "optionId": 581,
+        "optionText": "Mark state updates as non-urgent"
+      },
+      {
+        "optionId": 582,
+        "optionText": "Define routes"
+      },
+      {
+        "optionId": 583,
+        "optionText": "Create a context"
+      },
+      {
+        "optionId": 584,
+        "optionText": "Fetch data"
+      }
+    ],
+    "correctOptionId": 581
+  },
+  {
+    "questionId": 59,
+    "questionText": "useImperativeHandle is used to:",
+    "options": [
+      {
+        "optionId": 591,
+        "optionText": "Customize the instance value exposed to a parent via ref"
+      },
+      {
+        "optionId": 592,
+        "optionText": "Manage state"
+      },
+      {
+        "optionId": 593,
+        "optionText": "Create context"
+      },
+      {
+        "optionId": 594,
+        "optionText": "Run effects"
+      }
+    ],
+    "correctOptionId": 591
+  },
+  {
+    "questionId": 60,
+    "questionText": "useDeferredValue is used to:",
+    "options": [
+      {
+        "optionId": 601,
+        "optionText": "Memoize a function"
+      },
+      {
+        "optionId": 602,
+        "optionText": "Create refs"
+      },
+      {
+        "optionId": 603,
+        "optionText": "Defer updating part of the UI with a lower-priority value"
+      },
+      {
+        "optionId": 604,
+        "optionText": "Lazy load a component"
+      }
+    ],
+    "correctOptionId": 603
+  },
+  {
+    "questionId": 61,
+    "questionText": "React.memo is used to:",
+    "options": [
+      {
+        "optionId": 611,
+        "optionText": "Skip re-rendering a component when its props are unchanged"
+      },
+      {
+        "optionId": 612,
+        "optionText": "Create class components"
+      },
+      {
+        "optionId": 613,
+        "optionText": "Memoize a hook"
+      },
+      {
+        "optionId": 614,
+        "optionText": "Manage global state"
+      }
+    ],
+    "correctOptionId": 611
+  },
+  {
+    "questionId": 62,
+    "questionText": "Which is the safe way to update state based on previous state?",
+    "options": [
+      {
+        "optionId": 621,
+        "optionText": "setCount(count++)"
+      },
+      {
+        "optionId": 622,
+        "optionText": "setCount(prev => prev + 1)"
+      },
+      {
+        "optionId": 623,
+        "optionText": "count = count + 1"
+      },
+      {
+        "optionId": 624,
+        "optionText": "this.count++"
+      }
+    ],
+    "correctOptionId": 622
+  },
+  {
+    "questionId": 63,
+    "questionText": "If you call a state setter with the same value, React:",
+    "options": [
+      {
+        "optionId": 631,
+        "optionText": "Throws an error"
+      },
+      {
+        "optionId": 632,
+        "optionText": "Resets the state"
+      },
+      {
+        "optionId": 633,
+        "optionText": "May skip re-rendering"
+      },
+      {
+        "optionId": 634,
+        "optionText": "Always re-renders"
+      }
+    ],
+    "correctOptionId": 633
+  },
+  {
+    "questionId": 64,
+    "questionText": "Which hook combines the roles of componentDidMount, componentDidUpdate and componentWillUnmount?",
+    "options": [
+      {
+        "optionId": 641,
+        "optionText": "useRef"
+      },
+      {
+        "optionId": 642,
+        "optionText": "useEffect"
+      },
+      {
+        "optionId": 643,
+        "optionText": "useState"
+      },
+      {
+        "optionId": 644,
+        "optionText": "useMemo"
+      }
+    ],
+    "correctOptionId": 642
+  },
+  {
+    "questionId": 65,
+    "questionText": "React.StrictMode in development:",
+    "options": [
+      {
+        "optionId": 651,
+        "optionText": "Disables hooks"
+      },
+      {
+        "optionId": 652,
+        "optionText": "Speeds up the app"
+      },
+      {
+        "optionId": 653,
+        "optionText": "Minifies code"
+      },
+      {
+        "optionId": 654,
+        "optionText": "Intentionally double-invokes some functions to detect side effects"
+      }
+    ],
+    "correctOptionId": 654
+  },
+  {
+    "questionId": 66,
+    "questionText": "How are event names written in React?",
+    "options": [
+      {
+        "optionId": 661,
+        "optionText": "snake_case"
+      },
+      {
+        "optionId": 662,
+        "optionText": "camelCase, e.g. onClick"
+      },
+      {
+        "optionId": 663,
+        "optionText": "kebab-case"
+      },
+      {
+        "optionId": 664,
+        "optionText": "Lowercase, e.g. onclick"
+      }
+    ],
+    "correctOptionId": 662
+  },
+  {
+    "questionId": 67,
+    "questionText": "Which is the correct way to attach a click handler?",
+    "options": [
+      {
+        "optionId": 671,
+        "optionText": "onClick='handleClick()'"
+      },
+      {
+        "optionId": 672,
+        "optionText": "onClick={handleClick}"
+      },
+      {
+        "optionId": 673,
+        "optionText": "onclick=handleClick"
+      },
+      {
+        "optionId": 674,
+        "optionText": "onClick={handleClick()}"
+      }
+    ],
+    "correctOptionId": 672
+  },
+  {
+    "questionId": 68,
+    "questionText": "How do you prevent the default browser behavior in a React event?",
+    "options": [
+      {
+        "optionId": 681,
+        "optionText": "e.preventDefault()"
+      },
+      {
+        "optionId": 682,
+        "optionText": "return false always"
+      },
+      {
+        "optionId": 683,
+        "optionText": "e.cancel()"
+      },
+      {
+        "optionId": 684,
+        "optionText": "e.stop()"
+      }
+    ],
+    "correctOptionId": 681
+  },
+  {
+    "questionId": 69,
+    "questionText": "A SyntheticEvent in React is:",
+    "options": [
+      {
+        "optionId": 691,
+        "optionText": "A custom emitter"
+      },
+      {
+        "optionId": 692,
+        "optionText": "A cross-browser wrapper around the native event"
+      },
+      {
+        "optionId": 693,
+        "optionText": "A server event"
+      },
+      {
+        "optionId": 694,
+        "optionText": "A Node.js event"
+      }
+    ],
+    "correctOptionId": 692
+  },
+  {
+    "questionId": 70,
+    "questionText": "Which method is typically used to render a list of elements?",
+    "options": [
+      {
+        "optionId": 701,
+        "optionText": "A for statement inside JSX"
+      },
+      {
+        "optionId": 702,
+        "optionText": "Array.map()"
+      },
+      {
+        "optionId": 703,
+        "optionText": "switch inside JSX"
+      },
+      {
+        "optionId": 704,
+        "optionText": "while inside JSX"
+      }
+    ],
+    "correctOptionId": 702
+  },
+  {
+    "questionId": 71,
+    "questionText": "Which is a common way to do conditional rendering in JSX?",
+    "options": [
+      {
+        "optionId": 711,
+        "optionText": "Only CSS"
+      },
+      {
+        "optionId": 712,
+        "optionText": "It is not possible"
+      },
+      {
+        "optionId": 713,
+        "optionText": "Ternary operator or &&"
+      },
+      {
+        "optionId": 714,
+        "optionText": "Only if statements inside JSX"
+      }
+    ],
+    "correctOptionId": 713
+  },
+  {
+    "questionId": 72,
+    "questionText": "Which prop reads the state of a checkbox input?",
+    "options": [
+      {
+        "optionId": 721,
+        "optionText": "selected"
+      },
+      {
+        "optionId": 722,
+        "optionText": "on"
+      },
+      {
+        "optionId": 723,
+        "optionText": "checked"
+      },
+      {
+        "optionId": 724,
+        "optionText": "value"
+      }
+    ],
+    "correctOptionId": 723
+  },
+  {
+    "questionId": 73,
+    "questionText": "Which event handler is typically used to track input changes?",
+    "options": [
+      {
+        "optionId": 731,
+        "optionText": "onValue"
+      },
+      {
+        "optionId": 732,
+        "optionText": "onChange"
+      },
+      {
+        "optionId": 733,
+        "optionText": "onData"
+      },
+      {
+        "optionId": 734,
+        "optionText": "onType"
+      }
+    ],
+    "correctOptionId": 732
+  },
+  {
+    "questionId": 74,
+    "questionText": "Which prop links a <label> to an input in JSX?",
+    "options": [
+      {
+        "optionId": 741,
+        "optionText": "id"
+      },
+      {
+        "optionId": 742,
+        "optionText": "labelFor"
+      },
+      {
+        "optionId": 743,
+        "optionText": "for"
+      },
+      {
+        "optionId": 744,
+        "optionText": "htmlFor"
+      }
+    ],
+    "correctOptionId": 744
+  },
+  {
+    "questionId": 75,
+    "questionText": "Which API passes a ref through a component to a child DOM node?",
+    "options": [
+      {
+        "optionId": 751,
+        "optionText": "useForward"
+      },
+      {
+        "optionId": 752,
+        "optionText": "passRef"
+      },
+      {
+        "optionId": 753,
+        "optionText": "forwardRef"
+      },
+      {
+        "optionId": 754,
+        "optionText": "refTo"
+      }
+    ],
+    "correctOptionId": 753
+  },
+  {
+    "questionId": 76,
+    "questionText": "Portals (createPortal) let you:",
+    "options": [
+      {
+        "optionId": 761,
+        "optionText": "Render children into a DOM node outside the parent hierarchy"
+      },
+      {
+        "optionId": 762,
+        "optionText": "Render on the server"
+      },
+      {
+        "optionId": 763,
+        "optionText": "Define routes"
+      },
+      {
+        "optionId": 764,
+        "optionText": "Manage state"
+      }
+    ],
+    "correctOptionId": 761
+  },
+  {
+    "questionId": 77,
+    "questionText": "Error boundaries catch errors thrown:",
+    "options": [
+      {
+        "optionId": 771,
+        "optionText": "In event handlers"
+      },
+      {
+        "optionId": 772,
+        "optionText": "In the error boundary itself"
+      },
+      {
+        "optionId": 773,
+        "optionText": "During rendering in descendant components"
+      },
+      {
+        "optionId": 774,
+        "optionText": "In setTimeout callbacks"
+      }
+    ],
+    "correctOptionId": 773
+  },
+  {
+    "questionId": 78,
+    "questionText": "An error boundary class must define:",
+    "options": [
+      {
+        "optionId": 781,
+        "optionText": "A try/catch in JSX"
+      },
+      {
+        "optionId": 782,
+        "optionText": "A useErrorBoundary hook"
+      },
+      {
+        "optionId": 783,
+        "optionText": "An onError prop"
+      },
+      {
+        "optionId": 784,
+        "optionText": "getDerivedStateFromError or componentDidCatch"
+      }
+    ],
+    "correctOptionId": 784
+  },
+  {
+    "questionId": 79,
+    "questionText": "Lazy loading components in React is done with:",
+    "options": [
+      {
+        "optionId": 791,
+        "optionText": "React.load"
+      },
+      {
+        "optionId": 792,
+        "optionText": "React.lazy and Suspense"
+      },
+      {
+        "optionId": 793,
+        "optionText": "Static import only"
+      },
+      {
+        "optionId": 794,
+        "optionText": "React.defer"
+      }
+    ],
+    "correctOptionId": 792
+  },
+  {
+    "questionId": 80,
+    "questionText": "The fallback prop of Suspense shows:",
+    "options": [
+      {
+        "optionId": 801,
+        "optionText": "The error UI"
+      },
+      {
+        "optionId": 802,
+        "optionText": "UI displayed while the content is loading"
+      },
+      {
+        "optionId": 803,
+        "optionText": "The success UI"
+      },
+      {
+        "optionId": 804,
+        "optionText": "The route"
+      }
+    ],
+    "correctOptionId": 802
+  },
+  {
+    "questionId": 81,
+    "questionText": "The Context API is mainly used to:",
+    "options": [
+      {
+        "optionId": 811,
+        "optionText": "Share data without passing props through every level"
+      },
+      {
+        "optionId": 812,
+        "optionText": "Define routes"
+      },
+      {
+        "optionId": 813,
+        "optionText": "Store data in a database"
+      },
+      {
+        "optionId": 814,
+        "optionText": "Style components"
+      }
+    ],
+    "correctOptionId": 811
+  },
+  {
+    "questionId": 82,
+    "questionText": "Which function creates a context?",
+    "options": [
+      {
+        "optionId": 821,
+        "optionText": "useContext"
+      },
+      {
+        "optionId": 822,
+        "optionText": "newContext"
+      },
+      {
+        "optionId": 823,
+        "optionText": "makeContext"
+      },
+      {
+        "optionId": 824,
+        "optionText": "createContext"
+      }
+    ],
+    "correctOptionId": 824
+  },
+  {
+    "questionId": 83,
+    "questionText": "A Context Provider is used to:",
+    "options": [
+      {
+        "optionId": 831,
+        "optionText": "Read the value"
+      },
+      {
+        "optionId": 832,
+        "optionText": "Supply a value to consuming components"
+      },
+      {
+        "optionId": 833,
+        "optionText": "Create the context"
+      },
+      {
+        "optionId": 834,
+        "optionText": "Memoize the value"
+      }
+    ],
+    "correctOptionId": 832
+  },
+  {
+    "questionId": 84,
+    "questionText": "React Router is a library for:",
+    "options": [
+      {
+        "optionId": 841,
+        "optionText": "Testing"
+      },
+      {
+        "optionId": 842,
+        "optionText": "State management"
+      },
+      {
+        "optionId": 843,
+        "optionText": "Client-side routing"
+      },
+      {
+        "optionId": 844,
+        "optionText": "Bundling"
+      }
+    ],
+    "correctOptionId": 843
+  },
+  {
+    "questionId": 85,
+    "questionText": "Which React Router component creates a navigation link?",
+    "options": [
+      {
+        "optionId": 851,
+        "optionText": "<Href to='/about'>"
+      },
+      {
+        "optionId": 852,
+        "optionText": "<Anchor to='/about'>"
+      },
+      {
+        "optionId": 853,
+        "optionText": "<Link to='/about'>"
+      },
+      {
+        "optionId": 854,
+        "optionText": "<Goto to='/about'>"
+      }
+    ],
+    "correctOptionId": 853
+  },
+  {
+    "questionId": 86,
+    "questionText": "Which React Router v6 hook navigates programmatically?",
+    "options": [
+      {
+        "optionId": 861,
+        "optionText": "useRedirect"
+      },
+      {
+        "optionId": 862,
+        "optionText": "useNavigate"
+      },
+      {
+        "optionId": 863,
+        "optionText": "useHistory"
+      },
+      {
+        "optionId": 864,
+        "optionText": "useGo"
+      }
+    ],
+    "correctOptionId": 862
+  },
+  {
+    "questionId": 87,
+    "questionText": "Which React Router hook reads URL parameters?",
+    "options": [
+      {
+        "optionId": 871,
+        "optionText": "useSearchOnly"
+      },
+      {
+        "optionId": 872,
+        "optionText": "useRoute"
+      },
+      {
+        "optionId": 873,
+        "optionText": "useParams"
+      },
+      {
+        "optionId": 874,
+        "optionText": "useQuery"
+      }
+    ],
+    "correctOptionId": 873
+  },
+  {
+    "questionId": 88,
+    "questionText": "A core principle of Redux is:",
+    "options": [
+      {
+        "optionId": 881,
+        "optionText": "Two-way data binding"
+      },
+      {
+        "optionId": 882,
+        "optionText": "Multiple mutable stores"
+      },
+      {
+        "optionId": 883,
+        "optionText": "Component-level state only"
+      },
+      {
+        "optionId": 884,
+        "optionText": "A single source of truth (one store)"
+      }
+    ],
+    "correctOptionId": 884
+  },
+  {
+    "questionId": 89,
+    "questionText": "A Redux reducer is:",
+    "options": [
+      {
+        "optionId": 891,
+        "optionText": "A pure function (state, action) => newState"
+      },
+      {
+        "optionId": 892,
+        "optionText": "A React component"
+      },
+      {
+        "optionId": 893,
+        "optionText": "A class"
+      },
+      {
+        "optionId": 894,
+        "optionText": "An async function"
+      }
+    ],
+    "correctOptionId": 891
+  },
+  {
+    "questionId": 90,
+    "questionText": "Redux Toolkit is:",
+    "options": [
+      {
+        "optionId": 901,
+        "optionText": "A routing library"
+      },
+      {
+        "optionId": 902,
+        "optionText": "A bundler"
+      },
+      {
+        "optionId": 903,
+        "optionText": "The officially recommended toolset for writing Redux logic"
+      },
+      {
+        "optionId": 904,
+        "optionText": "A testing library"
+      }
+    ],
+    "correctOptionId": 903
+  },
+  {
+    "questionId": 91,
+    "questionText": "Which library is commonly used for testing React components?",
+    "options": [
+      {
+        "optionId": 911,
+        "optionText": "Mongoose"
+      },
+      {
+        "optionId": 912,
+        "optionText": "Sequelize"
+      },
+      {
+        "optionId": 913,
+        "optionText": "Express"
+      },
+      {
+        "optionId": 914,
+        "optionText": "React Testing Library"
+      }
+    ],
+    "correctOptionId": 914
+  },
+  {
+    "questionId": 92,
+    "questionText": "React's reconciliation relies on:",
+    "options": [
+      {
+        "optionId": 921,
+        "optionText": "Hashing"
+      },
+      {
+        "optionId": 922,
+        "optionText": "A diffing algorithm comparing virtual DOM trees"
+      },
+      {
+        "optionId": 923,
+        "optionText": "Encryption"
+      },
+      {
+        "optionId": 924,
+        "optionText": "Sorting algorithms"
+      }
+    ],
+    "correctOptionId": 922
+  },
+  {
+    "questionId": 93,
+    "questionText": "Which framework provides server-side rendering for React?",
+    "options": [
+      {
+        "optionId": 931,
+        "optionText": "Lodash"
+      },
+      {
+        "optionId": 932,
+        "optionText": "Axios"
+      },
+      {
+        "optionId": 933,
+        "optionText": "Next.js"
+      },
+      {
+        "optionId": 934,
+        "optionText": "Mongoose"
+      }
+    ],
+    "correctOptionId": 933
+  },
+  {
+    "questionId": 94,
+    "questionText": "Hydration in React means:",
+    "options": [
+      {
+        "optionId": 941,
+        "optionText": "Bundling code"
+      },
+      {
+        "optionId": 942,
+        "optionText": "Attaching event handlers to server-rendered HTML"
+      },
+      {
+        "optionId": 943,
+        "optionText": "Minifying CSS"
+      },
+      {
+        "optionId": 944,
+        "optionText": "Compiling JSX"
+      }
+    ],
+    "correctOptionId": 942
+  },
+  {
+    "questionId": 95,
+    "questionText": "React.lazy requires which kind of import?",
+    "options": [
+      {
+        "optionId": 951,
+        "optionText": "Dynamic import()"
+      },
+      {
+        "optionId": 952,
+        "optionText": "Static import only"
+      },
+      {
+        "optionId": 953,
+        "optionText": "require() only"
+      },
+      {
+        "optionId": 954,
+        "optionText": "fetch()"
+      }
+    ],
+    "correctOptionId": 951
+  },
+  {
+    "questionId": 96,
+    "questionText": "React Native is used for:",
+    "options": [
+      {
+        "optionId": 961,
+        "optionText": "Managing databases"
+      },
+      {
+        "optionId": 962,
+        "optionText": "Desktop-only apps"
+      },
+      {
+        "optionId": 963,
+        "optionText": "Building native mobile apps using React"
+      },
+      {
+        "optionId": 964,
+        "optionText": "Building web servers"
+      }
+    ],
+    "correctOptionId": 963
+  },
+  {
+    "questionId": 97,
+    "questionText": "Which is used to avoid unnecessary re-renders of a function component?",
+    "options": [
+      {
+        "optionId": 971,
+        "optionText": "React.memo"
+      },
+      {
+        "optionId": 972,
+        "optionText": "React.skip"
+      },
+      {
+        "optionId": 973,
+        "optionText": "React.pure"
+      },
+      {
+        "optionId": 974,
+        "optionText": "React.hold"
+      }
+    ],
+    "correctOptionId": 971
+  },
+  {
+    "questionId": 98,
+    "questionText": "Splitting the bundle into smaller chunks loaded on demand is called:",
+    "options": [
+      {
+        "optionId": 981,
+        "optionText": "Global scoping"
+      },
+      {
+        "optionId": 982,
+        "optionText": "Code splitting"
+      },
+      {
+        "optionId": 983,
+        "optionText": "Inline styling"
+      },
+      {
+        "optionId": 984,
+        "optionText": "Double rendering"
+      }
+    ],
+    "correctOptionId": 982
+  },
+  {
+    "questionId": 99,
+    "questionText": "What does {0 && <A />} render in JSX?",
+    "options": [
+      {
+        "optionId": 991,
+        "optionText": "The A component"
+      },
+      {
+        "optionId": 992,
+        "optionText": "An error"
+      },
+      {
+        "optionId": 993,
+        "optionText": "Nothing"
+      },
+      {
+        "optionId": 994,
+        "optionText": "0"
+      }
+    ],
+    "correctOptionId": 994
+  },
+  {
+    "questionId": 100,
+    "questionText": "Which statement about key values is correct?",
+    "options": [
+      {
+        "optionId": 1001,
+        "optionText": "Use the array index always"
+      },
+      {
+        "optionId": 1002,
+        "optionText": "They should change every render"
+      },
+      {
+        "optionId": 1003,
+        "optionText": "They must be globally unique"
+      },
+      {
+        "optionId": 1004,
+        "optionText": "They should be stable and unique among siblings"
+      }
+    ],
+    "correctOptionId": 1004
+  }
+]

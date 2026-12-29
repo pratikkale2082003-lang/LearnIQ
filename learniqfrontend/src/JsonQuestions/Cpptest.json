@@ -1,0 +1,2762 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "Who developed the C++ programming language?",
+    "options": [
+      {
+        "optionId": 11,
+        "optionText": "Guido van Rossum"
+      },
+      {
+        "optionId": 12,
+        "optionText": "Dennis Ritchie"
+      },
+      {
+        "optionId": 13,
+        "optionText": "Bjarne Stroustrup"
+      },
+      {
+        "optionId": 14,
+        "optionText": "James Gosling"
+      }
+    ],
+    "correctOptionId": 13
+  },
+  {
+    "questionId": 2,
+    "questionText": "Which header file is required for cout?",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "<stdio.h>"
+      },
+      {
+        "optionId": 22,
+        "optionText": "<conio.h>"
+      },
+      {
+        "optionId": 23,
+        "optionText": "<string>"
+      },
+      {
+        "optionId": 24,
+        "optionText": "<iostream>"
+      }
+    ],
+    "correctOptionId": 24
+  },
+  {
+    "questionId": 3,
+    "questionText": "What is the standard file extension of a C++ source file?",
+    "options": [
+      {
+        "optionId": 31,
+        "optionText": ".c"
+      },
+      {
+        "optionId": 32,
+        "optionText": ".cpp"
+      },
+      {
+        "optionId": 33,
+        "optionText": ".cs"
+      },
+      {
+        "optionId": 34,
+        "optionText": ".java"
+      }
+    ],
+    "correctOptionId": 32
+  },
+  {
+    "questionId": 4,
+    "questionText": "Which operator is the scope resolution operator?",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": ":"
+      },
+      {
+        "optionId": 42,
+        "optionText": "."
+      },
+      {
+        "optionId": 43,
+        "optionText": "::"
+      },
+      {
+        "optionId": 44,
+        "optionText": "->"
+      }
+    ],
+    "correctOptionId": 43
+  },
+  {
+    "questionId": 5,
+    "questionText": "Which of the following is NOT a C++ keyword?",
+    "options": [
+      {
+        "optionId": 51,
+        "optionText": "virtual"
+      },
+      {
+        "optionId": 52,
+        "optionText": "function"
+      },
+      {
+        "optionId": 53,
+        "optionText": "class"
+      },
+      {
+        "optionId": 54,
+        "optionText": "template"
+      }
+    ],
+    "correctOptionId": 52
+  },
+  {
+    "questionId": 6,
+    "questionText": "On most modern compilers, the size of int is typically:",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "2 bytes"
+      },
+      {
+        "optionId": 62,
+        "optionText": "16 bytes"
+      },
+      {
+        "optionId": 63,
+        "optionText": "4 bytes"
+      },
+      {
+        "optionId": 64,
+        "optionText": "1 byte"
+      }
+    ],
+    "correctOptionId": 63
+  },
+  {
+    "questionId": 7,
+    "questionText": "What is the return type of main() in standard C++?",
+    "options": [
+      {
+        "optionId": 71,
+        "optionText": "void"
+      },
+      {
+        "optionId": 72,
+        "optionText": "char"
+      },
+      {
+        "optionId": 73,
+        "optionText": "float"
+      },
+      {
+        "optionId": 74,
+        "optionText": "int"
+      }
+    ],
+    "correctOptionId": 74
+  },
+  {
+    "questionId": 8,
+    "questionText": "Which operator is used with cout to output data?",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "::"
+      },
+      {
+        "optionId": 82,
+        "optionText": "<<"
+      },
+      {
+        "optionId": 83,
+        "optionText": "->"
+      },
+      {
+        "optionId": 84,
+        "optionText": ">>"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 9,
+    "questionText": "Which is the correct way to declare a constant integer?",
+    "options": [
+      {
+        "optionId": 91,
+        "optionText": "constant int x = 5;"
+      },
+      {
+        "optionId": 92,
+        "optionText": "int const = x 5;"
+      },
+      {
+        "optionId": 93,
+        "optionText": "const int x = 5;"
+      },
+      {
+        "optionId": 94,
+        "optionText": "final int x = 5;"
+      }
+    ],
+    "correctOptionId": 93
+  },
+  {
+    "questionId": 10,
+    "questionText": "What is the output of cout << 5/2;?",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "2.5"
+      },
+      {
+        "optionId": 102,
+        "optionText": "2.0"
+      },
+      {
+        "optionId": 103,
+        "optionText": "3"
+      },
+      {
+        "optionId": 104,
+        "optionText": "2"
+      }
+    ],
+    "correctOptionId": 104
+  },
+  {
+    "questionId": 11,
+    "questionText": "What is the output of cout << 5%3;?",
+    "options": [
+      {
+        "optionId": 111,
+        "optionText": "3"
+      },
+      {
+        "optionId": 112,
+        "optionText": "2"
+      },
+      {
+        "optionId": 113,
+        "optionText": "0"
+      },
+      {
+        "optionId": 114,
+        "optionText": "1"
+      }
+    ],
+    "correctOptionId": 112
+  },
+  {
+    "questionId": 12,
+    "questionText": "Which is the correct single-line comment in C++?",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "-- comment"
+      },
+      {
+        "optionId": 122,
+        "optionText": "# comment"
+      },
+      {
+        "optionId": 123,
+        "optionText": "<!-- comment -->"
+      },
+      {
+        "optionId": 124,
+        "optionText": "// comment"
+      }
+    ],
+    "correctOptionId": 124
+  },
+  {
+    "questionId": 13,
+    "questionText": "Which data type stores true or false?",
+    "options": [
+      {
+        "optionId": 131,
+        "optionText": "byte"
+      },
+      {
+        "optionId": 132,
+        "optionText": "char"
+      },
+      {
+        "optionId": 133,
+        "optionText": "bool"
+      },
+      {
+        "optionId": 134,
+        "optionText": "int"
+      }
+    ],
+    "correctOptionId": 133
+  },
+  {
+    "questionId": 14,
+    "questionText": "What is the output of int a=5; cout << a++;?",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "6"
+      },
+      {
+        "optionId": 142,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 143,
+        "optionText": "5"
+      },
+      {
+        "optionId": 144,
+        "optionText": "4"
+      }
+    ],
+    "correctOptionId": 143
+  },
+  {
+    "questionId": 15,
+    "questionText": "What is the output of int a=5; cout << ++a;?",
+    "options": [
+      {
+        "optionId": 151,
+        "optionText": "5"
+      },
+      {
+        "optionId": 152,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 153,
+        "optionText": "4"
+      },
+      {
+        "optionId": 154,
+        "optionText": "6"
+      }
+    ],
+    "correctOptionId": 154
+  },
+  {
+    "questionId": 16,
+    "questionText": "Which operator has the highest precedence?",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": ":: (scope resolution)"
+      },
+      {
+        "optionId": 162,
+        "optionText": "+"
+      },
+      {
+        "optionId": 163,
+        "optionText": "*"
+      },
+      {
+        "optionId": 164,
+        "optionText": "="
+      }
+    ],
+    "correctOptionId": 161
+  },
+  {
+    "questionId": 17,
+    "questionText": "Which loop always executes its body at least once?",
+    "options": [
+      {
+        "optionId": 171,
+        "optionText": "do-while"
+      },
+      {
+        "optionId": 172,
+        "optionText": "foreach"
+      },
+      {
+        "optionId": 173,
+        "optionText": "for"
+      },
+      {
+        "optionId": 174,
+        "optionText": "while"
+      }
+    ],
+    "correctOptionId": 171
+  },
+  {
+    "questionId": 18,
+    "questionText": "Which keyword is used to exit a loop immediately?",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": "stop"
+      },
+      {
+        "optionId": 182,
+        "optionText": "break"
+      },
+      {
+        "optionId": 183,
+        "optionText": "continue"
+      },
+      {
+        "optionId": 184,
+        "optionText": "exit"
+      }
+    ],
+    "correctOptionId": 182
+  },
+  {
+    "questionId": 19,
+    "questionText": "The size of char in C++ is always:",
+    "options": [
+      {
+        "optionId": 191,
+        "optionText": "8 bytes"
+      },
+      {
+        "optionId": 192,
+        "optionText": "1 byte"
+      },
+      {
+        "optionId": 193,
+        "optionText": "4 bytes"
+      },
+      {
+        "optionId": 194,
+        "optionText": "2 bytes"
+      }
+    ],
+    "correctOptionId": 192
+  },
+  {
+    "questionId": 20,
+    "questionText": "Which of the following is a valid variable name?",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "int"
+      },
+      {
+        "optionId": 202,
+        "optionText": "2var"
+      },
+      {
+        "optionId": 203,
+        "optionText": "my-var"
+      },
+      {
+        "optionId": 204,
+        "optionText": "_var"
+      }
+    ],
+    "correctOptionId": 204
+  },
+  {
+    "questionId": 21,
+    "questionText": "Which of the following is NOT a concept of OOP?",
+    "options": [
+      {
+        "optionId": 211,
+        "optionText": "Compilation"
+      },
+      {
+        "optionId": 212,
+        "optionText": "Inheritance"
+      },
+      {
+        "optionId": 213,
+        "optionText": "Encapsulation"
+      },
+      {
+        "optionId": 214,
+        "optionText": "Polymorphism"
+      }
+    ],
+    "correctOptionId": 211
+  },
+  {
+    "questionId": 22,
+    "questionText": "What is the default access specifier for members of a class?",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "public"
+      },
+      {
+        "optionId": 222,
+        "optionText": "private"
+      },
+      {
+        "optionId": 223,
+        "optionText": "There is no default"
+      },
+      {
+        "optionId": 224,
+        "optionText": "protected"
+      }
+    ],
+    "correctOptionId": 222
+  },
+  {
+    "questionId": 23,
+    "questionText": "What is the default access specifier for members of a struct?",
+    "options": [
+      {
+        "optionId": 231,
+        "optionText": "internal"
+      },
+      {
+        "optionId": 232,
+        "optionText": "private"
+      },
+      {
+        "optionId": 233,
+        "optionText": "protected"
+      },
+      {
+        "optionId": 234,
+        "optionText": "public"
+      }
+    ],
+    "correctOptionId": 234
+  },
+  {
+    "questionId": 24,
+    "questionText": "The name of a constructor is:",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "Same as main"
+      },
+      {
+        "optionId": 242,
+        "optionText": "Same as the class name"
+      },
+      {
+        "optionId": 243,
+        "optionText": "Class name prefixed with ~"
+      },
+      {
+        "optionId": 244,
+        "optionText": "Always init"
+      }
+    ],
+    "correctOptionId": 242
+  },
+  {
+    "questionId": 25,
+    "questionText": "What is the return type of a constructor?",
+    "options": [
+      {
+        "optionId": 251,
+        "optionText": "void"
+      },
+      {
+        "optionId": 252,
+        "optionText": "It has no return type"
+      },
+      {
+        "optionId": 253,
+        "optionText": "int"
+      },
+      {
+        "optionId": 254,
+        "optionText": "The class type"
+      }
+    ],
+    "correctOptionId": 252
+  },
+  {
+    "questionId": 26,
+    "questionText": "Which symbol is used to declare a destructor?",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "&"
+      },
+      {
+        "optionId": 262,
+        "optionText": "!"
+      },
+      {
+        "optionId": 263,
+        "optionText": "#"
+      },
+      {
+        "optionId": 264,
+        "optionText": "~"
+      }
+    ],
+    "correctOptionId": 264
+  },
+  {
+    "questionId": 27,
+    "questionText": "Can constructors be overloaded in C++?",
+    "options": [
+      {
+        "optionId": 271,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 272,
+        "optionText": "No"
+      },
+      {
+        "optionId": 273,
+        "optionText": "Only if virtual"
+      },
+      {
+        "optionId": 274,
+        "optionText": "Only in derived classes"
+      }
+    ],
+    "correctOptionId": 271
+  },
+  {
+    "questionId": 28,
+    "questionText": "Can destructors be overloaded in C++?",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "No"
+      },
+      {
+        "optionId": 282,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 283,
+        "optionText": "Only in derived classes"
+      },
+      {
+        "optionId": 284,
+        "optionText": "Only if they are virtual"
+      }
+    ],
+    "correctOptionId": 281
+  },
+  {
+    "questionId": 29,
+    "questionText": "Which is the correct syntax for class B publicly inheriting from class A?",
+    "options": [
+      {
+        "optionId": 291,
+        "optionText": "class B inherits A"
+      },
+      {
+        "optionId": 292,
+        "optionText": "class B extends A"
+      },
+      {
+        "optionId": 293,
+        "optionText": "class B -> A"
+      },
+      {
+        "optionId": 294,
+        "optionText": "class B : public A"
+      }
+    ],
+    "correctOptionId": 294
+  },
+  {
+    "questionId": 30,
+    "questionText": "Does C++ support multiple inheritance?",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "No"
+      },
+      {
+        "optionId": 302,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 303,
+        "optionText": "Only through interfaces"
+      },
+      {
+        "optionId": 304,
+        "optionText": "Only for structs"
+      }
+    ],
+    "correctOptionId": 302
+  },
+  {
+    "questionId": 31,
+    "questionText": "Which keyword is used to achieve runtime polymorphism?",
+    "options": [
+      {
+        "optionId": 311,
+        "optionText": "friend"
+      },
+      {
+        "optionId": 312,
+        "optionText": "static"
+      },
+      {
+        "optionId": 313,
+        "optionText": "inline"
+      },
+      {
+        "optionId": 314,
+        "optionText": "virtual"
+      }
+    ],
+    "correctOptionId": 314
+  },
+  {
+    "questionId": 32,
+    "questionText": "Which is the correct syntax of a pure virtual function?",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "virtual void f() = 0;"
+      },
+      {
+        "optionId": 322,
+        "optionText": "virtual void f() = null;"
+      },
+      {
+        "optionId": 323,
+        "optionText": "virtual void f() {}"
+      },
+      {
+        "optionId": 324,
+        "optionText": "void f() = virtual;"
+      }
+    ],
+    "correctOptionId": 321
+  },
+  {
+    "questionId": 33,
+    "questionText": "A class containing at least one pure virtual function is called:",
+    "options": [
+      {
+        "optionId": 331,
+        "optionText": "A final class"
+      },
+      {
+        "optionId": 332,
+        "optionText": "A concrete class"
+      },
+      {
+        "optionId": 333,
+        "optionText": "An abstract class"
+      },
+      {
+        "optionId": 334,
+        "optionText": "A static class"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 34,
+    "questionText": "Can an abstract class be instantiated directly?",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 342,
+        "optionText": "Only inside main"
+      },
+      {
+        "optionId": 343,
+        "optionText": "No"
+      },
+      {
+        "optionId": 344,
+        "optionText": "Only with new"
+      }
+    ],
+    "correctOptionId": 343
+  },
+  {
+    "questionId": 35,
+    "questionText": "Defining multiple functions with the same name but different parameters is called:",
+    "options": [
+      {
+        "optionId": 351,
+        "optionText": "Function overriding"
+      },
+      {
+        "optionId": 352,
+        "optionText": "Function hiding"
+      },
+      {
+        "optionId": 353,
+        "optionText": "Function overloading"
+      },
+      {
+        "optionId": 354,
+        "optionText": "Function chaining"
+      }
+    ],
+    "correctOptionId": 353
+  },
+  {
+    "questionId": 36,
+    "questionText": "Which of the following operators CANNOT be overloaded?",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "+"
+      },
+      {
+        "optionId": 362,
+        "optionText": "()"
+      },
+      {
+        "optionId": 363,
+        "optionText": "::"
+      },
+      {
+        "optionId": 364,
+        "optionText": "[]"
+      }
+    ],
+    "correctOptionId": 363
+  },
+  {
+    "questionId": 37,
+    "questionText": "A friend function can:",
+    "options": [
+      {
+        "optionId": 371,
+        "optionText": "Access private and protected members of the class"
+      },
+      {
+        "optionId": 372,
+        "optionText": "Not access any members"
+      },
+      {
+        "optionId": 373,
+        "optionText": "Be called only by the class"
+      },
+      {
+        "optionId": 374,
+        "optionText": "Access only public members"
+      }
+    ],
+    "correctOptionId": 371
+  },
+  {
+    "questionId": 38,
+    "questionText": "The this pointer is:",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "A pointer to the next object"
+      },
+      {
+        "optionId": 382,
+        "optionText": "A pointer to the base class"
+      },
+      {
+        "optionId": 383,
+        "optionText": "A null pointer"
+      },
+      {
+        "optionId": 384,
+        "optionText": "A pointer to the current object"
+      }
+    ],
+    "correctOptionId": 384
+  },
+  {
+    "questionId": 39,
+    "questionText": "A static data member of a class is:",
+    "options": [
+      {
+        "optionId": 391,
+        "optionText": "Shared by all objects of the class"
+      },
+      {
+        "optionId": 392,
+        "optionText": "Created separately for every object"
+      },
+      {
+        "optionId": 393,
+        "optionText": "Constant by default"
+      },
+      {
+        "optionId": 394,
+        "optionText": "Accessible only inside constructors"
+      }
+    ],
+    "correctOptionId": 391
+  },
+  {
+    "questionId": 40,
+    "questionText": "Which is the correct signature of a copy constructor?",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "ClassName(const ClassName&)"
+      },
+      {
+        "optionId": 402,
+        "optionText": "ClassName(ClassName*)"
+      },
+      {
+        "optionId": 403,
+        "optionText": "~ClassName(const ClassName&)"
+      },
+      {
+        "optionId": 404,
+        "optionText": "ClassName(ClassName)"
+      }
+    ],
+    "correctOptionId": 401
+  },
+  {
+    "questionId": 41,
+    "questionText": "Which member function is called automatically when an object goes out of scope?",
+    "options": [
+      {
+        "optionId": 411,
+        "optionText": "Destructor"
+      },
+      {
+        "optionId": 412,
+        "optionText": "Copy constructor"
+      },
+      {
+        "optionId": 413,
+        "optionText": "Constructor"
+      },
+      {
+        "optionId": 414,
+        "optionText": "Assignment operator"
+      }
+    ],
+    "correctOptionId": 411
+  },
+  {
+    "questionId": 42,
+    "questionText": "A virtual destructor is needed when:",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "The class is a struct"
+      },
+      {
+        "optionId": 422,
+        "optionText": "The class has no constructor"
+      },
+      {
+        "optionId": 423,
+        "optionText": "Deleting a derived object through a base class pointer"
+      },
+      {
+        "optionId": 424,
+        "optionText": "The class has static members"
+      }
+    ],
+    "correctOptionId": 423
+  },
+  {
+    "questionId": 43,
+    "questionText": "Encapsulation means:",
+    "options": [
+      {
+        "optionId": 431,
+        "optionText": "Overloading operators"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Inheriting from multiple classes"
+      },
+      {
+        "optionId": 433,
+        "optionText": "Bundling data and functions together and restricting direct access"
+      },
+      {
+        "optionId": 434,
+        "optionText": "Creating multiple objects"
+      }
+    ],
+    "correctOptionId": 433
+  },
+  {
+    "questionId": 44,
+    "questionText": "Which of the following is compile-time polymorphism?",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "Abstract classes"
+      },
+      {
+        "optionId": 442,
+        "optionText": "Inheritance"
+      },
+      {
+        "optionId": 443,
+        "optionText": "Function overloading"
+      },
+      {
+        "optionId": 444,
+        "optionText": "Virtual functions"
+      }
+    ],
+    "correctOptionId": 443
+  },
+  {
+    "questionId": 45,
+    "questionText": "Which C++11 keyword prevents a virtual function from being overridden further?",
+    "options": [
+      {
+        "optionId": 451,
+        "optionText": "final"
+      },
+      {
+        "optionId": 452,
+        "optionText": "static"
+      },
+      {
+        "optionId": 453,
+        "optionText": "override"
+      },
+      {
+        "optionId": 454,
+        "optionText": "const"
+      }
+    ],
+    "correctOptionId": 451
+  },
+  {
+    "questionId": 46,
+    "questionText": "What is the purpose of the override keyword (C++11)?",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "To overload a function"
+      },
+      {
+        "optionId": 462,
+        "optionText": "To make a function virtual"
+      },
+      {
+        "optionId": 463,
+        "optionText": "To make a function constant"
+      },
+      {
+        "optionId": 464,
+        "optionText": "To explicitly mark a function as overriding a base virtual function"
+      }
+    ],
+    "correctOptionId": 464
+  },
+  {
+    "questionId": 47,
+    "questionText": "Object slicing occurs when:",
+    "options": [
+      {
+        "optionId": 471,
+        "optionText": "A derived class object is assigned to a base class object by value"
+      },
+      {
+        "optionId": 472,
+        "optionText": "A pointer is deleted twice"
+      },
+      {
+        "optionId": 473,
+        "optionText": "A class has no constructor"
+      },
+      {
+        "optionId": 474,
+        "optionText": "An array goes out of bounds"
+      }
+    ],
+    "correctOptionId": 471
+  },
+  {
+    "questionId": 48,
+    "questionText": "A constructor initializer list is used to:",
+    "options": [
+      {
+        "optionId": 481,
+        "optionText": "Overload the constructor"
+      },
+      {
+        "optionId": 482,
+        "optionText": "Initialize members before the constructor body runs"
+      },
+      {
+        "optionId": 483,
+        "optionText": "Declare static members"
+      },
+      {
+        "optionId": 484,
+        "optionText": "Delete members after construction"
+      }
+    ],
+    "correctOptionId": 482
+  },
+  {
+    "questionId": 49,
+    "questionText": "A const member function:",
+    "options": [
+      {
+        "optionId": 491,
+        "optionText": "Cannot modify non-mutable data members of the object"
+      },
+      {
+        "optionId": 492,
+        "optionText": "Cannot be called on any object"
+      },
+      {
+        "optionId": 493,
+        "optionText": "Must return a constant"
+      },
+      {
+        "optionId": 494,
+        "optionText": "Can only be called by static functions"
+      }
+    ],
+    "correctOptionId": 491
+  },
+  {
+    "questionId": 50,
+    "questionText": "The mutable keyword allows a member to:",
+    "options": [
+      {
+        "optionId": 501,
+        "optionText": "Be modified even inside a const member function"
+      },
+      {
+        "optionId": 502,
+        "optionText": "Be initialized only once"
+      },
+      {
+        "optionId": 503,
+        "optionText": "Be shared among all objects"
+      },
+      {
+        "optionId": 504,
+        "optionText": "Be accessed outside the class"
+      }
+    ],
+    "correctOptionId": 501
+  },
+  {
+    "questionId": 51,
+    "questionText": "Which operator allocates memory dynamically in C++?",
+    "options": [
+      {
+        "optionId": 511,
+        "optionText": "create"
+      },
+      {
+        "optionId": 512,
+        "optionText": "alloc"
+      },
+      {
+        "optionId": 513,
+        "optionText": "malloc"
+      },
+      {
+        "optionId": 514,
+        "optionText": "new"
+      }
+    ],
+    "correctOptionId": 514
+  },
+  {
+    "questionId": 52,
+    "questionText": "delete[] is used to free:",
+    "options": [
+      {
+        "optionId": 521,
+        "optionText": "Memory allocated with new for one object"
+      },
+      {
+        "optionId": 522,
+        "optionText": "Stack memory"
+      },
+      {
+        "optionId": 523,
+        "optionText": "Static variables"
+      },
+      {
+        "optionId": 524,
+        "optionText": "Memory allocated with new[]"
+      }
+    ],
+    "correctOptionId": 524
+  },
+  {
+    "questionId": 53,
+    "questionText": "Which operator returns the address of a variable?",
+    "options": [
+      {
+        "optionId": 531,
+        "optionText": "->"
+      },
+      {
+        "optionId": 532,
+        "optionText": "&"
+      },
+      {
+        "optionId": 533,
+        "optionText": "::"
+      },
+      {
+        "optionId": 534,
+        "optionText": "*"
+      }
+    ],
+    "correctOptionId": 532
+  },
+  {
+    "questionId": 54,
+    "questionText": "Which operator is used to dereference a pointer?",
+    "options": [
+      {
+        "optionId": 541,
+        "optionText": "::"
+      },
+      {
+        "optionId": 542,
+        "optionText": "#"
+      },
+      {
+        "optionId": 543,
+        "optionText": "&"
+      },
+      {
+        "optionId": 544,
+        "optionText": "*"
+      }
+    ],
+    "correctOptionId": 544
+  },
+  {
+    "questionId": 55,
+    "questionText": "What is the output of int a=10; int *p=&a; cout << *p;?",
+    "options": [
+      {
+        "optionId": 551,
+        "optionText": "The address of a"
+      },
+      {
+        "optionId": 552,
+        "optionText": "0"
+      },
+      {
+        "optionId": 553,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 554,
+        "optionText": "10"
+      }
+    ],
+    "correctOptionId": 554
+  },
+  {
+    "questionId": 56,
+    "questionText": "Which keyword (C++11) represents a null pointer?",
+    "options": [
+      {
+        "optionId": 561,
+        "optionText": "NIL"
+      },
+      {
+        "optionId": 562,
+        "optionText": "void"
+      },
+      {
+        "optionId": 563,
+        "optionText": "null"
+      },
+      {
+        "optionId": 564,
+        "optionText": "nullptr"
+      }
+    ],
+    "correctOptionId": 564
+  },
+  {
+    "questionId": 57,
+    "questionText": "Which is the correct way to declare a reference to int a?",
+    "options": [
+      {
+        "optionId": 571,
+        "optionText": "int r& = a;"
+      },
+      {
+        "optionId": 572,
+        "optionText": "int *r = a;"
+      },
+      {
+        "optionId": 573,
+        "optionText": "ref int r = a;"
+      },
+      {
+        "optionId": 574,
+        "optionText": "int &r = a;"
+      }
+    ],
+    "correctOptionId": 574
+  },
+  {
+    "questionId": 58,
+    "questionText": "Can a reference be reassigned to refer to a different variable?",
+    "options": [
+      {
+        "optionId": 581,
+        "optionText": "No"
+      },
+      {
+        "optionId": 582,
+        "optionText": "Only inside a function"
+      },
+      {
+        "optionId": 583,
+        "optionText": "Only if it is const"
+      },
+      {
+        "optionId": 584,
+        "optionText": "Yes"
+      }
+    ],
+    "correctOptionId": 581
+  },
+  {
+    "questionId": 59,
+    "questionText": "What is sizeof(int*) on a typical 64-bit system?",
+    "options": [
+      {
+        "optionId": 591,
+        "optionText": "8 bytes"
+      },
+      {
+        "optionId": 592,
+        "optionText": "2 bytes"
+      },
+      {
+        "optionId": 593,
+        "optionText": "16 bytes"
+      },
+      {
+        "optionId": 594,
+        "optionText": "4 bytes"
+      }
+    ],
+    "correctOptionId": 591
+  },
+  {
+    "questionId": 60,
+    "questionText": "A memory leak occurs when:",
+    "options": [
+      {
+        "optionId": 601,
+        "optionText": "Memory is freed twice"
+      },
+      {
+        "optionId": 602,
+        "optionText": "A variable is uninitialized"
+      },
+      {
+        "optionId": 603,
+        "optionText": "Dynamically allocated memory is never freed"
+      },
+      {
+        "optionId": 604,
+        "optionText": "A pointer is declared"
+      }
+    ],
+    "correctOptionId": 603
+  },
+  {
+    "questionId": 61,
+    "questionText": "Which smart pointer represents exclusive ownership?",
+    "options": [
+      {
+        "optionId": 611,
+        "optionText": "std::unique_ptr"
+      },
+      {
+        "optionId": 612,
+        "optionText": "std::weak_ptr"
+      },
+      {
+        "optionId": 613,
+        "optionText": "std::shared_ptr"
+      },
+      {
+        "optionId": 614,
+        "optionText": "std::auto_ptr (modern C++)"
+      }
+    ],
+    "correctOptionId": 611
+  },
+  {
+    "questionId": 62,
+    "questionText": "std::shared_ptr manages the object lifetime using:",
+    "options": [
+      {
+        "optionId": 621,
+        "optionText": "Manual deletion"
+      },
+      {
+        "optionId": 622,
+        "optionText": "Reference counting"
+      },
+      {
+        "optionId": 623,
+        "optionText": "Garbage collection"
+      },
+      {
+        "optionId": 624,
+        "optionText": "Stack unwinding only"
+      }
+    ],
+    "correctOptionId": 622
+  },
+  {
+    "questionId": 63,
+    "questionText": "The main purpose of std::weak_ptr is to:",
+    "options": [
+      {
+        "optionId": 631,
+        "optionText": "Increase the reference count"
+      },
+      {
+        "optionId": 632,
+        "optionText": "Delete the object automatically"
+      },
+      {
+        "optionId": 633,
+        "optionText": "Observe a shared object without owning it, breaking cyclic references"
+      },
+      {
+        "optionId": 634,
+        "optionText": "Own the object exclusively"
+      }
+    ],
+    "correctOptionId": 633
+  },
+  {
+    "questionId": 64,
+    "questionText": "Smart pointers are defined in which header?",
+    "options": [
+      {
+        "optionId": 641,
+        "optionText": "<new>"
+      },
+      {
+        "optionId": 642,
+        "optionText": "<memory>"
+      },
+      {
+        "optionId": 643,
+        "optionText": "<pointer>"
+      },
+      {
+        "optionId": 644,
+        "optionText": "<smart>"
+      }
+    ],
+    "correctOptionId": 642
+  },
+  {
+    "questionId": 65,
+    "questionText": "In C++, the name of an array generally behaves as:",
+    "options": [
+      {
+        "optionId": 651,
+        "optionText": "A reference to the whole array"
+      },
+      {
+        "optionId": 652,
+        "optionText": "A pointer to its last element"
+      },
+      {
+        "optionId": 653,
+        "optionText": "An integer"
+      },
+      {
+        "optionId": 654,
+        "optionText": "A pointer to its first element"
+      }
+    ],
+    "correctOptionId": 654
+  },
+  {
+    "questionId": 66,
+    "questionText": "For int arr[5];, the valid index range is:",
+    "options": [
+      {
+        "optionId": 661,
+        "optionText": "1 to 4"
+      },
+      {
+        "optionId": 662,
+        "optionText": "0 to 4"
+      },
+      {
+        "optionId": 663,
+        "optionText": "0 to 5"
+      },
+      {
+        "optionId": 664,
+        "optionText": "1 to 5"
+      }
+    ],
+    "correctOptionId": 662
+  },
+  {
+    "questionId": 67,
+    "questionText": "What does int arr[]={1,2,3}; cout << sizeof(arr)/sizeof(arr[0]); print?",
+    "options": [
+      {
+        "optionId": 671,
+        "optionText": "1"
+      },
+      {
+        "optionId": 672,
+        "optionText": "3"
+      },
+      {
+        "optionId": 673,
+        "optionText": "4"
+      },
+      {
+        "optionId": 674,
+        "optionText": "12"
+      }
+    ],
+    "correctOptionId": 672
+  },
+  {
+    "questionId": 68,
+    "questionText": "Which is the correct declaration of a pointer to a function taking int and returning int?",
+    "options": [
+      {
+        "optionId": 681,
+        "optionText": "int (*fp)(int);"
+      },
+      {
+        "optionId": 682,
+        "optionText": "int *fp(int);"
+      },
+      {
+        "optionId": 683,
+        "optionText": "(int)* fp(int);"
+      },
+      {
+        "optionId": 684,
+        "optionText": "int fp*(int);"
+      }
+    ],
+    "correctOptionId": 681
+  },
+  {
+    "questionId": 69,
+    "questionText": "If p is an int*, then p+1 points to:",
+    "options": [
+      {
+        "optionId": 691,
+        "optionText": "The same address"
+      },
+      {
+        "optionId": 692,
+        "optionText": "The next int (address increased by sizeof(int))"
+      },
+      {
+        "optionId": 693,
+        "optionText": "The previous int"
+      },
+      {
+        "optionId": 694,
+        "optionText": "The next byte"
+      }
+    ],
+    "correctOptionId": 692
+  },
+  {
+    "questionId": 70,
+    "questionText": "A dangling pointer is one that:",
+    "options": [
+      {
+        "optionId": 701,
+        "optionText": "Is always null"
+      },
+      {
+        "optionId": 702,
+        "optionText": "Points to memory that has already been freed"
+      },
+      {
+        "optionId": 703,
+        "optionText": "Has been initialized to zero"
+      },
+      {
+        "optionId": 704,
+        "optionText": "Points to a global variable"
+      }
+    ],
+    "correctOptionId": 702
+  },
+  {
+    "questionId": 71,
+    "questionText": "Default arguments in a function must be specified:",
+    "options": [
+      {
+        "optionId": 711,
+        "optionText": "Only for the first parameter"
+      },
+      {
+        "optionId": 712,
+        "optionText": "Anywhere"
+      },
+      {
+        "optionId": 713,
+        "optionText": "From the rightmost parameters"
+      },
+      {
+        "optionId": 714,
+        "optionText": "From the leftmost parameters"
+      }
+    ],
+    "correctOptionId": 713
+  },
+  {
+    "questionId": 72,
+    "questionText": "An inline function:",
+    "options": [
+      {
+        "optionId": 721,
+        "optionText": "Cannot have parameters"
+      },
+      {
+        "optionId": 722,
+        "optionText": "Must be recursive"
+      },
+      {
+        "optionId": 723,
+        "optionText": "Suggests the compiler replace the call with the function body"
+      },
+      {
+        "optionId": 724,
+        "optionText": "Always runs faster"
+      }
+    ],
+    "correctOptionId": 723
+  },
+  {
+    "questionId": 73,
+    "questionText": "Recursion is when a function:",
+    "options": [
+      {
+        "optionId": 731,
+        "optionText": "Calls main"
+      },
+      {
+        "optionId": 732,
+        "optionText": "Calls itself"
+      },
+      {
+        "optionId": 733,
+        "optionText": "Has no return value"
+      },
+      {
+        "optionId": 734,
+        "optionText": "Is declared inline"
+      }
+    ],
+    "correctOptionId": 732
+  },
+  {
+    "questionId": 74,
+    "questionText": "Which is the correct syntax for pass-by-reference?",
+    "options": [
+      {
+        "optionId": 741,
+        "optionText": "void f(int @x)"
+      },
+      {
+        "optionId": 742,
+        "optionText": "void f(ref int x)"
+      },
+      {
+        "optionId": 743,
+        "optionText": "void f(int x&)"
+      },
+      {
+        "optionId": 744,
+        "optionText": "void f(int &x)"
+      }
+    ],
+    "correctOptionId": 744
+  },
+  {
+    "questionId": 75,
+    "questionText": "Which is the correct declaration of a function template?",
+    "options": [
+      {
+        "optionId": 751,
+        "optionText": "T template f(T a);"
+      },
+      {
+        "optionId": 752,
+        "optionText": "function<T> f(T a);"
+      },
+      {
+        "optionId": 753,
+        "optionText": "template<class T> T f(T a);"
+      },
+      {
+        "optionId": 754,
+        "optionText": "generic<T> f(T a);"
+      }
+    ],
+    "correctOptionId": 753
+  },
+  {
+    "questionId": 76,
+    "questionText": "Which is a valid C++11 lambda expression?",
+    "options": [
+      {
+        "optionId": 761,
+        "optionText": "[](int x){ return x*2; }"
+      },
+      {
+        "optionId": 762,
+        "optionText": "lambda(int x){ return x*2; }"
+      },
+      {
+        "optionId": 763,
+        "optionText": "(int x) => x*2"
+      },
+      {
+        "optionId": 764,
+        "optionText": "def(int x){ return x*2; }"
+      }
+    ],
+    "correctOptionId": 761
+  },
+  {
+    "questionId": 77,
+    "questionText": "The auto keyword (C++11) is used for:",
+    "options": [
+      {
+        "optionId": 771,
+        "optionText": "Automatic memory deletion"
+      },
+      {
+        "optionId": 772,
+        "optionText": "Declaring global variables"
+      },
+      {
+        "optionId": 773,
+        "optionText": "Automatic type deduction"
+      },
+      {
+        "optionId": 774,
+        "optionText": "Auto-incrementing variables"
+      }
+    ],
+    "correctOptionId": 773
+  },
+  {
+    "questionId": 78,
+    "questionText": "A constexpr function/variable can be:",
+    "options": [
+      {
+        "optionId": 781,
+        "optionText": "Modified after initialization"
+      },
+      {
+        "optionId": 782,
+        "optionText": "Evaluated only at runtime"
+      },
+      {
+        "optionId": 783,
+        "optionText": "Used only in classes"
+      },
+      {
+        "optionId": 784,
+        "optionText": "Evaluated at compile time"
+      }
+    ],
+    "correctOptionId": 784
+  },
+  {
+    "questionId": 79,
+    "questionText": "STL stands for:",
+    "options": [
+      {
+        "optionId": 791,
+        "optionText": "Standard Type Language"
+      },
+      {
+        "optionId": 792,
+        "optionText": "Standard Template Library"
+      },
+      {
+        "optionId": 793,
+        "optionText": "Structured Template Logic"
+      },
+      {
+        "optionId": 794,
+        "optionText": "Static Type Library"
+      }
+    ],
+    "correctOptionId": 792
+  },
+  {
+    "questionId": 80,
+    "questionText": "Which STL container is a dynamic array?",
+    "options": [
+      {
+        "optionId": 801,
+        "optionText": "map"
+      },
+      {
+        "optionId": 802,
+        "optionText": "vector"
+      },
+      {
+        "optionId": 803,
+        "optionText": "stack"
+      },
+      {
+        "optionId": 804,
+        "optionText": "set"
+      }
+    ],
+    "correctOptionId": 802
+  },
+  {
+    "questionId": 81,
+    "questionText": "Which container stores key-value pairs sorted by key?",
+    "options": [
+      {
+        "optionId": 811,
+        "optionText": "map"
+      },
+      {
+        "optionId": 812,
+        "optionText": "vector"
+      },
+      {
+        "optionId": 813,
+        "optionText": "stack"
+      },
+      {
+        "optionId": 814,
+        "optionText": "queue"
+      }
+    ],
+    "correctOptionId": 811
+  },
+  {
+    "questionId": 82,
+    "questionText": "unordered_map is typically implemented using:",
+    "options": [
+      {
+        "optionId": 821,
+        "optionText": "A red-black tree"
+      },
+      {
+        "optionId": 822,
+        "optionText": "A binary heap"
+      },
+      {
+        "optionId": 823,
+        "optionText": "A linked list"
+      },
+      {
+        "optionId": 824,
+        "optionText": "A hash table"
+      }
+    ],
+    "correctOptionId": 824
+  },
+  {
+    "questionId": 83,
+    "questionText": "A stack follows which order?",
+    "options": [
+      {
+        "optionId": 831,
+        "optionText": "FIFO"
+      },
+      {
+        "optionId": 832,
+        "optionText": "LIFO"
+      },
+      {
+        "optionId": 833,
+        "optionText": "Random"
+      },
+      {
+        "optionId": 834,
+        "optionText": "Sorted"
+      }
+    ],
+    "correctOptionId": 832
+  },
+  {
+    "questionId": 84,
+    "questionText": "A queue follows which order?",
+    "options": [
+      {
+        "optionId": 841,
+        "optionText": "Random"
+      },
+      {
+        "optionId": 842,
+        "optionText": "LIFO"
+      },
+      {
+        "optionId": 843,
+        "optionText": "FIFO"
+      },
+      {
+        "optionId": 844,
+        "optionText": "Sorted"
+      }
+    ],
+    "correctOptionId": 843
+  },
+  {
+    "questionId": 85,
+    "questionText": "Which is true about std::set?",
+    "options": [
+      {
+        "optionId": 851,
+        "optionText": "It stores key-value pairs"
+      },
+      {
+        "optionId": 852,
+        "optionText": "It allows duplicate elements"
+      },
+      {
+        "optionId": 853,
+        "optionText": "It stores unique elements in sorted order"
+      },
+      {
+        "optionId": 854,
+        "optionText": "It is unordered"
+      }
+    ],
+    "correctOptionId": 853
+  },
+  {
+    "questionId": 86,
+    "questionText": "vector::push_back(x) does what?",
+    "options": [
+      {
+        "optionId": 861,
+        "optionText": "Removes the last element"
+      },
+      {
+        "optionId": 862,
+        "optionText": "Adds x at the end of the vector"
+      },
+      {
+        "optionId": 863,
+        "optionText": "Adds x at the beginning"
+      },
+      {
+        "optionId": 864,
+        "optionText": "Sorts the vector"
+      }
+    ],
+    "correctOptionId": 862
+  },
+  {
+    "questionId": 87,
+    "questionText": "Which function returns the number of elements in a vector?",
+    "options": [
+      {
+        "optionId": 871,
+        "optionText": "len()"
+      },
+      {
+        "optionId": 872,
+        "optionText": "count()"
+      },
+      {
+        "optionId": 873,
+        "optionText": "size()"
+      },
+      {
+        "optionId": 874,
+        "optionText": "length()"
+      }
+    ],
+    "correctOptionId": 873
+  },
+  {
+    "questionId": 88,
+    "questionText": "Which header is required to use vector?",
+    "options": [
+      {
+        "optionId": 881,
+        "optionText": "<list>"
+      },
+      {
+        "optionId": 882,
+        "optionText": "<array>"
+      },
+      {
+        "optionId": 883,
+        "optionText": "<container>"
+      },
+      {
+        "optionId": 884,
+        "optionText": "<vector>"
+      }
+    ],
+    "correctOptionId": 884
+  },
+  {
+    "questionId": 89,
+    "questionText": "Which header is required to use std::string?",
+    "options": [
+      {
+        "optionId": 891,
+        "optionText": "<string>"
+      },
+      {
+        "optionId": 892,
+        "optionText": "<text>"
+      },
+      {
+        "optionId": 893,
+        "optionText": "<cstring> only"
+      },
+      {
+        "optionId": 894,
+        "optionText": "<str>"
+      }
+    ],
+    "correctOptionId": 891
+  },
+  {
+    "questionId": 90,
+    "questionText": "Which expression returns an iterator to the first element of vector v?",
+    "options": [
+      {
+        "optionId": 901,
+        "optionText": "v.first()"
+      },
+      {
+        "optionId": 902,
+        "optionText": "v.front (as iterator)"
+      },
+      {
+        "optionId": 903,
+        "optionText": "v.begin()"
+      },
+      {
+        "optionId": 904,
+        "optionText": "v.start"
+      }
+    ],
+    "correctOptionId": 903
+  },
+  {
+    "questionId": 91,
+    "questionText": "Which function in <algorithm> sorts a range?",
+    "options": [
+      {
+        "optionId": 911,
+        "optionText": "std::order()"
+      },
+      {
+        "optionId": 912,
+        "optionText": "std::arrange()"
+      },
+      {
+        "optionId": 913,
+        "optionText": "std::rank()"
+      },
+      {
+        "optionId": 914,
+        "optionText": "std::sort()"
+      }
+    ],
+    "correctOptionId": 914
+  },
+  {
+    "questionId": 92,
+    "questionText": "The average time complexity of std::sort is:",
+    "options": [
+      {
+        "optionId": 921,
+        "optionText": "O(n²)"
+      },
+      {
+        "optionId": 922,
+        "optionText": "O(n log n)"
+      },
+      {
+        "optionId": 923,
+        "optionText": "O(log n)"
+      },
+      {
+        "optionId": 924,
+        "optionText": "O(n)"
+      }
+    ],
+    "correctOptionId": 922
+  },
+  {
+    "questionId": 93,
+    "questionText": "Accessing an element of a vector by index has complexity:",
+    "options": [
+      {
+        "optionId": 931,
+        "optionText": "O(log n)"
+      },
+      {
+        "optionId": 932,
+        "optionText": "O(n log n)"
+      },
+      {
+        "optionId": 933,
+        "optionText": "O(1)"
+      },
+      {
+        "optionId": 934,
+        "optionText": "O(n)"
+      }
+    ],
+    "correctOptionId": 933
+  },
+  {
+    "questionId": 94,
+    "questionText": "std::list is implemented as a:",
+    "options": [
+      {
+        "optionId": 941,
+        "optionText": "Hash table"
+      },
+      {
+        "optionId": 942,
+        "optionText": "Doubly linked list"
+      },
+      {
+        "optionId": 943,
+        "optionText": "Binary heap"
+      },
+      {
+        "optionId": 944,
+        "optionText": "Dynamic array"
+      }
+    ],
+    "correctOptionId": 942
+  },
+  {
+    "questionId": 95,
+    "questionText": "By default, std::priority_queue is a:",
+    "options": [
+      {
+        "optionId": 951,
+        "optionText": "Max-heap"
+      },
+      {
+        "optionId": 952,
+        "optionText": "Hash table"
+      },
+      {
+        "optionId": 953,
+        "optionText": "Min-heap"
+      },
+      {
+        "optionId": 954,
+        "optionText": "Sorted array"
+      }
+    ],
+    "correctOptionId": 951
+  },
+  {
+    "questionId": 96,
+    "questionText": "std::deque stands for:",
+    "options": [
+      {
+        "optionId": 961,
+        "optionText": "Delayed queue"
+      },
+      {
+        "optionId": 962,
+        "optionText": "Direct queue"
+      },
+      {
+        "optionId": 963,
+        "optionText": "Double-ended queue"
+      },
+      {
+        "optionId": 964,
+        "optionText": "Dynamic queue"
+      }
+    ],
+    "correctOptionId": 963
+  },
+  {
+    "questionId": 97,
+    "questionText": "Which container allows duplicate keys in sorted order?",
+    "options": [
+      {
+        "optionId": 971,
+        "optionText": "multiset"
+      },
+      {
+        "optionId": 972,
+        "optionText": "set"
+      },
+      {
+        "optionId": 973,
+        "optionText": "unordered_set"
+      },
+      {
+        "optionId": 974,
+        "optionText": "map"
+      }
+    ],
+    "correctOptionId": 971
+  },
+  {
+    "questionId": 98,
+    "questionText": "The members of std::pair are accessed using:",
+    "options": [
+      {
+        "optionId": 981,
+        "optionText": "a and b"
+      },
+      {
+        "optionId": 982,
+        "optionText": "first and second"
+      },
+      {
+        "optionId": 983,
+        "optionText": "left and right"
+      },
+      {
+        "optionId": 984,
+        "optionText": "key and value"
+      }
+    ],
+    "correctOptionId": 982
+  },
+  {
+    "questionId": 99,
+    "questionText": "Which is the correct range-based for loop over vector v?",
+    "options": [
+      {
+        "optionId": 991,
+        "optionText": "foreach (x : v)"
+      },
+      {
+        "optionId": 992,
+        "optionText": "for x of v"
+      },
+      {
+        "optionId": 993,
+        "optionText": "for (x in v)"
+      },
+      {
+        "optionId": 994,
+        "optionText": "for (auto x : v)"
+      }
+    ],
+    "correctOptionId": 994
+  },
+  {
+    "questionId": 100,
+    "questionText": "std::move is used to:",
+    "options": [
+      {
+        "optionId": 1001,
+        "optionText": "Copy an object deeply"
+      },
+      {
+        "optionId": 1002,
+        "optionText": "Delete an object"
+      },
+      {
+        "optionId": 1003,
+        "optionText": "Move a file"
+      },
+      {
+        "optionId": 1004,
+        "optionText": "Cast an object to an rvalue so its resources can be moved"
+      }
+    ],
+    "correctOptionId": 1004
+  },
+  {
+    "questionId": 101,
+    "questionText": "Which keywords are used for exception handling in C++?",
+    "options": [
+      {
+        "optionId": 1011,
+        "optionText": "begin, rescue, end"
+      },
+      {
+        "optionId": 1012,
+        "optionText": "try, catch, throw"
+      },
+      {
+        "optionId": 1013,
+        "optionText": "do, handle, error"
+      },
+      {
+        "optionId": 1014,
+        "optionText": "try, except, raise"
+      }
+    ],
+    "correctOptionId": 1012
+  },
+  {
+    "questionId": 102,
+    "questionText": "Which statement catches any type of exception?",
+    "options": [
+      {
+        "optionId": 1021,
+        "optionText": "catch(void)"
+      },
+      {
+        "optionId": 1022,
+        "optionText": "catch(*)"
+      },
+      {
+        "optionId": 1023,
+        "optionText": "catch(all)"
+      },
+      {
+        "optionId": 1024,
+        "optionText": "catch(...)"
+      }
+    ],
+    "correctOptionId": 1024
+  },
+  {
+    "questionId": 103,
+    "questionText": "When catching exceptions from a class hierarchy, handlers should be ordered:",
+    "options": [
+      {
+        "optionId": 1031,
+        "optionText": "Base class first, then derived"
+      },
+      {
+        "optionId": 1032,
+        "optionText": "Order does not matter"
+      },
+      {
+        "optionId": 1033,
+        "optionText": "Alphabetically"
+      },
+      {
+        "optionId": 1034,
+        "optionText": "Derived class first, then base class"
+      }
+    ],
+    "correctOptionId": 1034
+  },
+  {
+    "questionId": 104,
+    "questionText": "The noexcept specifier indicates that a function:",
+    "options": [
+      {
+        "optionId": 1041,
+        "optionText": "Catches all exceptions"
+      },
+      {
+        "optionId": 1042,
+        "optionText": "Is not executed"
+      },
+      {
+        "optionId": 1043,
+        "optionText": "Does not throw exceptions"
+      },
+      {
+        "optionId": 1044,
+        "optionText": "Always throws exceptions"
+      }
+    ],
+    "correctOptionId": 1043
+  },
+  {
+    "questionId": 105,
+    "questionText": "Which header is used for file input/output streams?",
+    "options": [
+      {
+        "optionId": 1051,
+        "optionText": "<iofile>"
+      },
+      {
+        "optionId": 1052,
+        "optionText": "<files>"
+      },
+      {
+        "optionId": 1053,
+        "optionText": "<stdio>"
+      },
+      {
+        "optionId": 1054,
+        "optionText": "<fstream>"
+      }
+    ],
+    "correctOptionId": 1054
+  },
+  {
+    "questionId": 106,
+    "questionText": "ofstream is used for:",
+    "options": [
+      {
+        "optionId": 1061,
+        "optionText": "Deleting files"
+      },
+      {
+        "optionId": 1062,
+        "optionText": "Reading from files"
+      },
+      {
+        "optionId": 1063,
+        "optionText": "Compiling files"
+      },
+      {
+        "optionId": 1064,
+        "optionText": "Writing to files"
+      }
+    ],
+    "correctOptionId": 1064
+  },
+  {
+    "questionId": 107,
+    "questionText": "ifstream is used for:",
+    "options": [
+      {
+        "optionId": 1071,
+        "optionText": "Writing to files"
+      },
+      {
+        "optionId": 1072,
+        "optionText": "Reading from files"
+      },
+      {
+        "optionId": 1073,
+        "optionText": "Copying files"
+      },
+      {
+        "optionId": 1074,
+        "optionText": "Formatting strings"
+      }
+    ],
+    "correctOptionId": 1072
+  },
+  {
+    "questionId": 108,
+    "questionText": "endl in cout << endl; does what?",
+    "options": [
+      {
+        "optionId": 1081,
+        "optionText": "Inserts a newline and flushes the output buffer"
+      },
+      {
+        "optionId": 1082,
+        "optionText": "Clears the screen"
+      },
+      {
+        "optionId": 1083,
+        "optionText": "Only inserts a newline"
+      },
+      {
+        "optionId": 1084,
+        "optionText": "Ends the program"
+      }
+    ],
+    "correctOptionId": 1081
+  },
+  {
+    "questionId": 109,
+    "questionText": "The purpose of a namespace is to:",
+    "options": [
+      {
+        "optionId": 1091,
+        "optionText": "Avoid name collisions"
+      },
+      {
+        "optionId": 1092,
+        "optionText": "Speed up compilation"
+      },
+      {
+        "optionId": 1093,
+        "optionText": "Define classes only"
+      },
+      {
+        "optionId": 1094,
+        "optionText": "Allocate memory"
+      }
+    ],
+    "correctOptionId": 1091
+  },
+  {
+    "questionId": 110,
+    "questionText": "using namespace std; does what?",
+    "options": [
+      {
+        "optionId": 1101,
+        "optionText": "Declares a new namespace"
+      },
+      {
+        "optionId": 1102,
+        "optionText": "Brings names from the std namespace into the current scope"
+      },
+      {
+        "optionId": 1103,
+        "optionText": "Disables standard library"
+      },
+      {
+        "optionId": 1104,
+        "optionText": "Includes the iostream header"
+      }
+    ],
+    "correctOptionId": 1102
+  },
+  {
+    "questionId": 111,
+    "questionText": "#include is handled by:",
+    "options": [
+      {
+        "optionId": 1111,
+        "optionText": "The loader"
+      },
+      {
+        "optionId": 1112,
+        "optionText": "The linker"
+      },
+      {
+        "optionId": 1113,
+        "optionText": "The preprocessor"
+      },
+      {
+        "optionId": 1114,
+        "optionText": "The debugger"
+      }
+    ],
+    "correctOptionId": 1113
+  },
+  {
+    "questionId": 112,
+    "questionText": "Which of these provides type checking?",
+    "options": [
+      {
+        "optionId": 1121,
+        "optionText": "Both are same"
+      },
+      {
+        "optionId": 1122,
+        "optionText": "const variables"
+      },
+      {
+        "optionId": 1123,
+        "optionText": "#define macros"
+      },
+      {
+        "optionId": 1124,
+        "optionText": "Neither"
+      }
+    ],
+    "correctOptionId": 1122
+  },
+  {
+    "questionId": 113,
+    "questionText": "enum class (C++11) provides:",
+    "options": [
+      {
+        "optionId": 1131,
+        "optionText": "A class with enums"
+      },
+      {
+        "optionId": 1132,
+        "optionText": "A scoped, strongly typed enumeration"
+      },
+      {
+        "optionId": 1133,
+        "optionText": "A union of enums"
+      },
+      {
+        "optionId": 1134,
+        "optionText": "An unscoped enumeration"
+      }
+    ],
+    "correctOptionId": 1132
+  },
+  {
+    "questionId": 114,
+    "questionText": "In a union, all members:",
+    "options": [
+      {
+        "optionId": 1141,
+        "optionText": "Share the same memory location"
+      },
+      {
+        "optionId": 1142,
+        "optionText": "Must be of the same type"
+      },
+      {
+        "optionId": 1143,
+        "optionText": "Are always public and constant"
+      },
+      {
+        "optionId": 1144,
+        "optionText": "Have separate memory"
+      }
+    ],
+    "correctOptionId": 1141
+  },
+  {
+    "questionId": 115,
+    "questionText": "sizeof is a:",
+    "options": [
+      {
+        "optionId": 1151,
+        "optionText": "Keyword for classes"
+      },
+      {
+        "optionId": 1152,
+        "optionText": "Function in <cstdlib>"
+      },
+      {
+        "optionId": 1153,
+        "optionText": "Library macro only"
+      },
+      {
+        "optionId": 1154,
+        "optionText": "Compile-time operator"
+      }
+    ],
+    "correctOptionId": 1154
+  },
+  {
+    "questionId": 116,
+    "questionText": "The typeid operator requires which header?",
+    "options": [
+      {
+        "optionId": 1161,
+        "optionText": "<typeid>"
+      },
+      {
+        "optionId": 1162,
+        "optionText": "<typeinfo>"
+      },
+      {
+        "optionId": 1163,
+        "optionText": "<rtti>"
+      },
+      {
+        "optionId": 1164,
+        "optionText": "<type>"
+      }
+    ],
+    "correctOptionId": 1162
+  },
+  {
+    "questionId": 117,
+    "questionText": "static_cast performs:",
+    "options": [
+      {
+        "optionId": 1171,
+        "optionText": "A runtime type check"
+      },
+      {
+        "optionId": 1172,
+        "optionText": "Removal of const"
+      },
+      {
+        "optionId": 1173,
+        "optionText": "A compile-time checked type conversion"
+      },
+      {
+        "optionId": 1174,
+        "optionText": "Bitwise reinterpretation"
+      }
+    ],
+    "correctOptionId": 1173
+  },
+  {
+    "questionId": 118,
+    "questionText": "dynamic_cast is mainly used for:",
+    "options": [
+      {
+        "optionId": 1181,
+        "optionText": "Removing const"
+      },
+      {
+        "optionId": 1182,
+        "optionText": "Safe downcasting in polymorphic class hierarchies"
+      },
+      {
+        "optionId": 1183,
+        "optionText": "Converting int to float"
+      },
+      {
+        "optionId": 1184,
+        "optionText": "Casting any pointer to any type"
+      }
+    ],
+    "correctOptionId": 1182
+  },
+  {
+    "questionId": 119,
+    "questionText": "What is the output of int x=10; cout << (x>5 ? \"Yes\" : \"No\");?",
+    "options": [
+      {
+        "optionId": 1191,
+        "optionText": "10"
+      },
+      {
+        "optionId": 1192,
+        "optionText": "Compilation error"
+      },
+      {
+        "optionId": 1193,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 1194,
+        "optionText": "No"
+      }
+    ],
+    "correctOptionId": 1193
+  },
+  {
+    "questionId": 120,
+    "questionText": "The 'Rule of Three' refers to defining:",
+    "options": [
+      {
+        "optionId": 1201,
+        "optionText": "Destructor, copy constructor, and copy assignment operator"
+      },
+      {
+        "optionId": 1202,
+        "optionText": "Three constructors"
+      },
+      {
+        "optionId": 1203,
+        "optionText": "Constructor, destructor, and main"
+      },
+      {
+        "optionId": 1204,
+        "optionText": "Three virtual functions"
+      }
+    ],
+    "correctOptionId": 1201
+  }
+]

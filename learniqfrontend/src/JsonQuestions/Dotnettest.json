@@ -1,0 +1,2762 @@
+[
+  {
+    "questionId": 1,
+    "questionText": "Which keyword is used to define a class in C#?",
+    "options": [
+      {
+        "optionId": 1,
+        "optionText": "object"
+      },
+      {
+        "optionId": 2,
+        "optionText": "class"
+      },
+      {
+        "optionId": 3,
+        "optionText": "Class"
+      },
+      {
+        "optionId": 4,
+        "optionText": "define"
+      }
+    ],
+    "correctOptionId": 2
+  },
+  {
+    "questionId": 2,
+    "questionText": "Which symbol is used to end a C# statement?",
+    "options": [
+      {
+        "optionId": 5,
+        "optionText": ":"
+      },
+      {
+        "optionId": 6,
+        "optionText": "."
+      },
+      {
+        "optionId": 7,
+        "optionText": ";"
+      },
+      {
+        "optionId": 8,
+        "optionText": ","
+      }
+    ],
+    "correctOptionId": 7
+  },
+  {
+    "questionId": 3,
+    "questionText": "Which of the following is a value type in C#?",
+    "options": [
+      {
+        "optionId": 9,
+        "optionText": "string"
+      },
+      {
+        "optionId": 10,
+        "optionText": "object"
+      },
+      {
+        "optionId": 11,
+        "optionText": "int"
+      },
+      {
+        "optionId": 12,
+        "optionText": "array"
+      }
+    ],
+    "correctOptionId": 11
+  },
+  {
+    "questionId": 4,
+    "questionText": "Which keyword is used to declare a constant?",
+    "options": [
+      {
+        "optionId": 13,
+        "optionText": "static"
+      },
+      {
+        "optionId": 14,
+        "optionText": "const"
+      },
+      {
+        "optionId": 15,
+        "optionText": "readonly"
+      },
+      {
+        "optionId": 16,
+        "optionText": "fixed"
+      }
+    ],
+    "correctOptionId": 14
+  },
+  {
+    "questionId": 5,
+    "questionText": "Which type is the base type of all C# types?",
+    "options": [
+      {
+        "optionId": 17,
+        "optionText": "String"
+      },
+      {
+        "optionId": 18,
+        "optionText": "Object"
+      },
+      {
+        "optionId": 19,
+        "optionText": "ValueType"
+      },
+      {
+        "optionId": 20,
+        "optionText": "Dynamic"
+      }
+    ],
+    "correctOptionId": 18
+  },
+  {
+    "questionId": 6,
+    "questionText": "Which operator is used for assignment?",
+    "options": [
+      {
+        "optionId": 21,
+        "optionText": "=="
+      },
+      {
+        "optionId": 22,
+        "optionText": "="
+      },
+      {
+        "optionId": 23,
+        "optionText": "=>"
+      },
+      {
+        "optionId": 24,
+        "optionText": ":="
+      }
+    ],
+    "correctOptionId": 22
+  },
+  {
+    "questionId": 7,
+    "questionText": "Which method is the entry point of a traditional C# console application?",
+    "options": [
+      {
+        "optionId": 25,
+        "optionText": "Start()"
+      },
+      {
+        "optionId": 26,
+        "optionText": "Run()"
+      },
+      {
+        "optionId": 27,
+        "optionText": "Main()"
+      },
+      {
+        "optionId": 28,
+        "optionText": "Execute()"
+      }
+    ],
+    "correctOptionId": 27
+  },
+  {
+    "questionId": 8,
+    "questionText": "Which keyword creates an object instance?",
+    "options": [
+      {
+        "optionId": 29,
+        "optionText": "create"
+      },
+      {
+        "optionId": 30,
+        "optionText": "object"
+      },
+      {
+        "optionId": 31,
+        "optionText": "new"
+      },
+      {
+        "optionId": 32,
+        "optionText": "instance"
+      }
+    ],
+    "correctOptionId": 31
+  },
+  {
+    "questionId": 9,
+    "questionText": "Which of these is a reference type?",
+    "options": [
+      {
+        "optionId": 33,
+        "optionText": "int"
+      },
+      {
+        "optionId": 34,
+        "optionText": "bool"
+      },
+      {
+        "optionId": 35,
+        "optionText": "double"
+      },
+      {
+        "optionId": 36,
+        "optionText": "string"
+      }
+    ],
+    "correctOptionId": 36
+  },
+  {
+    "questionId": 10,
+    "questionText": "C# is primarily a ______ language.",
+    "options": [
+      {
+        "optionId": 37,
+        "optionText": "case-sensitive"
+      },
+      {
+        "optionId": 38,
+        "optionText": "case-insensitive"
+      },
+      {
+        "optionId": 39,
+        "optionText": "markup"
+      },
+      {
+        "optionId": 40,
+        "optionText": "assembly-only"
+      }
+    ],
+    "correctOptionId": 37
+  },
+  {
+    "questionId": 11,
+    "questionText": "Which keyword is used for nullable value types?",
+    "options": [
+      {
+        "optionId": 41,
+        "optionText": "?"
+      },
+      {
+        "optionId": 42,
+        "optionText": "??"
+      },
+      {
+        "optionId": 43,
+        "optionText": "nullable"
+      },
+      {
+        "optionId": 44,
+        "optionText": "null!"
+      }
+    ],
+    "correctOptionId": 41
+  },
+  {
+    "questionId": 12,
+    "questionText": "Which operator is the null-coalescing operator?",
+    "options": [
+      {
+        "optionId": 45,
+        "optionText": "?."
+      },
+      {
+        "optionId": 46,
+        "optionText": "??"
+      },
+      {
+        "optionId": 47,
+        "optionText": "?:"
+      },
+      {
+        "optionId": 48,
+        "optionText": "&&"
+      }
+    ],
+    "correctOptionId": 46
+  },
+  {
+    "questionId": 13,
+    "questionText": "Which keyword prevents a class from being inherited?",
+    "options": [
+      {
+        "optionId": 49,
+        "optionText": "sealed"
+      },
+      {
+        "optionId": 50,
+        "optionText": "private"
+      },
+      {
+        "optionId": 51,
+        "optionText": "static"
+      },
+      {
+        "optionId": 52,
+        "optionText": "protected"
+      }
+    ],
+    "correctOptionId": 49
+  },
+  {
+    "questionId": 14,
+    "questionText": "Which keyword is used to define a namespace?",
+    "options": [
+      {
+        "optionId": 53,
+        "optionText": "package"
+      },
+      {
+        "optionId": 54,
+        "optionText": "namespace"
+      },
+      {
+        "optionId": 55,
+        "optionText": "module"
+      },
+      {
+        "optionId": 56,
+        "optionText": "using"
+      }
+    ],
+    "correctOptionId": 54
+  },
+  {
+    "questionId": 15,
+    "questionText": "Which statement imports a namespace?",
+    "options": [
+      {
+        "optionId": 57,
+        "optionText": "import"
+      },
+      {
+        "optionId": 58,
+        "optionText": "include"
+      },
+      {
+        "optionId": 59,
+        "optionText": "using"
+      },
+      {
+        "optionId": 60,
+        "optionText": "require"
+      }
+    ],
+    "correctOptionId": 59
+  },
+  {
+    "questionId": 16,
+    "questionText": "Which OOP concept hides implementation details?",
+    "options": [
+      {
+        "optionId": 61,
+        "optionText": "Inheritance"
+      },
+      {
+        "optionId": 62,
+        "optionText": "Encapsulation"
+      },
+      {
+        "optionId": 63,
+        "optionText": "Polymorphism"
+      },
+      {
+        "optionId": 64,
+        "optionText": "Compilation"
+      }
+    ],
+    "correctOptionId": 62
+  },
+  {
+    "questionId": 17,
+    "questionText": "Which OOP concept allows one interface with multiple implementations?",
+    "options": [
+      {
+        "optionId": 65,
+        "optionText": "Polymorphism"
+      },
+      {
+        "optionId": 66,
+        "optionText": "Encapsulation"
+      },
+      {
+        "optionId": 67,
+        "optionText": "Abstraction"
+      },
+      {
+        "optionId": 68,
+        "optionText": "Boxing"
+      }
+    ],
+    "correctOptionId": 65
+  },
+  {
+    "questionId": 18,
+    "questionText": "Which keyword is used to inherit a class?",
+    "options": [
+      {
+        "optionId": 69,
+        "optionText": "inherits"
+      },
+      {
+        "optionId": 70,
+        "optionText": "extends"
+      },
+      {
+        "optionId": 71,
+        "optionText": ":"
+      },
+      {
+        "optionId": 72,
+        "optionText": "base"
+      }
+    ],
+    "correctOptionId": 71
+  },
+  {
+    "questionId": 19,
+    "questionText": "Which keyword refers to the base class members?",
+    "options": [
+      {
+        "optionId": 73,
+        "optionText": "parent"
+      },
+      {
+        "optionId": 74,
+        "optionText": "super"
+      },
+      {
+        "optionId": 75,
+        "optionText": "base"
+      },
+      {
+        "optionId": 76,
+        "optionText": "this"
+      }
+    ],
+    "correctOptionId": 75
+  },
+  {
+    "questionId": 20,
+    "questionText": "Which keyword refers to the current object?",
+    "options": [
+      {
+        "optionId": 77,
+        "optionText": "current"
+      },
+      {
+        "optionId": 78,
+        "optionText": "this"
+      },
+      {
+        "optionId": 79,
+        "optionText": "self"
+      },
+      {
+        "optionId": 80,
+        "optionText": "object"
+      }
+    ],
+    "correctOptionId": 78
+  },
+  {
+    "questionId": 21,
+    "questionText": "Can C# support multiple class inheritance?",
+    "options": [
+      {
+        "optionId": 81,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 82,
+        "optionText": "No"
+      },
+      {
+        "optionId": 83,
+        "optionText": "Only with structs"
+      },
+      {
+        "optionId": 84,
+        "optionText": "Only with records"
+      }
+    ],
+    "correctOptionId": 82
+  },
+  {
+    "questionId": 22,
+    "questionText": "What can a C# class implement multiple times?",
+    "options": [
+      {
+        "optionId": 85,
+        "optionText": "Classes"
+      },
+      {
+        "optionId": 86,
+        "optionText": "Interfaces"
+      },
+      {
+        "optionId": 87,
+        "optionText": "Constructors"
+      },
+      {
+        "optionId": 88,
+        "optionText": "Namespaces"
+      }
+    ],
+    "correctOptionId": 86
+  },
+  {
+    "questionId": 23,
+    "questionText": "Which keyword defines an interface?",
+    "options": [
+      {
+        "optionId": 89,
+        "optionText": "interface"
+      },
+      {
+        "optionId": 90,
+        "optionText": "Interface"
+      },
+      {
+        "optionId": 91,
+        "optionText": "contract"
+      },
+      {
+        "optionId": 92,
+        "optionText": "implements"
+      }
+    ],
+    "correctOptionId": 89
+  },
+  {
+    "questionId": 24,
+    "questionText": "Which member must be implemented by a non-abstract derived class?",
+    "options": [
+      {
+        "optionId": 93,
+        "optionText": "static member"
+      },
+      {
+        "optionId": 94,
+        "optionText": "abstract member"
+      },
+      {
+        "optionId": 95,
+        "optionText": "private member"
+      },
+      {
+        "optionId": 96,
+        "optionText": "constant"
+      }
+    ],
+    "correctOptionId": 94
+  },
+  {
+    "questionId": 25,
+    "questionText": "Which keyword allows a method to be overridden?",
+    "options": [
+      {
+        "optionId": 97,
+        "optionText": "virtual"
+      },
+      {
+        "optionId": 98,
+        "optionText": "override"
+      },
+      {
+        "optionId": 99,
+        "optionText": "both A and B"
+      },
+      {
+        "optionId": 100,
+        "optionText": "overload"
+      }
+    ],
+    "correctOptionId": 99
+  },
+  {
+    "questionId": 26,
+    "questionText": "Method overloading means:",
+    "options": [
+      {
+        "optionId": 101,
+        "optionText": "Same method name with different parameters"
+      },
+      {
+        "optionId": 102,
+        "optionText": "Same parameters in different classes"
+      },
+      {
+        "optionId": 103,
+        "optionText": "Hiding a method"
+      },
+      {
+        "optionId": 104,
+        "optionText": "Replacing a class"
+      }
+    ],
+    "correctOptionId": 101
+  },
+  {
+    "questionId": 27,
+    "questionText": "Method overriding is mainly related to:",
+    "options": [
+      {
+        "optionId": 105,
+        "optionText": "Compile-time polymorphism"
+      },
+      {
+        "optionId": 106,
+        "optionText": "Runtime polymorphism"
+      },
+      {
+        "optionId": 107,
+        "optionText": "Boxing"
+      },
+      {
+        "optionId": 108,
+        "optionText": "Generics"
+      }
+    ],
+    "correctOptionId": 106
+  },
+  {
+    "questionId": 28,
+    "questionText": "Which access modifier allows access only within the same class?",
+    "options": [
+      {
+        "optionId": 109,
+        "optionText": "public"
+      },
+      {
+        "optionId": 110,
+        "optionText": "protected"
+      },
+      {
+        "optionId": 111,
+        "optionText": "private"
+      },
+      {
+        "optionId": 112,
+        "optionText": "internal"
+      }
+    ],
+    "correctOptionId": 111
+  },
+  {
+    "questionId": 29,
+    "questionText": "Which access modifier allows access within the assembly?",
+    "options": [
+      {
+        "optionId": 113,
+        "optionText": "internal"
+      },
+      {
+        "optionId": 114,
+        "optionText": "protected"
+      },
+      {
+        "optionId": 115,
+        "optionText": "public"
+      },
+      {
+        "optionId": 116,
+        "optionText": "private"
+      }
+    ],
+    "correctOptionId": 113
+  },
+  {
+    "questionId": 30,
+    "questionText": "Which keyword defines an abstract class?",
+    "options": [
+      {
+        "optionId": 117,
+        "optionText": "abstract"
+      },
+      {
+        "optionId": 118,
+        "optionText": "virtual"
+      },
+      {
+        "optionId": 119,
+        "optionText": "base"
+      },
+      {
+        "optionId": 120,
+        "optionText": "interface"
+      }
+    ],
+    "correctOptionId": 117
+  },
+  {
+    "questionId": 31,
+    "questionText": "Which collection stores key-value pairs?",
+    "options": [
+      {
+        "optionId": 121,
+        "optionText": "List"
+      },
+      {
+        "optionId": 122,
+        "optionText": "Dictionary"
+      },
+      {
+        "optionId": 123,
+        "optionText": "Queue"
+      },
+      {
+        "optionId": 124,
+        "optionText": "Stack"
+      }
+    ],
+    "correctOptionId": 122
+  },
+  {
+    "questionId": 32,
+    "questionText": "Which collection follows FIFO?",
+    "options": [
+      {
+        "optionId": 125,
+        "optionText": "Stack"
+      },
+      {
+        "optionId": 126,
+        "optionText": "Queue"
+      },
+      {
+        "optionId": 127,
+        "optionText": "Dictionary"
+      },
+      {
+        "optionId": 128,
+        "optionText": "HashSet"
+      }
+    ],
+    "correctOptionId": 126
+  },
+  {
+    "questionId": 33,
+    "questionText": "Which collection follows LIFO?",
+    "options": [
+      {
+        "optionId": 129,
+        "optionText": "Queue"
+      },
+      {
+        "optionId": 130,
+        "optionText": "Stack"
+      },
+      {
+        "optionId": 131,
+        "optionText": "List"
+      },
+      {
+        "optionId": 132,
+        "optionText": "LinkedList"
+      }
+    ],
+    "correctOptionId": 130
+  },
+  {
+    "questionId": 34,
+    "questionText": "Which collection stores unique values?",
+    "options": [
+      {
+        "optionId": 133,
+        "optionText": "HashSet"
+      },
+      {
+        "optionId": 134,
+        "optionText": "List"
+      },
+      {
+        "optionId": 135,
+        "optionText": "Queue"
+      },
+      {
+        "optionId": 136,
+        "optionText": "Array"
+      }
+    ],
+    "correctOptionId": 133
+  },
+  {
+    "questionId": 35,
+    "questionText": "Which block handles an exception?",
+    "options": [
+      {
+        "optionId": 137,
+        "optionText": "catch"
+      },
+      {
+        "optionId": 138,
+        "optionText": "handle"
+      },
+      {
+        "optionId": 139,
+        "optionText": "error"
+      },
+      {
+        "optionId": 140,
+        "optionText": "exception"
+      }
+    ],
+    "correctOptionId": 137
+  },
+  {
+    "questionId": 36,
+    "questionText": "Which block always executes after try/catch?",
+    "options": [
+      {
+        "optionId": 141,
+        "optionText": "final"
+      },
+      {
+        "optionId": 142,
+        "optionText": "finally"
+      },
+      {
+        "optionId": 143,
+        "optionText": "last"
+      },
+      {
+        "optionId": 144,
+        "optionText": "cleanup"
+      }
+    ],
+    "correctOptionId": 142
+  },
+  {
+    "questionId": 37,
+    "questionText": "Which keyword manually throws an exception?",
+    "options": [
+      {
+        "optionId": 145,
+        "optionText": "throw"
+      },
+      {
+        "optionId": 146,
+        "optionText": "throws"
+      },
+      {
+        "optionId": 147,
+        "optionText": "raise"
+      },
+      {
+        "optionId": 148,
+        "optionText": "error"
+      }
+    ],
+    "correctOptionId": 145
+  },
+  {
+    "questionId": 38,
+    "questionText": "Which is the base class for most exceptions?",
+    "options": [
+      {
+        "optionId": 149,
+        "optionText": "Error"
+      },
+      {
+        "optionId": 150,
+        "optionText": "SystemException"
+      },
+      {
+        "optionId": 151,
+        "optionText": "Exception"
+      },
+      {
+        "optionId": 152,
+        "optionText": "RuntimeError"
+      }
+    ],
+    "correctOptionId": 151
+  },
+  {
+    "questionId": 39,
+    "questionText": "What does LINQ stand for?",
+    "options": [
+      {
+        "optionId": 153,
+        "optionText": "Language Integrated Query"
+      },
+      {
+        "optionId": 154,
+        "optionText": "Language Internal Query"
+      },
+      {
+        "optionId": 155,
+        "optionText": "Linked Integrated Query"
+      },
+      {
+        "optionId": 156,
+        "optionText": "Language Indexed Query"
+      }
+    ],
+    "correctOptionId": 153
+  },
+  {
+    "questionId": 40,
+    "questionText": "Which method filters a LINQ sequence?",
+    "options": [
+      {
+        "optionId": 157,
+        "optionText": "Select"
+      },
+      {
+        "optionId": 158,
+        "optionText": "Where"
+      },
+      {
+        "optionId": 159,
+        "optionText": "OrderBy"
+      },
+      {
+        "optionId": 160,
+        "optionText": "GroupBy"
+      }
+    ],
+    "correctOptionId": 158
+  },
+  {
+    "questionId": 41,
+    "questionText": "Which method projects each element into a new form?",
+    "options": [
+      {
+        "optionId": 161,
+        "optionText": "Select"
+      },
+      {
+        "optionId": 162,
+        "optionText": "Where"
+      },
+      {
+        "optionId": 163,
+        "optionText": "Join"
+      },
+      {
+        "optionId": 164,
+        "optionText": "Any"
+      }
+    ],
+    "correctOptionId": 161
+  },
+  {
+    "questionId": 42,
+    "questionText": "Which method sorts data in ascending order?",
+    "options": [
+      {
+        "optionId": 165,
+        "optionText": "SortAscending"
+      },
+      {
+        "optionId": 166,
+        "optionText": "OrderBy"
+      },
+      {
+        "optionId": 167,
+        "optionText": "Arrange"
+      },
+      {
+        "optionId": 168,
+        "optionText": "Ascend"
+      }
+    ],
+    "correctOptionId": 166
+  },
+  {
+    "questionId": 43,
+    "questionText": "Which method checks whether any element satisfies a condition?",
+    "options": [
+      {
+        "optionId": 169,
+        "optionText": "Any"
+      },
+      {
+        "optionId": 170,
+        "optionText": "ExistsOnly"
+      },
+      {
+        "optionId": 171,
+        "optionText": "Has"
+      },
+      {
+        "optionId": 172,
+        "optionText": "Some"
+      }
+    ],
+    "correctOptionId": 169
+  },
+  {
+    "questionId": 44,
+    "questionText": "Which method returns the first element or default value?",
+    "options": [
+      {
+        "optionId": 173,
+        "optionText": "First"
+      },
+      {
+        "optionId": 174,
+        "optionText": "FirstOrDefault"
+      },
+      {
+        "optionId": 175,
+        "optionText": "SingleOnly"
+      },
+      {
+        "optionId": 176,
+        "optionText": "TakeFirst"
+      }
+    ],
+    "correctOptionId": 174
+  },
+  {
+    "questionId": 45,
+    "questionText": "Which symbol is used for a lambda expression?",
+    "options": [
+      {
+        "optionId": 177,
+        "optionText": "->"
+      },
+      {
+        "optionId": 178,
+        "optionText": "=>"
+      },
+      {
+        "optionId": 179,
+        "optionText": "::"
+      },
+      {
+        "optionId": 180,
+        "optionText": "<-"
+      }
+    ],
+    "correctOptionId": 178
+  },
+  {
+    "questionId": 46,
+    "questionText": "What does CLR stand for?",
+    "options": [
+      {
+        "optionId": 181,
+        "optionText": "Common Language Runtime"
+      },
+      {
+        "optionId": 182,
+        "optionText": "Common Library Runtime"
+      },
+      {
+        "optionId": 183,
+        "optionText": "Core Language Runtime"
+      },
+      {
+        "optionId": 184,
+        "optionText": "Common Level Runtime"
+      }
+    ],
+    "correctOptionId": 181
+  },
+  {
+    "questionId": 47,
+    "questionText": "What is the main role of CLR?",
+    "options": [
+      {
+        "optionId": 185,
+        "optionText": "Execute and manage .NET code"
+      },
+      {
+        "optionId": 186,
+        "optionText": "Design UI"
+      },
+      {
+        "optionId": 187,
+        "optionText": "Store SQL tables"
+      },
+      {
+        "optionId": 188,
+        "optionText": "Compile HTML only"
+      }
+    ],
+    "correctOptionId": 185
+  },
+  {
+    "questionId": 48,
+    "questionText": "What does JIT stand for?",
+    "options": [
+      {
+        "optionId": 189,
+        "optionText": "Just-In-Time"
+      },
+      {
+        "optionId": 190,
+        "optionText": "Java Integrated Technology"
+      },
+      {
+        "optionId": 191,
+        "optionText": "Just Internal Type"
+      },
+      {
+        "optionId": 192,
+        "optionText": "Joint Interface Tool"
+      }
+    ],
+    "correctOptionId": 189
+  },
+  {
+    "questionId": 49,
+    "questionText": "What does GC stand for in .NET?",
+    "options": [
+      {
+        "optionId": 193,
+        "optionText": "General Compiler"
+      },
+      {
+        "optionId": 194,
+        "optionText": "Garbage Collector"
+      },
+      {
+        "optionId": 195,
+        "optionText": "Global Class"
+      },
+      {
+        "optionId": 196,
+        "optionText": "Generic Controller"
+      }
+    ],
+    "correctOptionId": 194
+  },
+  {
+    "questionId": 50,
+    "questionText": "Garbage Collector primarily manages:",
+    "options": [
+      {
+        "optionId": 197,
+        "optionText": "Managed memory"
+      },
+      {
+        "optionId": 198,
+        "optionText": "SQL connections"
+      },
+      {
+        "optionId": 199,
+        "optionText": "HTTP routing"
+      },
+      {
+        "optionId": 200,
+        "optionText": "CSS"
+      }
+    ],
+    "correctOptionId": 197
+  },
+  {
+    "questionId": 51,
+    "questionText": "What is an assembly in .NET?",
+    "options": [
+      {
+        "optionId": 201,
+        "optionText": "A deployable unit containing compiled code and metadata"
+      },
+      {
+        "optionId": 202,
+        "optionText": "Only a database"
+      },
+      {
+        "optionId": 203,
+        "optionText": "HTML page"
+      },
+      {
+        "optionId": 204,
+        "optionText": "Network protocol"
+      }
+    ],
+    "correctOptionId": 201
+  },
+  {
+    "questionId": 52,
+    "questionText": "Which file extension is commonly used for a .NET class library?",
+    "options": [
+      {
+        "optionId": 205,
+        "optionText": ".dll"
+      },
+      {
+        "optionId": 206,
+        "optionText": ".html"
+      },
+      {
+        "optionId": 207,
+        "optionText": ".sql"
+      },
+      {
+        "optionId": 208,
+        "optionText": ".css"
+      }
+    ],
+    "correctOptionId": 205
+  },
+  {
+    "questionId": 53,
+    "questionText": "What is NuGet?",
+    "options": [
+      {
+        "optionId": 209,
+        "optionText": "Package manager for .NET"
+      },
+      {
+        "optionId": 210,
+        "optionText": "Database server"
+      },
+      {
+        "optionId": 211,
+        "optionText": "Web browser"
+      },
+      {
+        "optionId": 212,
+        "optionText": "Compiler language"
+      }
+    ],
+    "correctOptionId": 209
+  },
+  {
+    "questionId": 54,
+    "questionText": "ASP.NET Core is primarily used to build:",
+    "options": [
+      {
+        "optionId": 213,
+        "optionText": "Web applications and services"
+      },
+      {
+        "optionId": 214,
+        "optionText": "Desktop BIOS"
+      },
+      {
+        "optionId": 215,
+        "optionText": "Operating systems"
+      },
+      {
+        "optionId": 216,
+        "optionText": "Spreadsheet formulas"
+      }
+    ],
+    "correctOptionId": 213
+  },
+  {
+    "questionId": 55,
+    "questionText": "Which file commonly contains ASP.NET Core application startup configuration in modern templates?",
+    "options": [
+      {
+        "optionId": 217,
+        "optionText": "Program.cs"
+      },
+      {
+        "optionId": 218,
+        "optionText": "startup.html"
+      },
+      {
+        "optionId": 219,
+        "optionText": "web.ini"
+      },
+      {
+        "optionId": 220,
+        "optionText": "app.config only"
+      }
+    ],
+    "correctOptionId": 217
+  },
+  {
+    "questionId": 56,
+    "questionText": "What is middleware in ASP.NET Core?",
+    "options": [
+      {
+        "optionId": 221,
+        "optionText": "Software component in the HTTP request/response pipeline"
+      },
+      {
+        "optionId": 222,
+        "optionText": "Database table"
+      },
+      {
+        "optionId": 223,
+        "optionText": "C# variable"
+      },
+      {
+        "optionId": 224,
+        "optionText": "CSS library"
+      }
+    ],
+    "correctOptionId": 221
+  },
+  {
+    "questionId": 57,
+    "questionText": "Which interface represents an ASP.NET Core middleware component?",
+    "options": [
+      {
+        "optionId": 225,
+        "optionText": "IMiddleware"
+      },
+      {
+        "optionId": 226,
+        "optionText": "IWeb"
+      },
+      {
+        "optionId": 227,
+        "optionText": "IHttpOnly"
+      },
+      {
+        "optionId": 228,
+        "optionText": "IControllerOnly"
+      }
+    ],
+    "correctOptionId": 225
+  },
+  {
+    "questionId": 58,
+    "questionText": "Which method is commonly used to register middleware in the pipeline?",
+    "options": [
+      {
+        "optionId": 229,
+        "optionText": "Use"
+      },
+      {
+        "optionId": 230,
+        "optionText": "RegisterOnly"
+      },
+      {
+        "optionId": 231,
+        "optionText": "MiddlewareAdd"
+      },
+      {
+        "optionId": 232,
+        "optionText": "Pipeline"
+      }
+    ],
+    "correctOptionId": 229
+  },
+  {
+    "questionId": 59,
+    "questionText": "Which component maps incoming URLs to endpoints?",
+    "options": [
+      {
+        "optionId": 233,
+        "optionText": "Routing"
+      },
+      {
+        "optionId": 234,
+        "optionText": "Serialization"
+      },
+      {
+        "optionId": 235,
+        "optionText": "Logging"
+      },
+      {
+        "optionId": 236,
+        "optionText": "Caching"
+      }
+    ],
+    "correctOptionId": 233
+  },
+  {
+    "questionId": 60,
+    "questionText": "Which HTTP verb is generally used to retrieve data?",
+    "options": [
+      {
+        "optionId": 237,
+        "optionText": "POST"
+      },
+      {
+        "optionId": 238,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 239,
+        "optionText": "DELETE"
+      },
+      {
+        "optionId": 240,
+        "optionText": "PATCH"
+      }
+    ],
+    "correctOptionId": 238
+  },
+  {
+    "questionId": 61,
+    "questionText": "MVC stands for:",
+    "options": [
+      {
+        "optionId": 241,
+        "optionText": "Model View Controller"
+      },
+      {
+        "optionId": 242,
+        "optionText": "Main View Class"
+      },
+      {
+        "optionId": 243,
+        "optionText": "Model Variable Controller"
+      },
+      {
+        "optionId": 244,
+        "optionText": "Module View Code"
+      }
+    ],
+    "correctOptionId": 241
+  },
+  {
+    "questionId": 62,
+    "questionText": "In MVC, which component handles application logic and requests?",
+    "options": [
+      {
+        "optionId": 245,
+        "optionText": "View"
+      },
+      {
+        "optionId": 246,
+        "optionText": "Controller"
+      },
+      {
+        "optionId": 247,
+        "optionText": "CSS"
+      },
+      {
+        "optionId": 248,
+        "optionText": "Database"
+      }
+    ],
+    "correctOptionId": 246
+  },
+  {
+    "questionId": 63,
+    "questionText": "In MVC, which component represents UI?",
+    "options": [
+      {
+        "optionId": 249,
+        "optionText": "Model"
+      },
+      {
+        "optionId": 250,
+        "optionText": "Controller"
+      },
+      {
+        "optionId": 251,
+        "optionText": "View"
+      },
+      {
+        "optionId": 252,
+        "optionText": "Service"
+      }
+    ],
+    "correctOptionId": 251
+  },
+  {
+    "questionId": 64,
+    "questionText": "Which attribute is commonly used to mark an API controller?",
+    "options": [
+      {
+        "optionId": 253,
+        "optionText": "[ApiController]"
+      },
+      {
+        "optionId": 254,
+        "optionText": "[WebApi]"
+      },
+      {
+        "optionId": 255,
+        "optionText": "[RestController]"
+      },
+      {
+        "optionId": 256,
+        "optionText": "[HttpApi]"
+      }
+    ],
+    "correctOptionId": 253
+  },
+  {
+    "questionId": 65,
+    "questionText": "Which attribute maps an action to GET?",
+    "options": [
+      {
+        "optionId": 257,
+        "optionText": "[HttpGet]"
+      },
+      {
+        "optionId": 258,
+        "optionText": "[GetAction]"
+      },
+      {
+        "optionId": 259,
+        "optionText": "[GET]"
+      },
+      {
+        "optionId": 260,
+        "optionText": "[Read]"
+      }
+    ],
+    "correctOptionId": 257
+  },
+  {
+    "questionId": 66,
+    "questionText": "Which attribute maps an action to POST?",
+    "options": [
+      {
+        "optionId": 261,
+        "optionText": "[HttpPost]"
+      },
+      {
+        "optionId": 262,
+        "optionText": "[PostAction]"
+      },
+      {
+        "optionId": 263,
+        "optionText": "[Create]"
+      },
+      {
+        "optionId": 264,
+        "optionText": "[HTTPCreate]"
+      }
+    ],
+    "correctOptionId": 261
+  },
+  {
+    "questionId": 67,
+    "questionText": "What does REST commonly use to identify resources?",
+    "options": [
+      {
+        "optionId": 265,
+        "optionText": "URLs"
+      },
+      {
+        "optionId": 266,
+        "optionText": "CSS selectors"
+      },
+      {
+        "optionId": 267,
+        "optionText": "DLL names"
+      },
+      {
+        "optionId": 268,
+        "optionText": "Namespaces"
+      }
+    ],
+    "correctOptionId": 265
+  },
+  {
+    "questionId": 68,
+    "questionText": "Which format is most commonly used for REST API data exchange?",
+    "options": [
+      {
+        "optionId": 269,
+        "optionText": "JSON"
+      },
+      {
+        "optionId": 270,
+        "optionText": "BMP"
+      },
+      {
+        "optionId": 271,
+        "optionText": "EXE"
+      },
+      {
+        "optionId": 272,
+        "optionText": "TXT only"
+      }
+    ],
+    "correctOptionId": 269
+  },
+  {
+    "questionId": 69,
+    "questionText": "What is model binding?",
+    "options": [
+      {
+        "optionId": 273,
+        "optionText": "Mapping request data to action parameters/models"
+      },
+      {
+        "optionId": 274,
+        "optionText": "Binding CSS to HTML"
+      },
+      {
+        "optionId": 275,
+        "optionText": "Linking DLLs"
+      },
+      {
+        "optionId": 276,
+        "optionText": "Connecting monitors"
+      }
+    ],
+    "correctOptionId": 273
+  },
+  {
+    "questionId": 70,
+    "questionText": "What is model validation used for?",
+    "options": [
+      {
+        "optionId": 277,
+        "optionText": "Checking input against rules"
+      },
+      {
+        "optionId": 278,
+        "optionText": "Compiling DLLs"
+      },
+      {
+        "optionId": 279,
+        "optionText": "Creating threads"
+      },
+      {
+        "optionId": 280,
+        "optionText": "Installing packages"
+      }
+    ],
+    "correctOptionId": 277
+  },
+  {
+    "questionId": 71,
+    "questionText": "Which attribute can mark a required property?",
+    "options": [
+      {
+        "optionId": 281,
+        "optionText": "[Required]"
+      },
+      {
+        "optionId": 282,
+        "optionText": "[Must]"
+      },
+      {
+        "optionId": 283,
+        "optionText": "[Mandatory]"
+      },
+      {
+        "optionId": 284,
+        "optionText": "[Need]"
+      }
+    ],
+    "correctOptionId": 281
+  },
+  {
+    "questionId": 72,
+    "questionText": "What is Razor?",
+    "options": [
+      {
+        "optionId": 285,
+        "optionText": "View syntax/engine used in ASP.NET"
+      },
+      {
+        "optionId": 286,
+        "optionText": "Database engine"
+      },
+      {
+        "optionId": 287,
+        "optionText": "Package manager"
+      },
+      {
+        "optionId": 288,
+        "optionText": "HTTP protocol"
+      }
+    ],
+    "correctOptionId": 285
+  },
+  {
+    "questionId": 73,
+    "questionText": "Which extension is commonly used for Razor views?",
+    "options": [
+      {
+        "optionId": 289,
+        "optionText": ".cshtml"
+      },
+      {
+        "optionId": 290,
+        "optionText": ".razoronly"
+      },
+      {
+        "optionId": 291,
+        "optionText": ".view"
+      },
+      {
+        "optionId": 292,
+        "optionText": ".aspnet"
+      }
+    ],
+    "correctOptionId": 289
+  },
+  {
+    "questionId": 74,
+    "questionText": "Which authentication token is commonly used in stateless APIs?",
+    "options": [
+      {
+        "optionId": 293,
+        "optionText": "JWT"
+      },
+      {
+        "optionId": 294,
+        "optionText": "CSV"
+      },
+      {
+        "optionId": 295,
+        "optionText": "XML only"
+      },
+      {
+        "optionId": 296,
+        "optionText": "DLL"
+      }
+    ],
+    "correctOptionId": 293
+  },
+  {
+    "questionId": 75,
+    "questionText": "Authentication answers which question?",
+    "options": [
+      {
+        "optionId": 297,
+        "optionText": "Who are you?"
+      },
+      {
+        "optionId": 298,
+        "optionText": "What can you access?"
+      },
+      {
+        "optionId": 299,
+        "optionText": "Where is the database?"
+      },
+      {
+        "optionId": 300,
+        "optionText": "How fast is the server?"
+      }
+    ],
+    "correctOptionId": 297
+  },
+  {
+    "questionId": 76,
+    "questionText": "Entity Framework is primarily a(n):",
+    "options": [
+      {
+        "optionId": 301,
+        "optionText": "ORM"
+      },
+      {
+        "optionId": 302,
+        "optionText": "Operating system"
+      },
+      {
+        "optionId": 303,
+        "optionText": "Web browser"
+      },
+      {
+        "optionId": 304,
+        "optionText": "Compiler"
+      }
+    ],
+    "correctOptionId": 301
+  },
+  {
+    "questionId": 77,
+    "questionText": "ORM stands for:",
+    "options": [
+      {
+        "optionId": 305,
+        "optionText": "Object-Relational Mapping"
+      },
+      {
+        "optionId": 306,
+        "optionText": "Object Runtime Model"
+      },
+      {
+        "optionId": 307,
+        "optionText": "Online Relation Manager"
+      },
+      {
+        "optionId": 308,
+        "optionText": "Object Request Middleware"
+      }
+    ],
+    "correctOptionId": 305
+  },
+  {
+    "questionId": 78,
+    "questionText": "Which class is commonly used as the EF Core database session?",
+    "options": [
+      {
+        "optionId": 309,
+        "optionText": "DbContext"
+      },
+      {
+        "optionId": 310,
+        "optionText": "DatabaseContextOnly"
+      },
+      {
+        "optionId": 311,
+        "optionText": "SqlContext"
+      },
+      {
+        "optionId": 312,
+        "optionText": "EFSession"
+      }
+    ],
+    "correctOptionId": 309
+  },
+  {
+    "questionId": 79,
+    "questionText": "Which EF Core method is used to add an entity?",
+    "options": [
+      {
+        "optionId": 313,
+        "optionText": "Add"
+      },
+      {
+        "optionId": 314,
+        "optionText": "InsertRow"
+      },
+      {
+        "optionId": 315,
+        "optionText": "CreateEntity"
+      },
+      {
+        "optionId": 316,
+        "optionText": "Push"
+      }
+    ],
+    "correctOptionId": 313
+  },
+  {
+    "questionId": 80,
+    "questionText": "Which method persists EF Core changes to the database?",
+    "options": [
+      {
+        "optionId": 317,
+        "optionText": "SaveChanges"
+      },
+      {
+        "optionId": 318,
+        "optionText": "CommitDataOnly"
+      },
+      {
+        "optionId": 319,
+        "optionText": "Persist"
+      },
+      {
+        "optionId": 320,
+        "optionText": "UpdateDatabase"
+      }
+    ],
+    "correctOptionId": 317
+  },
+  {
+    "questionId": 81,
+    "questionText": "What is a migration used for in EF Core?",
+    "options": [
+      {
+        "optionId": 321,
+        "optionText": "Tracking and applying model/schema changes"
+      },
+      {
+        "optionId": 322,
+        "optionText": "Creating HTTP requests"
+      },
+      {
+        "optionId": 323,
+        "optionText": "Encrypting JSON"
+      },
+      {
+        "optionId": 324,
+        "optionText": "Compiling C#"
+      }
+    ],
+    "correctOptionId": 321
+  },
+  {
+    "questionId": 82,
+    "questionText": "Which LINQ provider is commonly used by EF Core?",
+    "options": [
+      {
+        "optionId": 325,
+        "optionText": "LINQ to Entities"
+      },
+      {
+        "optionId": 326,
+        "optionText": "LINQ to HTML"
+      },
+      {
+        "optionId": 327,
+        "optionText": "LINQ to CSS"
+      },
+      {
+        "optionId": 328,
+        "optionText": "LINQ to File"
+      }
+    ],
+    "correctOptionId": 325
+  },
+  {
+    "questionId": 83,
+    "questionText": "What does ADO.NET provide?",
+    "options": [
+      {
+        "optionId": 329,
+        "optionText": "Data access services for .NET applications"
+      },
+      {
+        "optionId": 330,
+        "optionText": "UI themes"
+      },
+      {
+        "optionId": 331,
+        "optionText": "Web hosting only"
+      },
+      {
+        "optionId": 332,
+        "optionText": "Package management"
+      }
+    ],
+    "correctOptionId": 329
+  },
+  {
+    "questionId": 84,
+    "questionText": "Which object represents a connection to a database in ADO.NET?",
+    "options": [
+      {
+        "optionId": 333,
+        "optionText": "SqlConnection"
+      },
+      {
+        "optionId": 334,
+        "optionText": "SqlDataSet"
+      },
+      {
+        "optionId": 335,
+        "optionText": "SqlTable"
+      },
+      {
+        "optionId": 336,
+        "optionText": "SqlLink"
+      }
+    ],
+    "correctOptionId": 333
+  },
+  {
+    "questionId": 85,
+    "questionText": "Which object executes SQL commands in ADO.NET?",
+    "options": [
+      {
+        "optionId": 337,
+        "optionText": "SqlCommand"
+      },
+      {
+        "optionId": 338,
+        "optionText": "SqlExecutor"
+      },
+      {
+        "optionId": 339,
+        "optionText": "SqlRunner"
+      },
+      {
+        "optionId": 340,
+        "optionText": "SqlAction"
+      }
+    ],
+    "correctOptionId": 337
+  },
+  {
+    "questionId": 86,
+    "questionText": "Which method returns a single scalar value?",
+    "options": [
+      {
+        "optionId": 341,
+        "optionText": "ExecuteScalar"
+      },
+      {
+        "optionId": 342,
+        "optionText": "ExecuteSingleRow"
+      },
+      {
+        "optionId": 343,
+        "optionText": "ExecuteValueSet"
+      },
+      {
+        "optionId": 344,
+        "optionText": "ExecuteOne"
+      }
+    ],
+    "correctOptionId": 341
+  },
+  {
+    "questionId": 87,
+    "questionText": "Which method is commonly used for INSERT, UPDATE and DELETE commands?",
+    "options": [
+      {
+        "optionId": 345,
+        "optionText": "ExecuteNonQuery"
+      },
+      {
+        "optionId": 346,
+        "optionText": "ExecuteRows"
+      },
+      {
+        "optionId": 347,
+        "optionText": "ExecuteCommand"
+      },
+      {
+        "optionId": 348,
+        "optionText": "ExecuteUpdateOnly"
+      }
+    ],
+    "correctOptionId": 345
+  },
+  {
+    "questionId": 88,
+    "questionText": "Which object provides forward-only, read-only data access?",
+    "options": [
+      {
+        "optionId": 349,
+        "optionText": "SqlDataReader"
+      },
+      {
+        "optionId": 350,
+        "optionText": "DataSet"
+      },
+      {
+        "optionId": 351,
+        "optionText": "DataTable"
+      },
+      {
+        "optionId": 352,
+        "optionText": "DataView"
+      }
+    ],
+    "correctOptionId": 349
+  },
+  {
+    "questionId": 89,
+    "questionText": "Which object can hold data in disconnected form?",
+    "options": [
+      {
+        "optionId": 353,
+        "optionText": "DataSet"
+      },
+      {
+        "optionId": 354,
+        "optionText": "SqlConnection"
+      },
+      {
+        "optionId": 355,
+        "optionText": "SqlCommand"
+      },
+      {
+        "optionId": 356,
+        "optionText": "SqlDataReader"
+      }
+    ],
+    "correctOptionId": 353
+  },
+  {
+    "questionId": 90,
+    "questionText": "Which object can act as a bridge between a data source and a DataSet?",
+    "options": [
+      {
+        "optionId": 357,
+        "optionText": "DataAdapter"
+      },
+      {
+        "optionId": 358,
+        "optionText": "DataReader"
+      },
+      {
+        "optionId": 359,
+        "optionText": "DataView"
+      },
+      {
+        "optionId": 360,
+        "optionText": "DataLink"
+      }
+    ],
+    "correctOptionId": 357
+  },
+  {
+    "questionId": 91,
+    "questionText": "What is hashing primarily used for?",
+    "options": [
+      {
+        "optionId": 361,
+        "optionText": "One-way transformation of data"
+      },
+      {
+        "optionId": 362,
+        "optionText": "Reversible encryption only"
+      },
+      {
+        "optionId": 363,
+        "optionText": "Compressing images"
+      },
+      {
+        "optionId": 364,
+        "optionText": "Routing URLs"
+      }
+    ],
+    "correctOptionId": 361
+  },
+  {
+    "questionId": 92,
+    "questionText": "Passwords should generally be stored as:",
+    "options": [
+      {
+        "optionId": 365,
+        "optionText": "Plain text"
+      },
+      {
+        "optionId": 366,
+        "optionText": "Secure salted password hashes"
+      },
+      {
+        "optionId": 367,
+        "optionText": "Base64 text"
+      },
+      {
+        "optionId": 368,
+        "optionText": "URL strings"
+      }
+    ],
+    "correctOptionId": 366
+  },
+  {
+    "questionId": 93,
+    "questionText": "What does XSS stand for?",
+    "options": [
+      {
+        "optionId": 369,
+        "optionText": "Cross-Site Scripting"
+      },
+      {
+        "optionId": 370,
+        "optionText": "Cross Server Security"
+      },
+      {
+        "optionId": 371,
+        "optionText": "XML Secure Service"
+      },
+      {
+        "optionId": 372,
+        "optionText": "Cross System Session"
+      }
+    ],
+    "correctOptionId": 369
+  },
+  {
+    "questionId": 94,
+    "questionText": "What does CSRF stand for?",
+    "options": [
+      {
+        "optionId": 373,
+        "optionText": "Cross-Site Request Forgery"
+      },
+      {
+        "optionId": 374,
+        "optionText": "Common Secure Request Framework"
+      },
+      {
+        "optionId": 375,
+        "optionText": "Cross Server Runtime Function"
+      },
+      {
+        "optionId": 376,
+        "optionText": "Client-Side Request Filter"
+      }
+    ],
+    "correctOptionId": 373
+  },
+  {
+    "questionId": 95,
+    "questionText": "Which practice helps prevent SQL injection?",
+    "options": [
+      {
+        "optionId": 377,
+        "optionText": "Parameterized queries"
+      },
+      {
+        "optionId": 378,
+        "optionText": "String concatenation"
+      },
+      {
+        "optionId": 379,
+        "optionText": "Plain text passwords"
+      },
+      {
+        "optionId": 380,
+        "optionText": "Disabling validation"
+      }
+    ],
+    "correctOptionId": 377
+  },
+  {
+    "questionId": 96,
+    "questionText": "What does async/await help with?",
+    "options": [
+      {
+        "optionId": 381,
+        "optionText": "Asynchronous programming"
+      },
+      {
+        "optionId": 382,
+        "optionText": "Class inheritance"
+      },
+      {
+        "optionId": 383,
+        "optionText": "Database normalization"
+      },
+      {
+        "optionId": 384,
+        "optionText": "CSS styling"
+      }
+    ],
+    "correctOptionId": 381
+  },
+  {
+    "questionId": 97,
+    "questionText": "What does Task represent in modern C#?",
+    "options": [
+      {
+        "optionId": 385,
+        "optionText": "An asynchronous operation"
+      },
+      {
+        "optionId": 386,
+        "optionText": "A database table"
+      },
+      {
+        "optionId": 387,
+        "optionText": "A namespace"
+      },
+      {
+        "optionId": 388,
+        "optionText": "A UI control"
+      }
+    ],
+    "correctOptionId": 385
+  },
+  {
+    "questionId": 98,
+    "questionText": "Which keyword can return a value from an async method?",
+    "options": [
+      {
+        "optionId": 389,
+        "optionText": "Task"
+      },
+      {
+        "optionId": 390,
+        "optionText": "AsyncValueOnly"
+      },
+      {
+        "optionId": 391,
+        "optionText": "PromiseOnly"
+      },
+      {
+        "optionId": 392,
+        "optionText": "ResultTask"
+      }
+    ],
+    "correctOptionId": 389
+  },
+  {
+    "questionId": 99,
+    "questionText": "What is unit testing?",
+    "options": [
+      {
+        "optionId": 393,
+        "optionText": "Testing individual units of code"
+      },
+      {
+        "optionId": 394,
+        "optionText": "Testing only databases"
+      },
+      {
+        "optionId": 395,
+        "optionText": "Testing internet speed"
+      },
+      {
+        "optionId": 396,
+        "optionText": "Testing hardware"
+      }
+    ],
+    "correctOptionId": 393
+  },
+  {
+    "questionId": 100,
+    "questionText": "Which framework is commonly used for unit testing .NET applications?",
+    "options": [
+      {
+        "optionId": 397,
+        "optionText": "xUnit"
+      },
+      {
+        "optionId": 398,
+        "optionText": "jQuery"
+      },
+      {
+        "optionId": 399,
+        "optionText": "Bootstrap"
+      },
+      {
+        "optionId": 400,
+        "optionText": "IIS"
+      }
+    ],
+    "correctOptionId": 397
+  },
+  {
+    "questionId": 101,
+    "questionText": "What is mocking used for in unit tests?",
+    "options": [
+      {
+        "optionId": 401,
+        "optionText": "Simulating dependencies"
+      },
+      {
+        "optionId": 402,
+        "optionText": "Creating production databases"
+      },
+      {
+        "optionId": 403,
+        "optionText": "Compiling C#"
+      },
+      {
+        "optionId": 404,
+        "optionText": "Encrypting files"
+      }
+    ],
+    "correctOptionId": 401
+  },
+  {
+    "questionId": 102,
+    "questionText": "What is logging used for?",
+    "options": [
+      {
+        "optionId": 405,
+        "optionText": "Recording application events and diagnostics"
+      },
+      {
+        "optionId": 406,
+        "optionText": "Creating classes"
+      },
+      {
+        "optionId": 407,
+        "optionText": "Routing HTTP only"
+      },
+      {
+        "optionId": 408,
+        "optionText": "Styling pages"
+      }
+    ],
+    "correctOptionId": 405
+  },
+  {
+    "questionId": 103,
+    "questionText": "What is caching used for?",
+    "options": [
+      {
+        "optionId": 409,
+        "optionText": "Storing frequently used data for faster access"
+      },
+      {
+        "optionId": 410,
+        "optionText": "Deleting all data"
+      },
+      {
+        "optionId": 411,
+        "optionText": "Compiling assemblies"
+      },
+      {
+        "optionId": 412,
+        "optionText": "Encrypting passwords"
+      }
+    ],
+    "correctOptionId": 409
+  },
+  {
+    "questionId": 104,
+    "questionText": "Which cache is commonly used for distributed caching in ASP.NET Core?",
+    "options": [
+      {
+        "optionId": 413,
+        "optionText": "Redis"
+      },
+      {
+        "optionId": 414,
+        "optionText": "Paint"
+      },
+      {
+        "optionId": 415,
+        "optionText": "Notepad"
+      },
+      {
+        "optionId": 416,
+        "optionText": "FTP"
+      }
+    ],
+    "correctOptionId": 413
+  },
+  {
+    "questionId": 105,
+    "questionText": "What is serialization?",
+    "options": [
+      {
+        "optionId": 417,
+        "optionText": "Converting an object to a storable/transmittable representation"
+      },
+      {
+        "optionId": 418,
+        "optionText": "Deleting an object"
+      },
+      {
+        "optionId": 419,
+        "optionText": "Compiling a DLL"
+      },
+      {
+        "optionId": 420,
+        "optionText": "Creating a namespace"
+      }
+    ],
+    "correctOptionId": 417
+  },
+  {
+    "questionId": 106,
+    "questionText": "Which type stores true or false?",
+    "options": [
+      {
+        "optionId": 421,
+        "optionText": "bit"
+      },
+      {
+        "optionId": 422,
+        "optionText": "bool"
+      },
+      {
+        "optionId": 423,
+        "optionText": "boolean"
+      },
+      {
+        "optionId": 424,
+        "optionText": "logical"
+      }
+    ],
+    "correctOptionId": 422
+  },
+  {
+    "questionId": 107,
+    "questionText": "Can an abstract class be instantiated directly?",
+    "options": [
+      {
+        "optionId": 425,
+        "optionText": "Yes"
+      },
+      {
+        "optionId": 426,
+        "optionText": "No"
+      },
+      {
+        "optionId": 427,
+        "optionText": "Only with new"
+      },
+      {
+        "optionId": 428,
+        "optionText": "Only if sealed"
+      }
+    ],
+    "correctOptionId": 426
+  },
+  {
+    "questionId": 108,
+    "questionText": "A delegate is primarily a:",
+    "options": [
+      {
+        "optionId": 429,
+        "optionText": "Type-safe reference to methods"
+      },
+      {
+        "optionId": 430,
+        "optionText": "Database object"
+      },
+      {
+        "optionId": 431,
+        "optionText": "Namespace"
+      },
+      {
+        "optionId": 432,
+        "optionText": "Thread"
+      }
+    ],
+    "correctOptionId": 429
+  },
+  {
+    "questionId": 109,
+    "questionText": "Which HTTP verb is commonly used to create a resource?",
+    "options": [
+      {
+        "optionId": 433,
+        "optionText": "GET"
+      },
+      {
+        "optionId": 434,
+        "optionText": "POST"
+      },
+      {
+        "optionId": 435,
+        "optionText": "TRACE"
+      },
+      {
+        "optionId": 436,
+        "optionText": "HEAD"
+      }
+    ],
+    "correctOptionId": 434
+  },
+  {
+    "questionId": 110,
+    "questionText": "Authorization answers which question?",
+    "options": [
+      {
+        "optionId": 437,
+        "optionText": "Who are you?"
+      },
+      {
+        "optionId": 438,
+        "optionText": "What are you allowed to do?"
+      },
+      {
+        "optionId": 439,
+        "optionText": "What is your password?"
+      },
+      {
+        "optionId": 440,
+        "optionText": "What is your IP only?"
+      }
+    ],
+    "correctOptionId": 438
+  },
+  {
+    "questionId": 111,
+    "questionText": "Which namespace contains core ADO.NET SQL Server classes in modern .NET?",
+    "options": [
+      {
+        "optionId": 441,
+        "optionText": "Microsoft.Data.SqlClient"
+      },
+      {
+        "optionId": 442,
+        "optionText": "System.Web.Sql"
+      },
+      {
+        "optionId": 443,
+        "optionText": "Microsoft.Web.Data"
+      },
+      {
+        "optionId": 444,
+        "optionText": "System.Core.Sql"
+      }
+    ],
+    "correctOptionId": 441
+  },
+  {
+    "questionId": 112,
+    "questionText": "What is deserialization?",
+    "options": [
+      {
+        "optionId": 445,
+        "optionText": "Reconstructing an object from serialized data"
+      },
+      {
+        "optionId": 446,
+        "optionText": "Encrypting an object"
+      },
+      {
+        "optionId": 447,
+        "optionText": "Deleting JSON"
+      },
+      {
+        "optionId": 448,
+        "optionText": "Compressing code"
+      }
+    ],
+    "correctOptionId": 445
+  },
+  {
+    "questionId": 113,
+    "questionText": "Which is the correct way to declare an integer?",
+    "options": [
+      {
+        "optionId": 449,
+        "optionText": "integer x;"
+      },
+      {
+        "optionId": 450,
+        "optionText": "int x;"
+      },
+      {
+        "optionId": 451,
+        "optionText": "Integer x;"
+      },
+      {
+        "optionId": 452,
+        "optionText": "number x;"
+      }
+    ],
+    "correctOptionId": 450
+  },
+  {
+    "questionId": 114,
+    "questionText": "Which constructor is called when no constructor is specified and one is needed?",
+    "options": [
+      {
+        "optionId": 453,
+        "optionText": "Static constructor"
+      },
+      {
+        "optionId": 454,
+        "optionText": "Default constructor"
+      },
+      {
+        "optionId": 455,
+        "optionText": "Copy constructor"
+      },
+      {
+        "optionId": 456,
+        "optionText": "Finalizer"
+      }
+    ],
+    "correctOptionId": 454
+  },
+  {
+    "questionId": 115,
+    "questionText": "Which keyword declares a delegate?",
+    "options": [
+      {
+        "optionId": 457,
+        "optionText": "callback"
+      },
+      {
+        "optionId": 458,
+        "optionText": "delegate"
+      },
+      {
+        "optionId": 459,
+        "optionText": "function"
+      },
+      {
+        "optionId": 460,
+        "optionText": "method"
+      }
+    ],
+    "correctOptionId": 458
+  },
+  {
+    "questionId": 116,
+    "questionText": "Which HTTP status code means Not Found?",
+    "options": [
+      {
+        "optionId": 461,
+        "optionText": "200"
+      },
+      {
+        "optionId": 462,
+        "optionText": "201"
+      },
+      {
+        "optionId": 463,
+        "optionText": "404"
+      },
+      {
+        "optionId": 464,
+        "optionText": "500"
+      }
+    ],
+    "correctOptionId": 463
+  },
+  {
+    "questionId": 117,
+    "questionText": "Which attribute is commonly used to require authorization?",
+    "options": [
+      {
+        "optionId": 465,
+        "optionText": "[Authorize]"
+      },
+      {
+        "optionId": 466,
+        "optionText": "[Allow]"
+      },
+      {
+        "optionId": 467,
+        "optionText": "[SecureOnly]"
+      },
+      {
+        "optionId": 468,
+        "optionText": "[Permission]"
+      }
+    ],
+    "correctOptionId": 465
+  },
+  {
+    "questionId": 118,
+    "questionText": "What is DbSet used for in EF Core?",
+    "options": [
+      {
+        "optionId": 469,
+        "optionText": "Represents a collection/table-like set of entities"
+      },
+      {
+        "optionId": 470,
+        "optionText": "HTTP request set"
+      },
+      {
+        "optionId": 471,
+        "optionText": "CSS set"
+      },
+      {
+        "optionId": 472,
+        "optionText": "Assembly set"
+      }
+    ],
+    "correctOptionId": 469
+  },
+  {
+    "questionId": 119,
+    "questionText": "Which format is commonly used with System.Text.Json?",
+    "options": [
+      {
+        "optionId": 473,
+        "optionText": "JSON"
+      },
+      {
+        "optionId": 474,
+        "optionText": "CSV only"
+      },
+      {
+        "optionId": 475,
+        "optionText": "EXE"
+      },
+      {
+        "optionId": 476,
+        "optionText": "DLL"
+      }
+    ],
+    "correctOptionId": 473
+  },
+  {
+    "questionId": 120,
+    "questionText": "What does var mean in C#?",
+    "options": [
+      {
+        "optionId": 477,
+        "optionText": "Dynamic runtime type"
+      },
+      {
+        "optionId": 478,
+        "optionText": "Implicitly typed local variable"
+      },
+      {
+        "optionId": 479,
+        "optionText": "Global variable"
+      },
+      {
+        "optionId": 480,
+        "optionText": "Constant"
+      }
+    ],
+    "correctOptionId": 478
+  }
+]
